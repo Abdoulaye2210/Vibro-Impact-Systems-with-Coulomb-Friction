@@ -1,0 +1,11 @@
+coefficients 150 to 170: C = 482.325771491806118, 7 C/pi^4 = 34.6608346777826925
+coefficients 200 to 230: C = 482.325771491806118, 7 C/pi^4 = 34.6608346777826925
+coefficients 225 to 255: C = 482.325771491806118, 7 C/pi^4 = 34.6608346777826925
+smallest value of Y at 37 points of (0, 1.85 pi]: 0.095387394
+kappa 0.001: |omega_0|/kappa^4 = 34.660836686262, (that - limit)/kappa^2 = 2.0084797
+kappa 0.01: |omega_0|/kappa^4 = 34.66103552559, (that - limit)/kappa^2 = 2.0084781
+kappa 0.1: |omega_0|/kappa^4 = 34.68091775545, (that - limit)/kappa^2 = 2.0083078
+kappa 0.3: |omega_0|/kappa^4 = 34.841459316767, (that - limit)/kappa^2 = 2.0069404
+kappa 0.7: |omega_0|/kappa^4 = 35.64099795951, (that - limit)/kappa^2 = 2.0003332
+kappa 1: |omega_0|/kappa^4 = 36.653267044654, (that - limit)/kappa^2 = 1.9924324
+kappa 2: |omega_0|/kappa^4 = 42.483234970719, (that - limit)/kappa^2 = 1.9556001

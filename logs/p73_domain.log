@@ -1,0 +1,10 @@
+beta_x in [0.618028866, 0.618028868]: signs 1 1, slope < 0: 1
+(b) kappa_end' <= -0.1411 on [0.02, beta_x], 30000 intervals: 1
+    second derivative of kappa_end on [0, 0.02] in [-7.071, -7.062]: negative 1
+    rho_end(0) in [0.523598775598, 0.523598775598] (pi/6 = 0.523598775598), kappa_end(0) in [2.456739397217, 2.456739397218] (4 pi/3 - sqrt 3 = 2.456739397218)
+(c) d_rho T < 0: boxes outside the domain sin(psi) <= 1: 31, with m < 0: 345, with d_rho T < 0: 10604, touching rho = 0 with d_rho^2 T < 0: 54: 1; largest rho_end 0.523599
+    T+2 on the end curve: + , zero, - , zero, +: 1 (phase 4); T on the last piece >= 0.7006
+    beta_1 = 0.399374476509, beta_2 = 0.582441626921 (within 1e-11: 1); kappa there 1.840827, 0.992826
+    kappa_pd' <= -2.5610 on [beta_1, beta_2] and kappa_end(beta - 0.013) > kappa_pd(beta), 3000 intervals: 1
+(e) kappa = 2: rho_end = 0.476422882354, beta from 0.465903555588 to 0.347829754923; d beta/d rho < 0 and d T/d rho < 0 (divided by rho near 0): 1; T >= -1.6475
+    limit of the rotation number at the end 0.402712545

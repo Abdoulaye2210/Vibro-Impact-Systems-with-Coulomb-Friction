@@ -1,0 +1,14 @@
+areas of the two sampled sets: 0.00484, 0.00441
+law 0 mu 0.0005: survivors after 1e3, 1e4, 1e5, 2e5 periods: [148, 20, 0, 0], median 2758
+law 0 mu 0.0010: survivors after 1e3, 1e4, 1e5, 2e5 periods: [99, 0, 0, 0], median 993
+law 0 mu 0.0020: survivors after 1e3, 1e4, 1e5, 2e5 periods: [55, 0, 0, 0], median 505
+law 0 mu 0.0030: survivors after 1e3, 1e4, 1e5, 2e5 periods: [20, 0, 0, 0], median 269
+law 0 mu 0.0050: survivors after 1e3, 1e4, 1e5, 2e5 periods: [7, 0, 0, 0], median 84
+law 0 mu 0.0070: survivors after 1e3, 1e4, 1e5, 2e5 periods: [0, 0, 0, 0], median 37
+law 0 mu 0.0100: survivors after 1e3, 1e4, 1e5, 2e5 periods: [0, 0, 0, 0], median 20
+law 0 mu 0.0140: survivors after 1e3, 1e4, 1e5, 2e5 periods: [0, 0, 0, 0], median 12
+law 0 mu 0.0200: survivors after 1e3, 1e4, 1e5, 2e5 periods: [0, 0, 0, 0], median 6
+law 1 mu 0.0020: survivors after 1e3, 1e4, 1e5, 2e5 periods: [149, 126, 108, 106], median 200000
+law 1 mu 0.0050: survivors after 1e3, 1e4, 1e5, 2e5 periods: [101, 74, 64, 63], median 1079
+law 1 mu 0.0100: survivors after 1e3, 1e4, 1e5, 2e5 periods: [62, 58, 54, 54], median 34
+law 1 mu 0.0200: survivors after 1e3, 1e4, 1e5, 2e5 periods: [1, 1, 1, 1], median 7

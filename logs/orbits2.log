@@ -1,0 +1,57 @@
+type 3, beta = 0.1, kappa = 60, 1 flights in 3 half periods: exactly one fixed point of g^1 in a box of radius 1.0e-07 around (0.490694889164, 6.553365127821): 1
+  phase [0.490694889164, 0.490694889164], speed [6.553365127821, 6.553365127821], smallest speed >= 5.283271, trace in [-0.536927792, -0.536927792]
+  elliptic, cos theta in [-0.268463896, -0.268463896], b1 in [-0.063972714, -0.063972714], b1 != 0: 1
+type 3, partner, beta = 0.1, kappa = 60, 1 flights in 3 half periods: exactly one fixed point of g^1 in a box of radius 1.0e-07 around (-3.632287542754, 6.179030319531): 1
+  phase [-3.632287542754, -3.632287542754], speed [6.179030319531, 6.179030319531], smallest speed >= 5.124957, trace in [4.690618635, 4.690618635]
+type 2, beta = 0.05, kappa = 40, 2 flights in 4 half periods: exactly one fixed point of g^2 in a box of radius 1.0e-07 around (0.521174986743, 6.357614074557): 1
+  phase [0.521174986742, 0.521174986743], speed [6.357614074557, 6.357614074557], smallest speed >= 4.963063, trace in [-0.864912018, -0.864912018]
+  elliptic, cos theta in [-0.432456009, -0.432456009], b1 in [2.2670109, 2.267011], b1 != 0: 1
+type 2, partner, beta = 0.05, kappa = 40, 2 flights in 4 half periods: exactly one fixed point of g^2 in a box of radius 1.0e-07 around (1.588235421920, 6.338445912890): 1
+  phase [1.588235421920, 1.588235421920], speed [6.338445912890, 6.338445912890], smallest speed >= 4.495299, trace in [4.985201202, 4.985201202]
+type 5/3, beta = 0.02, kappa = 50, 3 flights in 5 half periods: exactly one fixed point of g^3 in a box of radius 1.0e-07 around (0.511179406898, 9.095902201678): 1
+  phase [0.511179406897, 0.511179406898], speed [9.095902201678, 9.095902201678], smallest speed >= 7.648135, trace in [0.910651864, 0.910651864]
+  elliptic, cos theta in [0.455325932, 0.455325932], b1 in [-1.3506871, -1.3506871], b1 != 0: 1
+type 5/3, partner, beta = 0.02, kappa = 50, 3 flights in 5 half periods: exactly one fixed point of g^3 in a box of radius 1.0e-07 around (1.054455546018, 9.138902515653): 1
+  phase [1.054455546018, 1.054455546019], speed [9.138902515653, 9.138902515653], smallest speed >= 7.321576, trace in [3.107469523, 3.107469523]
+type 7/3, beta = 0.02, kappa = 60, 3 flights in 7 half periods: exactly one fixed point of g^3 in a box of radius 1.0e-07 around (0.529080700049, 8.606632102635): 1
+  phase [0.529080700048, 0.529080700050], speed [8.606632102635, 8.606632102636], smallest speed >= 6.326666, trace in [-0.965904801, -0.965904801]
+  elliptic, cos theta in [-0.482952401, -0.482952400], b1 in [103.6509, 103.65183], b1 != 0: 1
+type 7/3, partner, beta = 0.02, kappa = 60, 3 flights in 7 half periods: exactly one fixed point of g^3 in a box of radius 1.0e-07 around (1.127923137601, 8.578074107853): 1
+  phase [1.127923137600, 1.127923137602], speed [8.578074107853, 8.578074107854], smallest speed >= 6.402306, trace in [5.079738278, 5.079738278]
+type 3/2, beta = 0.005, kappa = 60, 4 flights in 6 half periods: exactly one fixed point of g^4 in a box of radius 1.0e-07 around (0.281587667612, 11.822662685348): 1
+  phase [0.281587667611, 0.281587667614], speed [11.822662685348, 11.822662685348], smallest speed >= 10.554031, trace in [1.260323782, 1.260323783]
+  elliptic, cos theta in [0.630161891, 0.630161891], b1 in [-0.69187756, -0.6918775], b1 != 0: 1
+type 3/2, partner, beta = 0.005, kappa = 60, 4 flights in 6 half periods: exactly one fixed point of g^4 in a box of radius 1.0e-07 around (0.927729799180, 11.935725247386): 1
+  phase [0.927729799179, 0.927729799182], speed [11.935725247386, 11.935725247387], smallest speed >= 10.147945, trace in [2.746752958, 2.746752958]
+type 1/3, beta = 0.005, kappa = 0.8, 3 flights in 1 half periods: exactly one fixed point of g^3 in a box of radius 1.0e-07 around (0.115929794928, 1.291228827455): 1
+  phase [0.115929794923, 0.115929794933], speed [1.291228827454, 1.291228827455], smallest speed >= 0.436016, trace in [0.964967142, 0.964967190]
+  elliptic, cos theta in [0.482483560, 0.482483606], b1 in [-3.7009062, -3.6964351], b1 != 0: 1
+type 1/3, partner, beta = 0.005, kappa = 0.8, 3 flights in 1 half periods: exactly one fixed point of g^3 in a box of radius 1.0e-07 around (1.071401500364, 1.118463812404): 1
+  phase [1.071401500356, 1.071401500371], speed [1.118463812402, 1.118463812406], smallest speed >= 0.155590, trace in [3.850724914, 3.850725175]
+type 1/2, partner, beta = 0.0001, kappa = 4, 4 flights in 2 half periods: exactly one fixed point of g^4 in a box of radius 1.0e-07 around (-0.295796805657, 3.492885833814): 1
+  phase [-0.295796805906, -0.295796805408], speed [3.492885833765, 3.492885833864], smallest speed >= 1.596079, trace in [2.005823350, 2.005823722]
+type 1/2, beta = 0.0001, kappa = 4, 4 flights in 2 half periods: exactly one fixed point of g^4 in a box of radius 1.0e-07 around (1.207125548562, 3.047677342687): 1
+  phase [1.207125548167, 1.207125548958], speed [3.047677342388, 3.047677342986], smallest speed >= 1.703212, trace in [1.994193381, 1.994194069]
+  elliptic, cos theta in [0.997096612, 0.997097113], b1 in [-8768.601, 8432.59], b1 != 0: 0
+period 2T, beta = 0.42, kappa = 1.78, 4 flights in 4 half periods: exactly one fixed point of g^4 in a box of radius 1.0e-07 around (1.286138036462, 0.850121700212): 1
+  phase [1.286138036182, 1.286138036742], speed [0.850121700131, 0.850121700292], smallest speed >= 0.000705, trace in [1.592995929, 1.593077971]
+  elliptic, cos theta in [0.796491038, 0.796545913], b1 in [-29967.58, -19861.515], b1 != 0: 1
+period 2T, beta = 0.45, kappa = 1.68, 4 flights in 4 half periods: exactly one fixed point of g^4 in a box of radius 3.0e-08 around (1.227844999954, 0.808949158770): 1
+  phase [1.227844999586, 1.227845000322], speed [0.808949158641, 0.808949158900], smallest speed >= 0.005886, trace in [0.898625672, 0.898907234]
+  elliptic, cos theta in [0.449285110, 0.449481343], b1 in [-27653.174, -1904.8547], b1 != 0: 1
+period 2T, beta = 0.5, kappa = 1.49, 4 flights in 4 half periods: exactly one fixed point of g^4 in a box of radius 9.0e-09 around (1.296758693188, 0.687254507983): 1
+  phase [1.296758692091, 1.296758694285], speed [0.687254507514, 0.687254508452], smallest speed >= 0.019016, trace in [1.240152240, 1.242213208]
+  elliptic, cos theta in [0.619950434, 0.621232289], b1 in [-2735197.7, 2542229.8], b1 != 0: 0
+period 2T, beta = 0.5, kappa = 1.48, 4 flights in 4 half periods: exactly one fixed point of g^4 in a box of radius 1.0e-07 around (1.401206370632, 0.640531758613): 1
+  phase [1.401206370567, 1.401206370697], speed [0.640531758574, 0.640531758652], smallest speed >= 0.013054, trace in [-0.038042711, -0.037927814]
+  elliptic, cos theta in [-0.019013520, -0.018971742], b1 in [-14588.87, -12606.422], b1 != 0: 1
+period 2T, beta = 0.5, kappa = 1.465, 4 flights in 4 half periods: exactly one fixed point of g^4 in a box of radius 1.0e-07 around (1.428362477060, 0.623990033315): 1
+  phase [1.428362477052, 1.428362477068], speed [0.623990033306, 0.623990033325], smallest speed >= 0.005871, trace in [-2.056269368, -2.056247296]
+period 2T, beta = 0.55, kappa = 1.21, 4 flights in 4 half periods: exactly one fixed point of g^4 in a box of radius 1.0e-07 around (1.460570868858, 0.488950941142): 1
+  phase [1.460570868837, 1.460570868880], speed [0.488950941110, 0.488950941174], smallest speed >= 0.006807, trace in [-1.525994728, -1.525742072]
+  elliptic, cos theta in [-0.762963342, -0.762905058], b1 in [-633179.43, -386858.89], b1 != 0: 1
+period 2T, beta = 0.57, kappa = 1.08, 4 flights in 4 half periods: exactly one fixed point of g^4 in a box of radius 9.0e-09 around (1.467567808341, 0.431386740672): 1
+  phase [1.467567808157, 1.467567808525], speed [0.431386740540, 0.431386740805], smallest speed >= 0.001224, trace in [-0.517565835, -0.514748635]
+  elliptic, cos theta in [-0.258418876, -0.257738358], b1 in [-1079908.8, 1215577.2], b1 != 0: 0
+21 of 21 orbits proved
+processor time: 0.015 s

@@ -1,0 +1,9 @@
+A: omega = [0.27639320225002103036 +/- 9.18e-22], gamma = 0.276393 (smallest k dist(k omega) for k < 20000: 0.276393)
+  |K0'| <= 22.5112, |DF| <= 16.3022, |D2F| <= 35.0861, |K0'.K0'| >= 5.9026 on 81920 boxes; 32 s
+  |F o K0 - K0(. + omega)| <= 1.5216 on the larger strip, 327680 boxes; 102 s
+  error on the strip: [8.746e-63 +/- 1.88e-67] (largest value on the grid 3.9e-77); mean of t0 = [0.00843100 +/- 7.63e-9]; 109 s
+  nu = 3.8137, tbar = 474.203, s = 118.61, D = [1.177e+24 +/- 1.29e+19], Y = [2.430e+49 +/- 2.28e+45]; 512 Y eps = [1.09e-10 +/- 1.74e-13], 2 D eps/(r delta0) = [2.47e-22 +/- 5.97e-26]: True
+  |c_1| >= 1.0028, sum of the others <= 0.6883: winding number one True; |K0| (Euclidean) >= 0.8016; |K - K0| <= [2.06e-38 +/- 1.18e-41]
+  phases on the curve in (0.98857, 1.19722); speed along the flights >= 0.0024; 115 s
+  area = [0.004241214096813252 +/- 2.31e-19]; in the interval of the theorem: True; 115 s
+  all hypotheses of Theorem G.1 hold: True

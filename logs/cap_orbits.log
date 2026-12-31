@@ -1,0 +1,156 @@
+ball arithmetic with 300 bits; Taylor degree 5
+type q = 3/1, order m = 1, beta = 0.1, kappa = 60
+  exactly one orbit in the box of radius 1e-20: True
+  phases [0.490694889163938 +/- 9.49e-17]
+  speeds [6.55336512782080 +/- 1.05e-15]
+  crossing times / pi [3.000000000 +/- 3e-14], sum [3.000000000 +/- 3e-14]
+  smallest speed on the flights >= 5.283271, no velocity zero: True
+  trace of D g^m in [-0.53692779159046 +/- 3.92e-15]
+  elliptic, theta/(2 pi) in [0.293258000363 +/- 7.24e-14], |lambda^3-1| >= 0.73756, |lambda^4-1| >= 1.03443, b1 in [-0.0639727139725 +/- 1.80e-14], b1 != 0: True
+type q = 3/1, order m = 1, beta = 0.1, kappa = 60
+  exactly one orbit in the box of radius 1e-20: True
+  phases [-3.63228754275373 +/- 1.15e-15]
+  speeds [6.17903031953083 +/- 2.09e-15]
+  crossing times / pi [3.000000000 +/- 3e-14], sum [3.000000000 +/- 3e-14]
+  smallest speed on the flights >= 5.124956, no velocity zero: True
+  trace of D g^m in [4.6906186345547 +/- 4.05e-14]
+type q = 2/1, order m = 2, beta = 0.05, kappa = 40
+  exactly one orbit in the box of radius 1e-20: True
+  phases [0.521174986742522 +/- 2.11e-16], [3.32638274761607 +/- 2.06e-15]
+  speeds [6.35761407455715 +/- 7.46e-16], [6.37443331919296 +/- 3.13e-15]
+  crossing times / pi [1.892925363 +/- 8.56e-11], [2.107074637 +/- 8.56e-11], sum [4.000000000 +/- 3e-14]
+  smallest speed on the flights >= 4.963062, no velocity zero: True
+  trace of D g^m in [-0.86491201798100 +/- 4.38e-15]
+  elliptic, theta/(2 pi) in [0.321176460870 +/- 2.33e-13], |lambda^3-1| >= 0.22865, |lambda^4-1| >= 1.55970, b1 in [2.26701094286 +/- 2.25e-12], b1 != 0: True
+type q = 2/1, order m = 2, beta = 0.05, kappa = 40
+  exactly one orbit in the box of radius 1e-20: True
+  phases [1.58823542191974 +/- 1.30e-15], [3.89714205341956 +/- 1.71e-15]
+  speeds [6.33844591289007 +/- 2.51e-15], [6.38008021399457 +/- 1.15e-15]
+  crossing times / pi [1.734947807 +/- 8.18e-11], [2.265052193 +/- 8.18e-11], sum [4.000000000 +/- 3e-14]
+  smallest speed on the flights >= 4.495299, no velocity zero: True
+  trace of D g^m in [4.9852012023483 +/- 2.05e-14]
+type q = 5/3, order m = 3, beta = 0.02, kappa = 50
+  exactly one orbit in the box of radius 1e-20: True
+  phases [0.511179406897689 +/- 3.81e-16], [2.61549410397660 +/- 4.47e-15], [4.12843619275531 +/- 2.68e-15]
+  speeds [9.09590220167775 +/- 3.62e-15], [9.98235358600273 +/- 1.71e-15], [9.55713629582573 +/- 3.40e-15]
+  crossing times / pi [1.669824172 +/- 2.78e-10], [1.481584424 +/- 8.19e-11], [1.848591404 +/- 1.97e-10], sum [5.000000000 +/- 3e-14]
+  smallest speed on the flights >= 7.648135, no velocity zero: True
+  trace of D g^m in [0.91065186408891 +/- 3.49e-15]
+  elliptic, theta/(2 pi) in [0.174761368807 +/- 8.30e-14], |lambda^3-1| >= 1.99418, |lambda^4-1| >= 1.62155, b1 in [-1.35068712076 +/- 2.38e-12], b1 != 0: True
+type q = 5/3, order m = 3, beta = 0.02, kappa = 50
+  exactly one orbit in the box of radius 1e-20: True
+  phases [1.05445554601841 +/- 8.14e-16], [2.88597012116070 +/- 4.89e-15], [4.44856440148888 +/- 3.94e-15]
+  speeds [9.13890251565324 +/- 2.56e-15], [10.1619196915567 +/- 4.54e-14], [9.35528402657878 +/- 2.79e-15]
+  crossing times / pi [1.582989196 +/- 4.26e-11], [1.497389208 +/- 4.78e-10], [1.919621597 +/- 4.81e-10], sum [5.000000000 +/- 3e-14]
+  smallest speed on the flights >= 7.321575, no velocity zero: True
+  trace of D g^m in [3.1074695226802 +/- 4.35e-14]
+type q = 5/3, order m = 3, beta = 0.12, kappa = 9
+  exactly one orbit in the box of radius 1e-20: True
+  phases [0.602183591647468 +/- 3.59e-16], [2.72341867068249 +/- 2.06e-15], [3.17165516545608 +/- 3.68e-15]
+  speeds [1.44238360285869 +/- 2.33e-15], [1.78338005490256 +/- 4.31e-15], [1.72863503138553 +/- 1.17e-15]
+  crossing times / pi [1.675210097 +/- 4.24e-10], [1.142678108 +/- 3.66e-10], [2.182111796 +/- 2.12e-10], sum [5.000000000 +/- 3e-14]
+  smallest speed on the flights >= 0.129489, no velocity zero: True
+  trace of D g^m in [-250.10133305798 +/- 2.63e-12]
+type q = 7/3, order m = 3, beta = 0.02, kappa = 60
+  exactly one orbit in the box of radius 1e-20: True
+  phases [0.529080700048700 +/- 3.43e-16], [4.04847797738952 +/- 1.90e-15], [8.89798946494738 +/- 1.47e-15]
+  speeds [8.60663210263544 +/- 1.78e-15], [8.19056395928426 +/- 1.10e-15], [7.74591341301016 +/- 2.03e-15]
+  crossing times / pi [2.120258947 +/- 2.15e-10], [2.543647450 +/- 3.49e-10], [2.336093604 +/- 4.38e-10], sum [7.000000000 +/- 3e-14]
+  smallest speed on the flights >= 6.326665, no velocity zero: True
+  trace of D g^m in [-0.96590480112356 +/- 3.26e-15]
+  elliptic, theta/(2 pi) in [0.330217794862 +/- 3.79e-13], |lambda^3-1| >= 0.05871, |lambda^4-1| >= 1.69158, b1 in [103.651366946 +/- 1.61e-10], b1 != 0: True
+type q = 7/3, order m = 3, beta = 0.02, kappa = 60
+  exactly one orbit in the box of radius 1e-20: True
+  phases [1.12792313760108 +/- 2.78e-15], [4.36678119037628 +/- 3.39e-15], [9.16459528233417 +/- 3.82e-15]
+  speeds [8.57807410785340 +/- 7.23e-16], [8.41311949326677 +/- 1.74e-15], [7.57071871832929 +/- 3.48e-15]
+  crossing times / pi [2.030960538 +/- 1.45e-10], [2.527191658 +/- 4.58e-10], [2.441847804 +/- 3.14e-10], sum [7.000000000 +/- 3e-14]
+  smallest speed on the flights >= 6.402305, no velocity zero: True
+  trace of D g^m in [5.0797382783217 +/- 1.50e-14]
+type q = 3/2, order m = 4, beta = 0.005, kappa = 60
+  exactly one orbit in the box of radius 1e-20: True
+  phases [0.281587667612271 +/- 2.62e-16], [2.13855821987517 +/- 1.45e-15], [3.24883278144142 +/- 1.54e-15], [4.45410289133034 +/- 2.63e-15]
+  speeds [11.8226626853478 +/- 2.82e-14], [12.9186576253161 +/- 3.99e-14], [13.6334702145414 +/- 4.52e-14], [12.5378720345303 +/- 4.36e-14]
+  crossing times / pi [1.591092085 +/- 1.38e-10], [1.353411369 +/- 3.25e-10], [1.383649391 +/- 5.00e-10], [1.671847154 +/- 3.82e-11], sum [6.000000000 +/- 3e-14]
+  smallest speed on the flights >= 10.554030, no velocity zero: True
+  trace of D g^m in [1.2603237825227 +/- 4.28e-14]
+  elliptic, theta/(2 pi) in [0.141494256695 +/- 3.97e-14], |lambda^3-1| >= 1.94397, |lambda^4-1| >= 1.95719, b1 in [-0.691877528842 +/- 2.05e-13], b1 != 0: True
+type q = 3/2, order m = 4, beta = 0.005, kappa = 60
+  exactly one orbit in the box of radius 1e-20: True
+  phases [0.927729799180353 +/- 1.58e-16], [2.48636031789125 +/- 1.04e-15], [3.53149141596938 +/- 4.99e-15], [4.90035956391578 +/- 2.68e-16]
+  speeds [11.9357252473865 +/- 3.40e-14], [13.3218282849106 +/- 2.16e-14], [13.5301433688005 +/- 1.13e-14], [12.1451108012110 +/- 1.83e-14]
+  crossing times / pi [1.496127503 +/- 1.35e-11], [1.332675561 +/- 1.24e-10], [1.435724264 +/- 3.74e-10], [1.735472672 +/- 2.64e-10], sum [6.000000000 +/- 3e-14]
+  smallest speed on the flights >= 10.147944, no velocity zero: True
+  trace of D g^m in [2.7467529576572 +/- 2.13e-14]
+type q = 1/3, order m = 3, beta = 0.005, kappa = 0.8
+  exactly one orbit in the box of radius 1e-20: True
+  phases [0.115929794927607 +/- 1.41e-16], [-2.12153905205112 +/- 2.97e-15], [-3.98110832824993 +/- 4.38e-15]
+  speeds [1.29122882745466 +/- 2.44e-15], [0.550242426567906 +/- 3.89e-16], [0.436015999223101 +/- 1.32e-16]
+  crossing times / pi [0.2877915460 +/- 2.16e-11], [0.4080807153 +/- 4.23e-11], [0.3041277387 +/- 2.08e-11], sum [1.000000000 +/- 1e-14]
+  smallest speed on the flights >= 0.436015, no velocity zero: True
+  trace of D g^m in [0.96496716582695 +/- 2.04e-15]
+  elliptic, theta/(2 pi) in [0.169867403477 +/- 4.19e-13], |lambda^3-1| >= 1.99909, |lambda^4-1| >= 1.69043, b1 in [-3.69867069042 +/- 4.98e-12], b1 != 0: True
+type q = 1/3, order m = 3, beta = 0.005, kappa = 0.8
+  exactly one orbit in the box of radius 1e-20: True
+  phases [1.07140150036382 +/- 4.69e-15], [-1.28998737577234 +/- 1.68e-15], [-3.23253095212864 +/- 4.0e-18]
+  speeds [1.11846381240425 +/- 5.11e-16], [1.03160376466064 +/- 4.17e-15], [0.155589964072297 +/- 9.62e-17]
+  crossing times / pi [0.2483465756 +/- 1.43e-12], [0.3816691753 +/- 2.98e-12], [0.3699842491 +/- 4.41e-12], sum [1.000000000 +/- 1e-14]
+  smallest speed on the flights >= 0.155589, no velocity zero: True
+  trace of D g^m in [3.8507250446532 +/- 1.24e-14]
+type q = 1/2, order m = 4, beta = 0.0001, kappa = 4
+  exactly one orbit in the box of radius 1e-20: True
+  phases [-0.295796805656974 +/- 3.76e-16], [-2.02659685420513 +/- 4.81e-16], [-3.33360851593842 +/- 4.36e-15], [-4.75957076918222 +/- 1.32e-16]
+  speeds [3.49288583381427 +/- 1.24e-15], [2.30333367268091 +/- 1.68e-15], [1.59607937108282 +/- 5.00e-15], [2.78563304918099 +/- 2.31e-15]
+  crossing times / pi [0.4490692335 +/- 3.98e-11], [0.5839652667 +/- 1.28e-11], [0.5461021175 +/- 3.25e-11], [0.4208633823 +/- 2.02e-11], sum [2.000000000 +/- 1e-14]
+  smallest speed on the flights >= 1.596079, no velocity zero: True
+  trace of D g^m in [2.0058235358433 +/- 3.24e-14]
+type q = 1/2, order m = 4, beta = 0.0001, kappa = 4
+  exactly one orbit in the box of radius 1e-20: True
+  phases [1.20712554856289 +/- 2.98e-16], [-0.639124685298604 +/- 4.05e-16], [-2.29681930653392 +/- 4.46e-15], [-3.56408020133900 +/- 4.31e-15]
+  speeds [3.04767734268685 +/- 4.66e-15], [3.38565208255816 +/- 1.64e-15], [2.04118990997524 +/- 2.00e-15], [1.70321236195144 +/- 3.35e-15]
+  crossing times / pi [0.4123202982 +/- 7.26e-12], [0.4723394138 +/- 1.29e-11], [0.5966183288 +/- 9.43e-12], [0.5187219592 +/- 1.08e-11], sum [2.000000000 +/- 1e-14]
+  smallest speed on the flights >= 1.703212, no velocity zero: True
+  trace of D g^m in [1.9941937250054 +/- 4.39e-14]
+  elliptic, theta/(2 pi) in [0.0121303702289 +/- 3.82e-14], |lambda^3-1| >= 0.22815, |lambda^4-1| >= 0.30369, b1 in [-13.4906442742 +/- 1.74e-11], b1 != 0: True
+type q = 2/1, order m = 2, beta = 0.1, kappa = 14
+  exactly one orbit in the box of radius 1e-20: True
+  phases [0.580287584122655 +/- 4.21e-16], [3.06145283638676 +/- 3.75e-15]
+  speeds [2.19421263551570 +/- 1.74e-15], [2.26025537564827 +/- 2.24e-16]
+  crossing times / pi [1.789779429 +/- 5.14e-11], [2.210220571 +/- 5.14e-11], sum [4.000000000 +/- 3e-14]
+  smallest speed on the flights >= 0.856052, no velocity zero: True
+  trace of D g^m in [-22.745262422561 +/- 2.64e-13]
+type q = 2/1, order m = 2, beta = 0.1, kappa = 14
+  exactly one orbit in the box of radius 1e-20: True
+  phases [2.00265232494038 +/- 4.77e-15], [3.42525337205398 +/- 4.26e-15]
+  speeds [2.08532812836552 +/- 2.10e-15], [2.25722728901314 +/- 3.68e-15]
+  crossing times / pi [1.452827977 +/- 3.92e-10], [2.547172023 +/- 3.92e-10], sum [4.000000000 +/- 3e-14]
+  smallest speed on the flights >= 0.529478, no velocity zero: True
+  trace of D g^m in [30.205600329141 +/- 4.37e-13]
+type q = 5/3, order m = 3, beta = 0.1, kappa = 14
+  exactly one orbit in the box of radius 1e-20: True
+  phases [0.645265504742234 +/- 3.64e-16], [2.67620345599479 +/- 1.35e-15], [3.40957159870159 +/- 4.43e-15]
+  speeds [2.34551191141594 +/- 2.07e-15], [2.87844007370900 +/- 3.12e-15], [2.67493157537767 +/- 4.12e-15]
+  crossing times / pi [1.646467628 +/- 1.10e-10], [1.233438330 +/- 3.59e-11], [2.120094042 +/- 1.46e-10], sum [5.000000000 +/- 3e-14]
+  smallest speed on the flights >= 0.960703, no velocity zero: True
+  trace of D g^m in [-60.460043188179 +/- 4.56e-13]
+type q = 5/3, order m = 3, beta = 0.1, kappa = 14
+  exactly one orbit in the box of radius 1e-20: True
+  phases [1.80941692272346 +/- 4.55e-15], [2.88250965354966 +/- 1.14e-15], [3.59993375835254 +/- 4.84e-15]
+  speeds [2.27536053268390 +/- 1.70e-15], [3.08175119720890 +/- 3.67e-15], [2.50958274615758 +/- 4.98e-16]
+  crossing times / pi [1.341576025 +/- 1.40e-11], [1.228363185 +/- 1.46e-10], [2.430060790 +/- 1.60e-10], sum [5.000000000 +/- 3e-14]
+  smallest speed on the flights >= 0.636712, no velocity zero: True
+  trace of D g^m in [73.875416411015 +/- 5.58e-14]
+type q = 3/1, order m = 1, beta = 0.1, kappa = 14
+  exactly one orbit in the box of radius 1e-20: True
+  phases [0.490694889163938 +/- 9.49e-17]
+  speeds [1.67261353966934 +/- 1.99e-15]
+  crossing times / pi [3.000000000 +/- 3e-14], sum [3.000000000 +/- 3e-14]
+  smallest speed on the flights >= 0.402519, no velocity zero: True
+  trace of D g^m in [-7.9397820996326 +/- 4.16e-14]
+type q = 3/1, order m = 1, beta = 0.1, kappa = 14
+  exactly one orbit in the box of radius 1e-20: True
+  phases [-3.63228754275373 +/- 1.15e-15]
+  speeds [1.29827873137937 +/- 9.48e-16]
+  crossing times / pi [3.000000000 +/- 3e-14], sum [3.000000000 +/- 3e-14]
+  smallest speed on the flights >= 0.244205, no velocity zero: True
+  trace of D g^m in [14.805735563075 +/- 2.53e-13]
+processor time: 0.379 s

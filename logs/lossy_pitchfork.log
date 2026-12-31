@@ -1,0 +1,16 @@
+beta = 0.30, kappa = 2.3
+S1 at beta = 0.3, kappa = 2.3: tr M + 1 + e^2 changes its sign in e_p in [0.611344526138, 0.611344526138]
+S1 attracting for 0.024100000 <= e <= 0.611344525138: 1 (2447 intervals), smallest speed >= 0.00003
+beta = 0.40, kappa = 2.0
+S1 at beta = 0.4, kappa = 2: tr M + 1 + e^2 changes its sign in e_p in [0.631452618406, 0.631452618411]
+S1 attracting for 0.138700000 <= e <= 0.631452617406: 1 (2894 intervals), smallest speed >= 0.06412
+beta = 0.40, kappa = 1.9
+S1 at beta = 0.4, kappa = 1.9: tr M + 1 + e^2 changes its sign in e_p in [0.537471545924, 0.537471545925]
+S1 attracting for 0.092500000 <= e <= 0.537471544924: 1 (2036 intervals), smallest speed >= 0.02372
+beta = 0.45, kappa = 1.8
+S1 at beta = 0.45, kappa = 1.8: tr M + 1 + e^2 changes its sign in e_p in [0.642560403506, 0.642560403507]
+S1 attracting for 0.206500000 <= e <= 0.642560402506: 1 (3263 intervals), smallest speed >= 0.08265
+beta = 0.50, kappa = 1.6
+S1 at beta = 0.5, kappa = 1.6: tr M + 1 + e^2 changes its sign in e_p in [0.709332376307, 0.709332376308]
+S1 attracting for 0.308000000 <= e <= 0.709332375307: 1 (5089 intervals), smallest speed >= 0.09044
+processor time: 0.069 s

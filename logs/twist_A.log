@@ -1,0 +1,13 @@
+   0.050244 reached: 86 intervals, b2 in [-11581, -6340.13], 1 s
+   0.100542 reached: 167 intervals, b2 in [-16562.3, -3611.77], 2 s
+   0.150104 reached: 249 intervals, b2 in [-23203, -1543.25], 4 s
+   0.200347 reached: 340 intervals, b2 in [-23000, -9974.12], 5 s
+   0.250134 reached: 427 intervals, b2 in [-33000, -15100], 7 s
+   0.300062 reached: 534 intervals, b2 in [-54881.7, -22909.9], 8 s
+   0.350101 reached: 687 intervals, b2 in [-116619, -25648.7], 11 s
+   0.400047 reached: 897 intervals, b2 in [-246181, -55827.2], 16 s
+   0.450076 reached: 1174 intervals, b2 in [-541059, -254574], 23 s
+   0.500049 reached: 1735 intervals, b2 in [-2.8198e+06, -60964.1], 36 s
+   0.550003 reached: 3267 intervals, b2 in [-1.42357e+07, -4.62842e+06], 88 s
+A: 0 <= beta <= 0.600000: zero of b1 with b2 <= -7.21584 and smallest speed >= 0.001760: 1 (11852 intervals, smallest 1.3e-06, 363 s); at the end r = 0.14747577, kappa = 0.87882356
+processor time: 362.725 s

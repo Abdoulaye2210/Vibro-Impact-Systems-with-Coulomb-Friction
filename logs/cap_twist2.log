@@ -1,0 +1,62 @@
+ball arithmetic with 300 bits; Taylor degree 5
+
+cross-check with Table 22: S1 at (0.5, 2), reduced map g
+  S1: theta in [2.661017841743379 +/- 1.39e-16], cos(theta) in [-0.88672934011798 +/- 4.68e-15]
+     b1 in [-36.163273067569 +/- 4.41e-13]
+     b2 in [2445.3543885659 +/- 1.88e-11]
+     area preservation: det - 1 in [+/- 7.10e-88], Re(lb c1) in [+/- 1.13e-83], Re(lb c2) + |c1|^2/2 in [+/- 1.49e-80], |h20 + conj(h11)|^2 in [+/- 4.19e-170]
+     |h20|^2 - |h02|^2 in [-9.86154221572 +/- 4.45e-12]
+     |lambda^m - 1| >= 0.722036 for m = 1,...,6; smallest divisor used >= 0.722036; nonresonant terms left <= 3.0e-80
+
+asymmetric motion A, return map G, kappa = 2, single parameter values
+ beta = 0.42: rho in [-0.30423258001797 +/- 1.29e-15], unique in its box: True; speed on the two flights >= 0.564816, 0.132018
+  A: theta in [1.491744695259283 +/- 7.83e-17], cos(theta) in [0.078969322869630 +/- 2.11e-17]
+     b1 in [-89.185696351865 +/- 4.34e-13]
+     b2 in [44652.885502948 +/- 3.90e-10]
+     area preservation: det - 1 in [+/- 1.75e-85], Re(lb c1) in [+/- 9.36e-82], Re(lb c2) + |c1|^2/2 in [+/- 6.14e-78], |h20 + conj(h11)|^2 in [+/- 3.36e-166]
+     |h20|^2 - |h02|^2 in [2.74716863784 +/- 1.59e-12]
+     |lambda^m - 1| >= 0.314891 for m = 1,...,6; smallest divisor used >= 0.314891; nonresonant terms left <= 1.9e-77
+     d b1/d beta in [-3154.51651174 +/- 2.49e-9]
+ beta = 0.4: rho in [-0.36233756144745 +/- 4.32e-15], unique in its box: True; speed on the two flights >= 0.614166, 0.089139
+  A: theta in [1.803021380358501 +/- 4.50e-16], cos(theta) in [-0.23014341728696 +/- 4.45e-15]
+     b1 in [0.22695595407342 +/- 2.76e-15]
+     b2 in [-151476.71857416 +/- 9.04e-10]
+     area preservation: det - 1 in [+/- 1.06e-85], Re(lb c1) in [+/- 1.12e-81], Re(lb c2) + |c1|^2/2 in [+/- 4.87e-78], |h20 + conj(h11)|^2 in [+/- 1.31e-166]
+     |h20|^2 - |h02|^2 in [-120.695385869 +/- 4.49e-10]
+     |lambda^m - 1| >= 0.846556 for m = 1,...,6; smallest divisor used >= 0.846556; nonresonant terms left <= 9.2e-78
+     d b1/d beta in [-7956.60977265 +/- 3.74e-9]
+ beta = 0.40003: rho in [-0.36225847835951 +/- 4.88e-15], unique in its box: True; speed on the two flights >= 0.614097, 0.089199
+  A: theta in [1.802583932578521 +/- 2.75e-16], cos(theta) in [-0.22971769003232 +/- 3.77e-15]
+     b1 in [-0.011402305973147 +/- 7.01e-17]
+     b2 in [-151313.77320495 +/- 2.08e-9]
+     area preservation: det - 1 in [+/- 1.06e-85], Re(lb c1) in [+/- 1.12e-81], Re(lb c2) + |c1|^2/2 in [+/- 4.83e-78], |h20 + conj(h11)|^2 in [+/- 1.29e-166]
+     |h20|^2 - |h02|^2 in [-120.205992468 +/- 1.67e-10]
+     |lambda^m - 1| >= 0.847745 for m = 1,...,6; smallest divisor used >= 0.847745; nonresonant terms left <= 9.2e-78
+     d b1/d beta in [-7933.95864522 +/- 1.56e-9]
+ beta = 0.44: rho in [-0.22983210956595 +/- 3.42e-15], unique in its box: True; speed on the two flights >= 0.506006, 0.185067
+  A: theta in [1.112927748870724 +/- 2.26e-16], cos(theta) in [0.44203723391839 +/- 1.46e-15]
+     b1 in [-170.12669296494 +/- 3.42e-12]
+     b2 in [-33936.257873437 +/- 2.86e-10]
+     area preservation: det - 1 in [+/- 3.09e-85], Re(lb c1) in [+/- 5.14e-81], Re(lb c2) + |c1|^2/2 in [+/- 1.79e-77], |h20 + conj(h11)|^2 in [+/- 3.66e-165]
+     |h20|^2 - |h02|^2 in [48.3995954507 +/- 3.11e-11]
+     |lambda^m - 1| >= 0.391830 for m = 1,...,6; smallest divisor used >= 0.391830; nonresonant terms left <= 3.1e-77
+     d b1/d beta in [-6277.90878810 +/- 4.88e-9]
+
+all beta in [0.4, 0.40003], kappa = 2, 1200 subintervals
+  subinterval    0: b2 in [-1.51477e+5 +/- 0.675], d b1/d beta in [+/- 9.72e+3]
+  subinterval  200: b2 in [-1.51449e+5 +/- 0.776], d b1/d beta in [+/- 9.71e+3]
+  subinterval  400: b2 in [-1.51422e+5 +/- 0.594], d b1/d beta in [+/- 9.71e+3]
+  subinterval  600: b2 in [-1.51395e+5 +/- 0.428], d b1/d beta in [+/- 9.70e+3]
+  subinterval  800: b2 in [-1.51368e+5 +/- 0.371], d b1/d beta in [+/- 9.70e+3]
+  subinterval 1000: b2 in [-1.51341e+5 +/- 0.503], d b1/d beta in [+/- 9.69e+3]
+ checks passed on all subintervals: True
+ for every beta in [0.4, 0.40003] (bounds rounded outward):
+   -151477.0 <= b2 <= -151313.5
+   -9711.2 <= d b1/d beta <= -6182.5
+   -0.230171 <= cos(theta) <= -0.229690
+   |lambda^m - 1| >= 0.84647 for m = 1, ..., 6
+   speed along the motion >= 0.08913
+
+the zero beta_0 of b1 in (0.4, 0.40003), by certified signs of b1
+   beta_0 in (0.40002856294585942126, 0.40002856294585942127)
+   at beta_0: theta/(2 pi) in [0.286893478473 +/- 1.56e-13], d b1/d beta in [-7935.041249 +/- 1.24e-7], b2 in [-151321.5649 +/- 4.25e-5]

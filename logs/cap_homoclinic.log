@@ -1,0 +1,27 @@
+(beta, kappa) = (0.4, 2), F = omega = 1, l = -1, r = 1; 200 bits
+S1 = (0.3435260593420733710306158209429..., 0.7753195010106188149008409130147...), Krawczyk test on the square of half-side 1e-50
+multipliers 3.047327584538... and 0.328156383670..., impacts of S1 on the walls [1, -1]
+e_u = (0.7966510122730563, 0.6044395458971185), e_s = (0.421504862033758, 0.9068261417062825)
+matrices P^{-1} D Phi P on B: [3.04022, 3.05438] [-0.00209081, 0.00205786] / [-0.00726490, 0.00739835] [0.32730, 0.32903]
+their inverses:              [0.325672, 0.330672] [-0.00206813, 0.00210124] / [-0.00743526, 0.00730115] [3.02510, 3.06962], determinant at least 0.9950
+(H1) holds with the expansion constant 2.500 (lower bound 2.9356), slope of the image of the cone at most 0.00460
+(H2) holds with the expansion constant 2.500 (lower bound 2.6533), slope of the image of the cone at most 0.00289
+(H3): |b(Phi(z))| <= 0.332122 rho on B, a(Phi(z)) <= -3.049297 rho on the left edge, >= 3.042906 rho on the right edge
+  j  center                    half-length    half-thickness, image of the left and the right edge, bounds
+coordinate u of S1 in the frame of N_1: 3.5023
+  0  (0.3430481, 0.7749568)  l = 4.000e-04  d = 2.00e-05   u' <= -1.566  >= 2.476   |s'| <= 0.800   slope <= 0.2315
+  1  (0.3418515, 0.7740499)  l = 6.000e-04  d = 3.90e-06   u' <= -3.016  >= 3.017   |s'| <= 0.800   slope <= 0.2694
+  2  (0.3384176, 0.7714524)  l = 6.000e-04  d = 1.72e-06   u' <= -3.040  >= 3.041   |s'| <= 0.800   slope <= 0.5060
+  3  (0.3279097, 0.7635514)  l = 6.000e-04  d = 7.80e-07   u' <= -3.051  >= 3.052   |s'| <= 0.800   slope <= 0.8863
+  4  (0.2955697, 0.7396501)  l = 6.000e-04  d = 3.83e-07   u' <= -2.943  >= 2.947   |s'| <= 0.801   slope <= 0.9781
+  5  (0.1965061, 0.6695078)  l = 6.000e-04  d = 2.17e-07   u' <= -1.674  >= 1.684   |s'| <= 0.800   slope <= 1.3670
+  6  (-0.0466363, 0.5052146)  l = 6.000e-04  d = 3.42e-07   u' <= -3.715  >= 3.705   |s'| <= 0.801   slope <= 1.5166
+  7  (0.2365571, 0.5714195)  l = 6.000e-04  d = 1.75e-07   u' <= -2.350  >= 2.340   |s'| <= 0.801   slope <= 1.0298
+  8  (0.3073065, 0.6974625)  l = 6.000e-04  d = 1.19e-07   u' <= -2.779  >= 2.776   |s'| <= 0.800   slope <= 2.0201
+  9  (0.3313094, 0.7489541)  l = 6.000e-04  d = 1.25e-07   u' <= -2.999  >= 2.998   |s'| <= 0.801   slope <= 2.2468
+ 10  (0.3394751, 0.7665942)  l = 6.000e-04  d = 1.59e-07   u' <= -3.041  >= 3.041   |s'| <= 0.800   slope <= 2.7990
+ 11  (0.3421885, 0.7724462)  l = 6.000e-04  d = 1.41e-07   u' <= -3.046  >= 3.046   |s'| <= 0.801   slope <= 3.0047
+ 12  (0.3430755, 0.7743674)  l = 6.000e-04  d = 1.35e-07   u' >= 1.779   <= -1.877  |s'| <= 0.342   slope <= 0.0018
+every state of B and of the sets N_j: velocity never zero during the period, one impact on the right wall, then one on the left wall
+slope of W^u at the return: at most 0.0018 < 1/k = 50; |b(zeta)| <= 0.000342
+all hypotheses of Proposition L.4 hold: S1 has a transverse homoclinic orbit without velocity zeros; 0.4 s

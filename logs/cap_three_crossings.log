@@ -1,0 +1,9 @@
+(beta, kappa) = (0.005, 0.8), F = omega = 1, l = -0.4, r = 0.4; half-period map; 200 bits
+fixed point z_3 of sigma in [0.256971804813, 0.256971804814] x [1.17613818433, 1.17613818434]
+   impact on the right wall at a time in [0.1159297, 0.1159298] with a speed in [1.291228, 1.291229]
+   impact on the left wall at a time in [1.0200536, 1.0200537] with a speed in [0.550242, 0.550243]
+   impact on the right wall at a time in [2.3020769, 2.3020770] with a speed in [0.436015, 0.436017]
+trace of D sigma in [0.964967031, 0.964967301], determinant in [0.999996208, 1.000003792]
+trace of D Phi in [-1.06883863, -1.06883810] (with the determinant 1), in [-1.06884622, -1.06883052] (with the enclosure of the determinant)
+rotation number of D Phi in [0.339734, 0.339735]
+all tests passed; 0.01 s

@@ -1,0 +1,23 @@
+N1 > 0 on [pi/2, 10]: True ; for w >= 10 the leading term dominates: True
+w_a = [2.34511322036399865 +/- 1.48e-18], w_b = [2.53115100926353884 +/- 4.09e-18], discriminant of the cubic negative: True
+R' > 0 on [w_a, w_b]: True
+rotation number at w_a: [0.30515154849789 +/- 4.72e-15], at w_b: [0.28876582569390 +/- 2.94e-15];  kappa at beta = 0: [5.9518454158287 +/- 2.44e-14]
+order three, 0 <= S <= 0.995: |g02| >= 0.6002, not zero: True (121464 intervals)
+order four: 2|d|/|b1| = 1 at S4 = [0.71470022725986 +/- 4.45e-15], beta4 = [0.45499229598923 +/- 3.56e-15], kappa = [5.5042444960982 +/- 1.72e-14]
+  quotient > 1 on [0, S4 - 1e-4]: True (70810 intervals)
+  quotient < 1 on [S4 + 1e-4, 0.997]: True (571016 intervals)
+  derivative of the squared quotient negative on [S4 - 1e-4, S4 + 1e-4]: True (60 intervals)
+  time 1080 s
+   ... 1000 intervals, 1173 s
+   ... 2000 intervals, 1265 s
+   ... 3000 intervals, 1358 s
+   ... 4000 intervals, 1468 s
+   ... 5000 intervals, 1602 s
+   ... 6000 intervals, 1712 s
+   ... 7000 intervals, 1787 s
+   ... 8000 intervals, 1856 s
+   ... 9000 intervals, 1968 s
+zero curve, 0 <= S <= 0.9916 (beta <= [0.63127217 +/- 3.73e-9]): b2 <= -0.0065 and smallest speed >= 0.00648: True (9886 intervals)
+  at S = 0.9923 the smallest speed is negative: True
+total time 2056 s
+processor time: 1222.924 s

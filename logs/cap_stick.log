@@ -1,0 +1,11 @@
+(beta, kappa) = (0.4, 2), F = omega = 1, l = -1, r = 1; I = [-0.7640, -0.4379]; 200 bits
+(a) 273 intervals (the smallest of length 0.00064): impacts right, left, right, reversal, stick, release to the left
+    Gamma(I) in [-0.7639777, -0.4379226], |Gamma'| <= 4.198, the stick begins at a time in [7.6516, 8.0448]
+(b) p_* in [-0.684323137518015, -0.684323137518014], Gamma'(p_*) in [-2.0144368, -2.0144367]
+(c) period 5 near y = -0.755883385559: Gamma^5(x) - x in [-8.48446, -8.48445] e-9 at y - 1e-9 and in [8.48445, 8.48446] e-9 at y + 1e-9; Gamma([y - 1e-9, y + 1e-9]) in [-0.4705134, -0.4705133]
+    its images: [-0.470513335899, -0.470513335898], [-0.671359746149, -0.671359746148], [-0.708158311740, -0.708158311739], [-0.628506865983, -0.628506865982]
+    period 5 near y = -0.659669548324: Gamma^5(x) - x in [6.88990, 6.88991] e-9 at y - 1e-9 and in [-6.88992, -6.88991] e-9 at y + 1e-9; Gamma([y - 1e-9, y + 1e-9]) in [-0.7258024, -0.7258023]
+    its images: [-0.725802351792, -0.725802351791], [-0.577127281326, -0.577127281325], [-0.759164093579, -0.759164093578], [-0.457532424736, -0.457532424735]
+    |Gamma'|^4 * 1.01e-9 <= 3.14 e-7
+(d) 258 enclosures: Gamma^3 - id has no zero in I outside [-0.68502266, -0.68374882], where (Gamma^3)' - 1 in [-9.5753, -8.8106]
+all inequalities of Theorem 12.4(a) to (d) hold; 4.2 s

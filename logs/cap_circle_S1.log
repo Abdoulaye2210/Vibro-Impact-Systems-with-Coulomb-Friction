@@ -1,0 +1,17 @@
+case S1: (beta, kappa) = (0.3, 10), ball arithmetic with 420 bits
+  rotation number omega = [0.20350323006915303516 +/- 9.79e-22], |k omega - m| >= [0.0833333 +/- 3.34e-8]/|k|
+  Fourier modes |k| <= 700, grid 4096, strip rho = 1/100, larger strip 1/50, tube r = 1/1000000
+  sup |K0'| <= [13.201742 +/- 4.67e-7] on the strip
+  convex sets of flight times: [2.3298, 4.1129] + i[-0.50, 0.50]
+  on the tube: |DF| <= [1.68490 +/- 8.15e-7], |D2F| <= [1.95861 +/- 4.34e-6]; |K0'.K0'| >= [10.4681 +/- 4.79e-5]  (12288 boxes, 4 s)
+  crude bound of the error on the larger strip: [0.090114 +/- 1.80e-7]  (20480 boxes, 9 s)
+  error: 1.96e-80 on the grid; norm on the strip rho <= [6.358e-56 +/- 2.40e-60]
+  average of t in [0.002 +/- 3.92e-4]  (11 s)
+  speed of the motions near the circle >= [2.1619 +/- 3.48e-7]: True
+  constants: kappa_1 = [13.2017 +/- 4.35e-5], nu = [1.26115 +/- 2.50e-6], t_bar = [5.35968 +/- 3.23e-6], s = [493.996 +/- 4.73e-4], gamma = [0.0833333 +/- 3.34e-8]
+             D = [2.370e+17 +/- 1.01e+13], Y = [5.501e+34 +/- 1.37e+30]
+  inequalities of the a posteriori theorem: 512 Y eps <= [1.79e-18 +/- 8.51e-22], 2 D eps/(r delta_0) <= [3.62e-29 +/- 3.29e-32]
+  distance between the invariant circle and K0 <= [3.01e-38 +/- 3.94e-41]; |K0| >= [0.8881 +/- 1.65e-6] on the circle
+  winding number one: sum of |c_k|, k != 1, is at most [0.3668 +/- 3.58e-5], and |c_1| >= [0.9998 +/- 3.36e-5]: True
+  area enclosed by the invariant circle: [3.07936277282 +/- 2.77e-12]
+  invariant circle proved: True  (total 11 s)

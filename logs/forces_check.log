@@ -1,0 +1,40 @@
+
+1. antisymmetric force cos t + cos(3t)/2, f = 0.3, R = 6
+  t0 0.33646627  W 2.52961078  defect 1.9e-15  trace -1.005742  formula -1.005742
+  t0 2.80512639  W 1.29010785  defect 0.0e+00  trace 7.893584  formula 7.893584
+  largest friction 0.551329, mean of |c| 0.572141
+
+2. force cos t + 0.8 cos(2t + 0.4)
+  n 2 k 1 f 0.3 R    400: phase 0.11520 (limit 0.11494), R(2 - trace)    50.498 (limit    51.044)
+  n 2 k 1 f 0.3 R   6400: phase 0.11496 (limit 0.11494), R(2 - trace)    51.009 (limit    51.044)
+  n 2 k 1 f 0.3 R    400: phase 1.05780 (limit 1.05586), R(2 - trace)   -51.598 (limit   -51.044)
+  n 2 k 1 f 0.3 R   6400: phase 1.05598 (limit 1.05586), R(2 - trace)   -51.078 (limit   -51.044)
+  n 1 k 1 f 0.3 R    400: phase 0.49474 (limit 0.49069), R(2 - trace)    68.045 (limit    69.640)
+  n 1 k 1 f 0.3 R   6400: phase 0.49095 (limit 0.49069), R(2 - trace)    69.540 (limit    69.640)
+  n 1 k 1 f 0.3 R    400: phase 2.64614 (limit 2.65090), R(2 - trace)   -70.390 (limit   -69.640)
+  n 1 k 1 f 0.3 R   6400: phase 2.65060 (limit 2.65090), R(2 - trace)   -69.687 (limit   -69.640)
+  n 1 k 3 f 0.1 R    400: phase 0.53023 (limit 0.49069), R(2 - trace)   523.393 (limit   626.763)
+  n 1 k 3 f 0.1 R   6400: phase 0.49297 (limit 0.49069), R(2 - trace)   619.997 (limit   626.763)
+  n 1 k 3 f 0.1 R    400: phase 2.60981 (limit 2.65090), R(2 - trace)  -667.585 (limit  -626.763)
+  n 1 k 3 f 0.1 R   6400: phase 2.64822 (limit 2.65090), R(2 - trace)  -629.144 (limit  -626.763)
+
+3. force (1 + xi) cos t, one round trip in two periods, f = 0.05
+  R    400: phase 0.28076 (limit 0.31957), R(2 - trace)   177.476 (limit   149.919)
+  R    400: phase 2.76624 (limit 2.82202), R(2 - trace)  -124.934 (limit  -149.919)
+  R   6400: phase 0.31672 (limit 0.31957), R(2 - trace)   151.601 (limit   149.919)
+  R   6400: phase 2.81911 (limit 2.82202), R(2 - trace)  -148.245 (limit  -149.919)
+
+4. states of 60 x 60 with 400 flights without a velocity zero, R = 400, force of item 1
+  f = 0.5: 75
+  f = 0.54: 7
+  f = 0.549: 0
+  f = 0.556: 0
+  f = 0.565: 0
+
+5. static friction: swing, bound for the gap, function e-hat on 600 points
+  kinetic 0.7 static 0.7: D 0.432494, bound 0.432684, largest d + e on the grid 0.432682, e < d: True, largest step of e 0.0009
+  kinetic 0.7 static 0.85: D 0.389412, bound 0.389470, largest d + e on the grid 0.389466, e < d: True, largest step of e 0.0060
+  kinetic 0.67 static 0.8: D 0.495413, bound 0.497256, largest d + e on the grid 0.497253, e < d: True, largest step of e 0.0035
+  kinetic 0.7 static 0.70: D 0.4325
+  kinetic 0.7 static 0.85: D 0.3894
+  kinetic 0.7 static 1.00: D 0.1441

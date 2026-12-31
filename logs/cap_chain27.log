@@ -1,0 +1,6 @@
+(beta, kappa) = (0.4, 2), F = omega = 1; Krawczyk test for Phi^7 on boxes of half-side 1e-10; 200 bits
+z_e  in [0.082555859139701, 0.082555859141301] x [0.525923397757748, 0.525923397758159], trace of D Phi^7 in [1.99397450, 1.99406737], elliptic, distance 0.024 from the center
+z_h  in [0.066912833517017, 0.066912833517532] x [0.524142473343973, 0.524142473344045], trace of D Phi^7 in [2.00516410, 2.00525117], hyperbolic, distance 0.038 from the center
+z_e' in [0.555213465843626, 0.555213465845233] x [1.082612176080147, 1.082612176083194], trace of D Phi^7 in [1.99392187, 1.99412001], elliptic, distance 0.016 from the center
+the 49 pairs of enclosures of the points of the orbits of z_e and z_e' are disjoint
+all tests passed; 0.1 s

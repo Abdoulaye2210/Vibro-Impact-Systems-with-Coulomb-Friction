@@ -1,0 +1,30 @@
+A  sigma/R 0.2000  isotropic mean exit time 4.8 +- 0.1, bound 12.5, quotient 0.386
+A  sigma/R 0.2000  adapted   mean exit time 14.3 +- 0.2, bound 12.5, quotient 1.140
+A  sigma/R 0.1000  isotropic mean exit time 14.2 +- 0.2, bound 50.0, quotient 0.284
+A  sigma/R 0.1000  adapted   mean exit time 50.8 +- 0.6, bound 50.0, quotient 1.016
+A  sigma/R 0.0500  isotropic mean exit time 47.9 +- 0.5, bound 200.0, quotient 0.240
+A  sigma/R 0.0500  adapted   mean exit time 184.6 +- 2.0, bound 200.0, quotient 0.923
+A  sigma/R 0.0250  isotropic mean exit time 177.3 +- 1.9, bound 800.0, quotient 0.222
+A  sigma/R 0.0250  adapted   mean exit time 728.6 +- 7.9, bound 800.0, quotient 0.911
+A  sigma/R 0.0125  isotropic mean exit time 672.8 +- 14.6, bound 3200.0, quotient 0.210
+A  sigma/R 0.0125  adapted   mean exit time 2810.3 +- 65.8, bound 3200.0, quotient 0.878
+    disc of the same area, map identity: sigma/R 0.2000 quotient 1.248
+    disc of the same area, map identity: sigma/R 0.1000 quotient 1.129
+    disc of the same area, map identity: sigma/R 0.0500 quotient 1.072
+    disc of the same area, map identity: sigma/R 0.0250 quotient 1.034
+A: area inside the curve 0.004280, radius of the disc 0.03691, Q [[2.768, 0.0], [-0.7162, 0.3613]]
+S1  sigma/R 0.2000  isotropic mean exit time 7.6 +- 0.1, bound 12.5, quotient 0.610
+S1  sigma/R 0.2000  adapted   mean exit time 15.3 +- 0.2, bound 12.5, quotient 1.222
+S1  sigma/R 0.1000  isotropic mean exit time 24.9 +- 0.3, bound 50.0, quotient 0.498
+S1  sigma/R 0.1000  adapted   mean exit time 54.0 +- 0.6, bound 50.0, quotient 1.079
+S1  sigma/R 0.0500  isotropic mean exit time 90.6 +- 1.0, bound 200.0, quotient 0.453
+S1  sigma/R 0.0500  adapted   mean exit time 200.9 +- 2.2, bound 200.0, quotient 1.004
+S1  sigma/R 0.0250  isotropic mean exit time 337.0 +- 3.8, bound 800.0, quotient 0.421
+S1  sigma/R 0.0250  adapted   mean exit time 787.6 +- 8.7, bound 800.0, quotient 0.985
+S1  sigma/R 0.0125  isotropic mean exit time 1321.5 +- 30.8, bound 3200.0, quotient 0.413
+S1  sigma/R 0.0125  adapted   mean exit time 3232.5 +- 72.0, bound 3200.0, quotient 1.010
+    disc of the same area, map identity: sigma/R 0.2000 quotient 1.248
+    disc of the same area, map identity: sigma/R 0.1000 quotient 1.129
+    disc of the same area, map identity: sigma/R 0.0500 quotient 1.072
+    disc of the same area, map identity: sigma/R 0.0250 quotient 1.034
+S1: area inside the curve 3.350225, radius of the disc 1.03267, Q [[0.4838, 0.0], [-0.5414, 2.0672]]

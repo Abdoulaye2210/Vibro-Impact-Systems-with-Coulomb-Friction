@@ -1,0 +1,21 @@
+   0.055707 reached: 20 intervals, b2 in [-0.72524, -0.304288], 0 s
+   0.100240 reached: 26 intervals, b2 in [-0.954326, -0.105382], 0 s
+   0.155341 reached: 35 intervals, b2 in [-0.821982, -0.308365], 0 s
+   0.201504 reached: 43 intervals, b2 in [-0.974962, -0.243628], 0 s
+   0.250191 reached: 53 intervals, b2 in [-1.04825, -0.302022], 0 s
+   0.304330 reached: 64 intervals, b2 in [-1.48829, -0.0755336], 0 s
+   0.352635 reached: 76 intervals, b2 in [-1.48837, -0.335494], 0 s
+   0.401128 reached: 90 intervals, b2 in [-1.43433, -0.763741], 0 s
+   0.450139 reached: 106 intervals, b2 in [-1.93646, -0.803775], 0 s
+   0.500755 reached: 124 intervals, b2 in [-2.53147, -1.05017], 0 s
+   0.550341 reached: 145 intervals, b2 in [-3.78088, -1.09544], 0 s
+   0.601660 reached: 171 intervals, b2 in [-6.00537, -1.07775], 0 s
+   0.650685 reached: 203 intervals, b2 in [-7.14581, -3.70044], 0 s
+   0.700050 reached: 243 intervals, b2 in [-14.7358, -3.28762], 1 s
+   0.750459 reached: 296 intervals, b2 in [-21.8602, -12.3241], 1 s
+   0.800440 reached: 365 intervals, b2 in [-63.0309, -12.7109], 1 s
+   0.850115 reached: 473 intervals, b2 in [-152.608, -63.8582], 1 s
+   0.900153 reached: 669 intervals, b2 in [-739.705, -257.876], 2 s
+   0.950032 reached: 1127 intervals, b2 in [-10670, -3701.87], 3 s
+S1: 0 <= S <= 0.991600 (beta <= 0.63127217): b2 <= -0.00617929 and smallest speed >= 0.006494: 1 (4571 intervals, smallest 1.5e-06, 12 s)
+processor time: 11.563 s

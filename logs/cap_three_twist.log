@@ -1,0 +1,16 @@
+ball arithmetic with 300 bits; Taylor degree 5
+approximate fixed point: x = [0.256971804813262579046951452892 +/- 5.00e-31], v = [1.17613818433747129254192266387 +/- 8.66e-31]
+box of radius 1e-12 around it:
+  impacts at [0.11592979493 +/- 3.26e-12], [1.02005360154 +/- 8.22e-12], [2.3020769789 +/- 9.52e-11]; proved: True
+  speed on the four flights >= 1.17612, 0.55024, 0.43601, 0.43588
+  Newton image: x in [0.2569718048132625790469515 +/- 4.72e-26], v in [1.176138184337471292541923 +/- 3.37e-25]
+  sigma has exactly one fixed point z3 in the box: True
+half-period map sigma at z3:
+  z3: theta in [1.067308373698061 +/- 4.42e-16], cos(theta) in [0.48248358291347 +/- 3.99e-15]
+     b1 in [-3.6986706904150 +/- 2.84e-14]
+     b2 in [80.584456964272 +/- 2.78e-13]
+     area preservation: det - 1 in [+/- 3.84e-81], Re(lb c1) in [+/- 3.21e-75], Re(lb c2) + |c1|^2/2 in [+/- 1.28e-70], |h20 + conj(h11)|^2 in [+/- 1.57e-154]
+     |h20|^2 - |h02|^2 in [-107.400203153 +/- 4.85e-10]
+     |lambda^m - 1| >= 0.120592 for m = 1,...,6; smallest divisor used >= 0.120592; nonresonant terms left <= 3.7e-70
+  trace of D sigma(z3) in [0.96496716582695 +/- 2.04e-15], theta/(2 pi) in [0.169867403477 +/- 4.19e-13]
+  |lambda^3 - 1| >= 1.99909, |lambda^4 - 1| >= 1.69043, b1 != 0: True

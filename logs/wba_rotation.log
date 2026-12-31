@@ -1,0 +1,26 @@
+lost at r = 0.0390
+rotation number at A: 0.28695976518586 (from the trace: 0.28695976518443)
+I = 8.0378e-08  (angle - theta) 1.7252e-08   b1 I + b2 I^2 1.7263e-08   precision 3.6e-12
+I = 3.2302e-07  (angle - theta) 5.7495e-08   b1 I + b2 I^2 5.7503e-08   precision 3.6e-12
+I = 7.3019e-07  (angle - theta) 8.4950e-08   b1 I + b2 I^2 8.4943e-08   precision 3.6e-12
+I = 1.3041e-06  (angle - theta) 3.8362e-08   b1 I + b2 I^2 3.8306e-08   precision 3.6e-12
+I = 2.0471e-06  (angle - theta) -1.7012e-07   b1 I + b2 I^2 -1.7031e-07   precision 3.6e-12
+I = 2.9614e-06  (angle - theta) -6.5608e-07   b1 I + b2 I^2 -6.5656e-07   precision 3.6e-12
+I = 4.0491e-06  (angle - theta) -1.5639e-06   b1 I + b2 I^2 -1.5650e-06   precision 3.6e-12
+I = 5.3125e-06  (angle - theta) -3.0680e-06   b1 I + b2 I^2 -3.0702e-06   precision 3.6e-12
+I = 6.7538e-06  (angle - theta) -5.3737e-06   b1 I + b2 I^2 -5.3779e-06   precision 3.6e-12
+I = 8.3751e-06  (angle - theta) -8.7184e-06   b1 I + b2 I^2 -8.7260e-06   precision 3.6e-12
+largest angle at I = 7.302e-07, excess 8.495e-08; prediction I* = 7.490e-07, excess 8.500e-08
+last curves:
+r 0.0270 I = 4.1007e-04 rotation number 0.2831050091  precision 3.1e-12
+r 0.0280 I = 4.3881e-04 rotation number 0.2825575168  precision 2.4e-12
+r 0.0290 I = 4.6763e-04 rotation number 0.2819719768  precision 3.3e-12
+r 0.0300 I = 4.9637e-04 rotation number 0.2813499585  precision 4.7e-12
+r 0.0310 I = 5.2490e-04 rotation number 0.2806931124  precision 1.6e-12
+r 0.0320 I = 5.5322e-04 rotation number 0.2800000000  precision 3.5e-12
+r 0.0330 I = 5.8059e-04 rotation number 0.2792866689  precision 4.3e-12
+r 0.0340 I = 6.0643e-04 rotation number 0.2785674892  precision 1.2e-12
+r 0.0350 I = 6.3337e-04 rotation number 0.2777777778  precision 3.5e-12
+r 0.0360 I = 6.6180e-04 rotation number 0.2768591860  precision 5.9e-12
+r 0.0370 I = 6.8901e-04 rotation number 0.2758620690  precision 3.5e-12
+r 0.0380 I = 7.0071e-04 rotation number 0.2753623188  precision 3.6e-12

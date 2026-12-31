@@ -1,0 +1,8 @@
+(beta, kappa) = (0.41, 2.0), F = omega = 1, l = -kappa/2, r = kappa/2; I = [-0.714274, -0.366859]; 200 bits
+(a) 220 intervals (the smallest of length 0.00017): impacts right, left, right, reversal, stick, release to the left
+    Gamma(I) in [-0.7142695, -0.3668629], |Gamma'| <= 4.210, the stick begins at a time in [7.5181, 7.9723]
+(b) p_* in [-0.629747969286032, -0.629747969286031], Gamma'(p_*) in [-2.0183006, -2.0183005]
+(c) no orbit of period 3 found in floating point; no orbit of period 5 found in floating point; period 7 near y = -0.711339936272: Gamma^7(x) - x in [14.14020, 14.14021] e-9 at y - 1e-9 and in [-14.14017, -14.14016] e-9 at y + 1e-9; Gamma([y - 1e-9, y + 1e-9]) in [-0.3788011, -0.3788010]
+(e) entropy at least log 1.465571 >= 0.382244
+all inequalities hold; 4.3 s
+ROW 0.41 2.0 [-0.714274, -0.366859] [-0.7142695, -0.3668629] 220 | -0.629747969286 -2.018301 7 -0.711339936272

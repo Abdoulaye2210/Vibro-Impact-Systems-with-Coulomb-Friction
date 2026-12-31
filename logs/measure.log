@@ -1,0 +1,13 @@
+speeds of recurrent motions at the departures <= 2.6000: proved, 17254 boxes (V2 = 10.8400)
+beta = 0.4, kappa = 2, speeds up to 2.600000, smallest boxes 1.917e-04 x 7.935e-05
+  level  6: area of the boxes that were examined 21.237166
+  level  7: area of the boxes that were examined 1.565421
+  level  8: area of the boxes that were examined 0.672867
+  level  9: area of the boxes that were examined 0.395086
+  level 10: area of the boxes that were examined 0.282078
+  level 11: area of the boxes that were examined 0.221391
+  level 12: area of the boxes that were examined 0.172174
+  level 13: area of the boxes that were examined 0.143436
+  level 14: area of the boxes that were examined 0.118454
+  level 15: area of the boxes that were examined 0.098803
+Leb(S) <= 0.082930, Leb(Omega) <= 0.083079  (4926279 boxes left of 8416412, 2065.2 s)

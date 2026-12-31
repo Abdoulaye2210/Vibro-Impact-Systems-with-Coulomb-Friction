@@ -1,0 +1,19 @@
+check at (0.4, 0.36233756...): Shat in [-0.00026656976553441, -0.00026656976374451], d Shat/dr in [-4.782412795, -4.782412795], cos theta in [-0.2301434173, -0.2301434173]
+0. m(beta, 0.53) <= -0.00725 < 0 for 0 <= beta <= 0.6181: 1
+  ... 2000000 boxes, 1538 waiting, at 0.616012 0.002719, 53 s
+  ... 10000000 boxes, 1388 waiting, at 0.555052 0.003422, 271 s
+  ... 12000000 boxes, 1284 waiting, at 0.511903 0.002625, 323 s
+  ... 14000000 boxes, 1082 waiting, at 0.428994 0.004188, 375 s
+  ... 16000000 boxes, 582 waiting, at 0.234903 0.002625, 427 s
+1. Shat >= 0.0000 for 0 <= r <= 0.05: 1 (16612986 boxes, 8288221 decided, 19047 outside the domain, 442 s)
+  ... 8000000 boxes, 2702 waiting, at 0.566072 0.140000, 740 s
+  ... 10000000 boxes, 2608 waiting, at 0.543174 0.130156, 814 s
+  ... 14000000 boxes, 2314 waiting, at 0.479775 0.095703, 956 s
+  ... 16000000 boxes, 2122 waiting, at 0.439742 0.078750, 1029 s
+  ... 20000000 boxes, 1644 waiting, at 0.343787 0.054844, 1175 s
+  ... 24000000 boxes, 1020 waiting, at 0.213562 0.081094, 1315 s
+  ... 26000000 boxes, 728 waiting, at 0.151410 0.060859, 1384 s
+  ... 30000000 boxes, 248 waiting, at 0.052028 0.065625, 1524 s
+  ... 34000000 boxes, 12 waiting, at 0.008490 0.057773, 1664 s
+2. d Shat/dr <= -0.0000 or Shat < 0 on every box for r >= 0.05 in the domain: 1 (34610950 boxes, 17264651 decided, 566559 of them by Shat < 0, 42312 outside the domain, smallest width 9.7e-06, 1686 s)
+processor time: 1685.500 s

@@ -1,0 +1,135 @@
+== check_locked.py
+symmetric motions at (0.4, 2)
+   S1, x                                                          0.343526059342   printed 0.343526059   ok
+   S1, velocity                                                   0.775319501011   printed 0.775319501   ok
+   S1, trace of D Phi                                             3.375483968208   printed 3.3754839682   ok
+   S1, larger multiplier                                          3.04732758453811   printed 3.047327584538   ok
+   S1, phase of the right impact minus arcsin(pi beta/2)          1.1832913578315177081176e-30   printed 0.0   ok
+   S1, speed at the wall minus (kappa + 2 C)/pi                   -7.8886090522101180541173e-31   printed 0.0   ok
+   S2, x                                                          -0.791447819624   printed -0.791447820   ok
+   S2, velocity                                                   0.497920043725   printed 0.497920044   ok
+   S2, trace of D Phi                                             1336.0452   printed 1336.04520   ok
+existence curves
+   S1 has no velocity zero at kappa_1(0.4) + 1e-6 and one at kappa_1(0.4) - 1e-6, kappa_1(0.4) = 0.986785618954
+asymmetric motions at (0.4, 2)
+   A, x                                                           0.1002798898442   printed 0.1002798898   ok
+   A, velocity                                                    0.5419433067665   printed 0.5419433068   ok
+   A, trace of D Phi                                              -0.460286834573929   printed -0.460286834574   ok
+   A, phase of the right impact                                   1.09917291071222   printed 1.099172910712   ok
+   A, duration of the flight to the left wall                     2.41691753069488   printed 2.416917530695   ok
+   A, speed after the right impact                                0.9931060332657   printed 0.9931060333   ok
+   A', x                                                          0.5591632549610   printed 0.5591632550   ok
+   A', velocity                                                   1.066970026899   printed 1.0669700269   ok
+three crossings per half period at (0.005, 0.8)
+   z_3, x                                                         0.256971804813263   printed 0.256971804813   ok
+   z_3, velocity                                                  1.1761381843375   printed 1.17613818433   ok
+   trace of D sigma                                               0.96496716583   printed 0.96496716   ok
+   trace of D Phi                                                 -1.068838369   printed -1.0688384   ok
+   impact on the right wall                                       0.11592979   printed 0.11593   ok
+   impact on the left wall                                        1.0200536   printed 1.02005   ok
+   impact on the right wall                                       2.3020770   printed 2.30208   ok
+orbits of period seven at (0.4, 2)
+   z_e, x                                                         0.082555859140501   printed 0.08255585914   ok
+   z_e, velocity                                                  0.52592339775795   printed 0.525923397758   ok
+   z_e, trace of D Phi^7                                          1.9940209   printed 1.99402   ok
+   z_h, x                                                         0.066912833517274   printed 0.0669128335173   ok
+   z_h, velocity                                                  0.52414247334401   printed 0.524142473344   ok
+   z_h, trace of D Phi^7                                          2.0052076   printed 2.00521   ok
+   z_e', x                                                        0.55521346584443   printed 0.55521346584   ok
+   z_e', velocity                                                 1.0826121760817   printed 1.08261217608   ok
+   z_e', trace of D Phi^7                                         1.9940209   printed 1.99402   ok
+   33 numbers agree
+== check_homoclinic.py
+   (0.36, 2.2) S1, x                                              0.46314987629   printed 0.46314988   ok
+   (0.36, 2.2) S1, velocity                                       0.87622031817   printed 0.87622032   ok
+   (0.36, 2.2) S1, larger multiplier                              2.58162111   printed 2.581621   ok
+   (0.36, 2.2) S1, determinant                                    1.00000000000000   printed 1.0   ok
+   (0.38, 2.0) S1, x                                              0.37246840780   printed 0.37246841   ok
+   (0.38, 2.0) S1, velocity                                       0.79354722101   printed 0.79354722   ok
+   (0.38, 2.0) S1, larger multiplier                              3.43812875   printed 3.438129   ok
+   (0.38, 2.0) S1, determinant                                    1.00000000000000   printed 1.0   ok
+   (0.38, 2.1) S1, x                                              0.40210819468   printed 0.40210819   ok
+   (0.38, 2.1) S1, velocity                                       0.82537820963   printed 0.82537821   ok
+   (0.38, 2.1) S1, larger multiplier                              2.82081766   printed 2.820818   ok
+   (0.38, 2.1) S1, determinant                                    1.00000000000000   printed 1.0   ok
+   (0.38, 2.2) S1, x                                              0.43174798156   printed 0.43174798   ok
+   (0.38, 2.2) S1, velocity                                       0.85720919825   printed 0.85720920   ok
+   (0.38, 2.2) S1, larger multiplier                              2.22785867   printed 2.227859   ok
+   (0.38, 2.2) S1, determinant                                    1.00000000000000   printed 1.0   ok
+   (0.39, 2.0) S1, x                                              0.35800416674   printed 0.35800417   ok
+   (0.39, 2.0) S1, velocity                                       0.78433398277   printed 0.78433398   ok
+   (0.39, 2.0) S1, larger multiplier                              3.24775253   printed 3.247753   ok
+   (0.39, 2.0) S1, determinant                                    1.00000000000000   printed 1.0   ok
+   (0.39, 2.1) S1, x                                              0.38701610879   printed 0.38701611   ok
+   (0.39, 2.1) S1, velocity                                       0.81616497139   printed 0.81616497   ok
+   (0.39, 2.1) S1, larger multiplier                              2.63166002   printed 2.631660   ok
+   (0.39, 2.1) S1, determinant                                    1.00000000000000   printed 1.0   ok
+   (0.40, 2.0) S1, x                                              0.34352605934   printed 0.34352606   ok
+   (0.40, 2.0) S1, velocity                                       0.77531950101   printed 0.77531950   ok
+   (0.40, 2.0) S1, larger multiplier                              3.04732758   printed 3.047328   ok
+   (0.40, 2.0) S1, determinant                                    1.00000000000000   printed 1.0   ok
+   (0.41, 2.0) S1, x                                              0.32901818545   printed 0.32901819   ok
+   (0.41, 2.0) S1, velocity                                       0.76650695276   printed 0.76650695   ok
+   (0.41, 2.0) S1, larger multiplier                              2.83557722   printed 2.835577   ok
+   (0.41, 2.0) S1, determinant                                    1.00000000000000   printed 1.0   ok
+   (0.42, 2.0) S1, x                                              0.31446304945   printed 0.31446305   ok
+   (0.42, 2.0) S1, velocity                                       0.75789975907   printed 0.75789976   ok
+   (0.42, 2.0) S1, larger multiplier                              2.61064240   printed 2.610642   ok
+   (0.42, 2.0) S1, determinant                                    1.00000000000000   printed 1.0   ok
+   (0.44, 1.8) S1, x                                              0.23371052460   printed 0.23371052   ok
+   (0.44, 1.8) S1, velocity                                       0.67765453139   printed 0.67765453   ok
+   (0.44, 1.8) S1, larger multiplier                              3.44922427   printed 3.449224   ok
+   (0.44, 1.8) S1, determinant                                    1.00000000000000   printed 1.0   ok
+   (0.44, 2.0) S1, x                                              0.28513136812   printed 0.28513137   ok
+   (0.44, 2.0) S1, velocity                                       0.74131650863   printed 0.74131651   ok
+   (0.44, 2.0) S1, larger multiplier                              2.10712715   printed 2.107127   ok
+   (0.44, 2.0) S1, determinant                                    1.00000000000000   printed 1.0   ok
+   44 numbers agree
+== check_stick.py
+(0.38, 2.0)
+   fixed point                                                    -0.800412544543825   printed -0.800412544544   ok
+   Gamma' at the fixed point                                      -2.16583782   printed -2.165838   ok
+   point of the orbit of period 3                                 -0.878017161289125   printed -0.878017161289   ok
+   41 release positions of I: events right, left, right, reversal, rest; all images lie inside I
+(0.39, 2.0)
+   fixed point                                                    -0.741250290442758   printed -0.741250290443   ok
+   Gamma' at the fixed point                                      -2.06206494   printed -2.062065   ok
+   point of the orbit of period 3                                 -0.821144494362131   printed -0.821144494362   ok
+   41 release positions of I: events right, left, right, reversal, rest; all images lie inside I
+(0.40, 2.0)
+   fixed point                                                    -0.684323137518015   printed -0.684323137518   ok
+   Gamma' at the fixed point                                      -2.01443674   printed -2.014437   ok
+   point of the orbit of period 5                                 -0.759164093578173   printed -0.759164093578   ok
+   41 release positions of I: events right, left, right, reversal, rest; all images lie inside I
+(0.41, 2.0)
+   fixed point                                                    -0.629747969286032   printed -0.629747969286   ok
+   Gamma' at the fixed point                                      -2.01830054   printed -2.018301   ok
+   point of the orbit of period 7                                 -0.711339936271964   printed -0.711339936272   ok
+   41 release positions of I: events right, left, right, reversal, rest; all images lie inside I
+(0.38, 2.1)
+   fixed point                                                    -0.732563990107646   printed -0.732563990108   ok
+   Gamma' at the fixed point                                      -2.17150546   printed -2.171505   ok
+   point of the orbit of period 3                                 -0.844037097528374   printed -0.844037097528   ok
+   41 release positions of I: events right, left, right, reversal, rest; all images lie inside I
+(0.39, 2.1)
+   fixed point                                                    -0.676031715852180   printed -0.676031715852   ok
+   Gamma' at the fixed point                                      -2.11175373   printed -2.111754   ok
+   point of the orbit of period 5                                 -0.778207399300418   printed -0.778207399300   ok
+   41 release positions of I: events right, left, right, reversal, rest; all images lie inside I
+the two orbits of period five of the theorem at the reference point
+   starting point                                                 -0.755883385559415   printed -0.755883385559   ok
+   next point                                                     -0.47051333589847   printed -0.470513335898   ok
+   next point                                                     -0.67135974614896   printed -0.671359746148   ok
+   next point                                                     -0.70815831173909   printed -0.708158311739   ok
+   next point                                                     -0.62850686598284   printed -0.628506865982   ok
+   starting point                                                 -0.659669548324424   printed -0.659669548324   ok
+   next point                                                     -0.72580235179100   printed -0.725802351791   ok
+   next point                                                     -0.57712728132535   printed -0.577127281325   ok
+   next point                                                     -0.75916409357817   printed -0.759164093578   ok
+   next point                                                     -0.45753242473543   printed -0.457532424735   ok
+   34 numbers agree
+== measure_twist.py
+beta = 0.42000: actions 5.9e-07 to 7.3e-06, b1 = -89.1857, b2 = 4.463e+04
+beta = 0.40000: actions 4.5e-07 to 5.7e-06, b1 = +0.2270, b2 = -1.515e+05
+beta = 0.40003: actions 4.5e-07 to 5.7e-06, b1 = -0.0114, b2 = -1.513e+05
+all checks passed

@@ -1,0 +1,9 @@
+ball arithmetic with 120 bits; kappa = 2; Taylor degree 3; parameter rho of Theorem 7.1
+  rho = -0.4764226820, -0.3623112020, -0.3622597970, -0.05000000000 correspond to beta = [0.347829864 +/- 1.93e-10], [0.400010000 +/- 2.70e-10], [0.400029500 +/- 1.60e-10], [0.464693274 +/- 7.36e-12]
+  P > 0 for every rho in [[-0.476422682 +/- 3e-14], [-0.362311202 +/- 3e-14]]: 1132 subintervals (half width >= 1.7e-09), |P| >= 0.02350, speed along the motion >= 0.000000001  (53 s)
+  P < 0 for every rho in [[-0.362259797 +/- 3e-14], [-0.0500000000 +/- 3e-15]]: 5138 subintervals (half width >= 1.2e-06), |P| >= 0.00237, speed along the motion >= 0.087493068  (338 s)
+  beta_3: theta = 2 pi/3 for beta in (0.37917881250420, 0.37917881250421); there |g02|^2 in [152.14395 +/- 4.62e-7], P in [87.840351 +/- 2.46e-7]
+  beta_4: theta = pi/2 for beta in (0.41519716267356, 0.41519716267357); there |g02|^2 in [70.259013 +/- 4.64e-7], P in [-73.711045 +/- 4.45e-7]
+     normal form z -> i (z + i (b1/2)|z|^2 z + d conj(z)^3): b1/2 in [-36.855522 +/- 2.79e-7], |d| in [48.821897 +/- 1.91e-7]
+     |b1/2| > |d|: False
+  total 340 s

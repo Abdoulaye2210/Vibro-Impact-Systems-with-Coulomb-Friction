@@ -1,0 +1,17 @@
+beta = 0.30, kappa = 2.3: e_p = [0.6113445261377348 +/- 2.81e-17], F(0) = [+/- 1.68e-33], de/drho = [1.8820068 +/- 4.52e-8], dF/drho = [10.185541 +/- 4.49e-7]
+   pair: True (179 intervals, dF/drho > 0 for rho <= 0.0032, F > 0 up to rho = 0.148519 where e > 1, smallest speed >= 0.0948)
+   motion that continues S1 attracting and free of velocity zeros for 0.0241 <= e <= e_p - 1e-9: True (327 intervals, smallest speed >= 0.00002), 1.0 s
+beta = 0.40, kappa = 2.0: e_p = [0.6314526184085856 +/- 5.98e-18], F(0) = [+/- 2.51e-33], de/drho = [2.2563594 +/- 4.61e-8], dF/drho = [14.417253 +/- 4.97e-7]
+   pair: True (152 intervals, dF/drho > 0 for rho <= 0.0021, F > 0 up to rho = 0.132103 where e > 1, smallest speed >= 0.0728)
+   motion that continues S1 attracting and free of velocity zeros for 0.1387 <= e <= e_p - 1e-9: True (325 intervals, smallest speed >= 0.07766), 0.8 s
+beta = 0.40, kappa = 1.9: e_p = [0.5374715459245378 +/- 6.28e-18], F(0) = [+/- 2.32e-33], de/drho = [2.1138332 +/- 3.58e-8], dF/drho = [14.152536 +/- 3.08e-7]
+   pair: True (195 intervals, dF/drho > 0 for rho <= 0.0021, F > 0 up to rho = 0.177664 where e > 1, smallest speed >= 0.0219)
+   motion that continues S1 attracting and free of velocity zeros for 0.0925 <= e <= e_p - 1e-9: True (326 intervals, smallest speed >= 0.04047), 1.0 s
+beta = 0.45, kappa = 1.8: e_p = [0.6425604035066991 +/- 2.25e-17], F(0) = [+/- 3.07e-33], de/drho = [2.5714906 +/- 2.28e-8], dF/drho = [18.458623 +/- 4.48e-7]
+   pair: True (139 intervals, dF/drho > 0 for rho <= 0.0021, F > 0 up to rho = 0.118130 where e > 1, smallest speed >= 0.0560)
+   motion that continues S1 attracting and free of velocity zeros for 0.2065 <= e <= e_p - 1e-9: True (360 intervals, smallest speed >= 0.09554), 0.8 s
+beta = 0.50, kappa = 1.6: e_p = [0.7093323763072176 +/- 4.11e-17], F(0) = [+/- 3.47e-33], de/drho = [3.1482316 +/- 3.07e-8], dF/drho = [25.737420 +/- 1.47e-7]
+   pair: True (115 intervals, dF/drho > 0 for rho <= 0.0021, F > 0 up to rho = 0.083768 where e > 1, smallest speed >= 0.0614)
+   motion that continues S1 attracting and free of velocity zeros for 0.3080 <= e <= e_p - 1e-9: True (374 intervals, smallest speed >= 0.10777), 0.8 s
+all five parameter points: True
+processor time: 2.201 s

@@ -1,0 +1,57 @@
+Theorems 12.4 and 12.5, reference point (0.4, 2), I = [-0.7640, -0.4379]
+  events and Gamma(I): 42 intervals; Gamma(I) in [-0.7639224, -0.4379542]; stick at times in [7.6516, 8.0446], window (7.4425, 8.2655); smallest checked speed 0.0809; |Gamma'| <= 4.103; one minimum (signs of Gamma' -, 0, +; Gamma'' > 0 in the middle): True
+  fixed point: Gamma - id > 0 and < 0 at the two decimals of the statement: True True; Gamma'(p) = [-2.01443673955 +/- 3.55e-12]
+  Gamma^5(x) - x at -0.755883385559 -+ 1e-9: [-8.4809340e-9 +/- 1.31e-17], [8.4879746e-9 +/- 2.17e-17]; Gamma of the interval disjoint from it: True
+  Gamma^5(x) - x at -0.659669548324 -+ 1e-9: [6.8869859e-9 +/- 1.87e-17], [-6.8928358e-9 +/- 3.57e-17]; Gamma of the interval disjoint from it: True
+  Gamma^3 - id: 84 intervals, no zero outside [-0.68700000, -0.68300000], derivative in [-9.997, -8.706] there: True
+  c = [-0.6003845883097914289516 +/- 2.71e-23], |Gamma^n(c) - c| >= 4.78e-05 for n <= 120; signs -+--+---+--+-+-+-+-+-+--+-+-+--+---+--+-+-+-+-+-+--+-+-+--+---+--+-+-+-+-+-+-------+--+-+------+-+--+-+-+-+-+----+--+-+-
+  D > 0 on [0, t1], D(t2) < 0: True; t = [0.642409882117812748 +/- 1.35e-19]; in the interval of the statement: True; entropy [0.442528733345531 +/- 3.71e-16]
+Theorem O.2 and Proposition O.3 at (0.38, 2.0), I = [-0.886071, -0.513632]
+  events and Gamma(I): 126 intervals; Gamma(I) in [-0.8860632, -0.5136365]; stick at times in [7.6738, 8.1825], window (7.4642, 8.2438); smallest checked speed 0.1159; |Gamma'| <= 4.465; one minimum (signs of Gamma' -, 0, +; Gamma'' > 0 in the middle): True
+  Gamma(I) in the interval of the table: True
+  fixed point within 1e-12 of -0.800412544544: True; |Gamma' - table| < 1e-6: True
+  period 3: Gamma^n(x) - x at y -+ 1e-9: [4.30092e-9 +/- 4.96e-15], [-4.30199e-9 +/- 1.06e-15]; disjoint: True
+  c = [-0.71893804855354 +/- 1.87e-15] (table -0.7189380485); D > 0 before the zero: True; entropy [0.54074460267213 +/- 4.21e-15] (table 0.5407446026), e^h = [1.717285081303 +/- 4.71e-13]
+  (31 s)
+Theorem O.2 and Proposition O.3 at (0.39, 2.0), I = [-0.821159, -0.488277]
+  events and Gamma(I): 112 intervals; Gamma(I) in [-0.8211518, -0.4882811]; stick at times in [7.7115, 8.1146], window (7.4534, 8.2546); smallest checked speed 0.1289; |Gamma'| <= 4.214; one minimum (signs of Gamma' -, 0, +; Gamma'' > 0 in the middle): True
+  Gamma(I) in the interval of the table: True
+  fixed point within 1e-12 of -0.741250290443: True; |Gamma' - table| < 1e-6: True
+  period 3: Gamma^n(x) - x at y -+ 1e-9: [1.07358e-9 +/- 2.34e-15], [-1.07386e-9 +/- 2.38e-15]; disjoint: True
+  c = [-0.66031272607594 +/- 4.43e-16] (table -0.6603127260); D > 0 before the zero: True; entropy [0.48121182505960 +/- 3.45e-15] (table 0.4812118250), e^h = [1.618033988750 +/- 1.06e-13]
+  (b) Gamma^3(K) in the interior of K, derivative on K in [-0.07462, -0.07282], no critical point in the orbit of K: True; first Gamma^n(c) in K: n = 6; all later ones of the same class: True; signs of Gamma^(n+1), Gamma^(n+2), Gamma^(n+3): -++
+  (c) Gamma^3(U0) in U0: 10 intervals; the iterate number 2 of Gamma^3 maps U0 into K1: 15 intervals more; Gamma^3(K1) in the interior of K1 with |(Gamma^3)'| <= 0.74251: 5; expansion >= 1.05 outside U0 with j = 1, 2, 3 on 53, 25, 0 intervals
+  Schwarzian derivative: 2 Gamma''' Gamma' - 3 Gamma''^2 <= -87.2943 on I, 85 intervals
+  (57 s)
+Theorem O.2 and Proposition O.3 at (0.40, 2.0), I = [-0.763929, -0.438241]
+  events and Gamma(I): 110 intervals; Gamma(I) in [-0.7639220, -0.4382454]; stick at times in [7.6528, 8.0446], window (7.4425, 8.2655); smallest checked speed 0.1265; |Gamma'| <= 4.101; one minimum (signs of Gamma' -, 0, +; Gamma'' > 0 in the middle): True
+  Gamma(I) in the interval of the table: True
+  fixed point within 1e-12 of -0.684323137518: True; |Gamma' - table| < 1e-6: True
+  period 5: Gamma^n(x) - x at y -+ 1e-9: [6.88872e-9 +/- 1.05e-15], [-6.89110e-9 +/- 2.69e-15]; disjoint: True
+  Gamma^3 - id: 84 intervals, no zero outside [-0.68692900, -0.68292900], derivative in [-9.978, -8.680] there: True
+  c = [-0.60038458830979 +/- 1.43e-15] (table -0.6003845883); D > 0 before the zero: True; entropy [0.44252873334553 +/- 6.31e-16] (table 0.4425287333), e^h = [1.556638569605 +/- 1.76e-14]
+  (75 s)
+Theorem O.2 and Proposition O.3 at (0.41, 2.0), I = [-0.714274, -0.366859]
+  events and Gamma(I): 117 intervals; Gamma(I) in [-0.7142670, -0.3668657]; stick at times in [7.5181, 7.9721], window (7.4315, 8.2764); smallest checked speed 0.1137; |Gamma'| <= 4.097; one minimum (signs of Gamma' -, 0, +; Gamma'' > 0 in the middle): True
+  Gamma(I) in the interval of the table: True
+  fixed point within 1e-12 of -0.629747969286: True; |Gamma' - table| < 1e-6: True
+  period 7: Gamma^n(x) - x at y -+ 1e-9: [1.41407e-8 +/- 1.49e-14], [-1.41397e-8 +/- 4.22e-14]; disjoint: True
+  c = [-0.53881092488413 +/- 3.94e-16] (table -0.5388109248); D > 0 before the zero: True; entropy [0.40297287740693 +/- 3.45e-15] (table 0.4029728774), e^h = [1.496266308491 +/- 2.03e-14]
+  (81 s)
+Theorem O.2 and Proposition O.3 at (0.38, 2.1), I = [-0.844098, -0.364473]
+  events and Gamma(I): 161 intervals; Gamma(I) in [-0.8440880, -0.3644797]; stick at times in [7.4737, 8.1277], window (7.4642, 8.2438); smallest checked speed 0.0937; |Gamma'| <= 4.243; one minimum (signs of Gamma' -, 0, +; Gamma'' > 0 in the middle): True
+  Gamma(I) in the interval of the table: True
+  fixed point within 1e-12 of -0.732563990108: True; |Gamma' - table| < 1e-6: True
+  period 3: Gamma^n(x) - x at y -+ 1e-9: [8.61790e-10 +/- 3.06e-16], [-8.62435e-10 +/- 4.82e-16]; disjoint: True
+  c = [-0.62561873357377 +/- 4.90e-15] (table -0.6256187335); D > 0 before the zero: True; entropy [0.48121182505960 +/- 3.45e-15] (table 0.4812118250), e^h = [1.618033988750 +/- 1.06e-13]
+  (b) Gamma^3(K) in the interior of K, derivative on K in [0.13732, 0.13846], no critical point in the orbit of K: True; first Gamma^n(c) in K: n = 9; all later ones of the same class: True; signs of Gamma^(n+1), Gamma^(n+2), Gamma^(n+3): -+-
+  (c) Gamma^3(U0) in U0: 15 intervals; the iterate number 3 of Gamma^3 maps U0 into K1: 36 intervals more; Gamma^3(K1) in the interior of K1 with |(Gamma^3)'| <= 0.81496: 9; expansion >= 1.05 outside U0 with j = 1, 2, 3 on 58, 44, 11 intervals
+  (111 s)
+Theorem O.2 and Proposition O.3 at (0.39, 2.1), I = [-0.785754, -0.325336]
+  events and Gamma(I): 155 intervals; Gamma(I) in [-0.7857449, -0.3253454]; stick at times in [7.4662, 8.0574], window (7.4534, 8.2546); smallest checked speed 0.0987; |Gamma'| <= 4.087; one minimum (signs of Gamma' -, 0, +; Gamma'' > 0 in the middle): True
+  Gamma(I) in the interval of the table: True
+  fixed point within 1e-12 of -0.676031715852: True; |Gamma' - table| < 1e-6: True
+  period 5: Gamma^n(x) - x at y -+ 1e-9: [6.40283e-9 +/- 4.20e-15], [-6.40818e-9 +/- 4.80e-15]; disjoint: True
+  Gamma^3 - id: 119 intervals, no zero outside [-0.67762900, -0.67362900], derivative in [-10.911, -9.594] there: True
+  c = [-0.56588108398213 +/- 4.25e-15] (table -0.5658810839); D > 0 before the zero: True; entropy [0.44218945381588 +/- 2.40e-15] (table 0.4421894538), e^h = [1.556110523586 +/- 5.00e-14]
+  (133 s)

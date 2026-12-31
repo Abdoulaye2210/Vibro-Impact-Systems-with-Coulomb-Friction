@@ -1,0 +1,17 @@
+beta = 0.39, kappa = 2, I = [-0.821159, -0.488277], U0 = (-0.677, -0.643), K1 = [-0.668, -0.652]
+  Gamma^3(K1) in [-0.66256643, -0.65945977], |(Gamma^3)'| <= 0.75664 on K1: True
+  D1 in [-0.67293761, -0.65945204]
+  D2 in [-0.66701437, -0.65946535]
+  Gamma^3 maps the closure of U0 into U0, and D2 lies in K1: True
+  cover of I minus U0: 281 intervals with j = 1, 119 with j = 2, 0 with j = 3; smallest length 0.000721
+  |Gamma'| >= 0.33674 outside U0; |(Gamma^j)'| >= 1.050: True
+  proved: True  (34 s)
+beta = 0.38, kappa = 2.1, I = [-0.844098, -0.364473], U0 = (-0.651, -0.598), K1 = [-0.640, -0.610]
+  Gamma^3(K1) in [-0.63440906, -0.62788458], |(Gamma^3)'| <= 0.98410 on K1: True
+  D1 in [-0.64889451, -0.62788337]
+  D2 in [-0.64327111, -0.62803288]
+  D3 in [-0.63674215, -0.62805253]
+  Gamma^3 maps the closure of U0 into U0, and D3 lies in K1: True
+  cover of I minus U0: 210 intervals with j = 1, 381 with j = 2, 38 with j = 3; smallest length 9.12e-6
+  |Gamma'| >= 0.0036198 outside U0; |(Gamma^j)'| >= 1.050: True
+  proved: True  (188 s)

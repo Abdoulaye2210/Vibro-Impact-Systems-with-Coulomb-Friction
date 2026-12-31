@@ -1,0 +1,8 @@
+(beta, kappa) = (0.38, 2.0), F = omega = 1, l = -kappa/2, r = kappa/2; I = [-0.886071, -0.513632]; 200 bits
+(a) 257 intervals (the smallest of length 9.1e-5): impacts right, left, right, reversal, stick, release to the left
+    Gamma(I) in [-0.8860647, -0.5136358], |Gamma'| <= 4.549, the stick begins at a time in [7.6731, 8.1827]
+(b) p_* in [-0.800412544543825, -0.800412544543824], Gamma'(p_*) in [-2.1658379, -2.1658378]
+(c) period 3 near y = -0.878017161289: Gamma^3(x) - x in [4.30145, 4.30146] e-9 at y - 1e-9 and in [-4.30146, -4.30145] e-9 at y + 1e-9; Gamma([y - 1e-9, y + 1e-9]) in [-0.5488282, -0.5488281]
+(e) entropy at least log 1.618033 >= 0.481211
+all inequalities hold; 1.9 s
+ROW 0.38 2.0 [-0.886071, -0.513632] [-0.8860647, -0.5136358] 257 | -0.800412544544 -2.165838 3 -0.878017161289

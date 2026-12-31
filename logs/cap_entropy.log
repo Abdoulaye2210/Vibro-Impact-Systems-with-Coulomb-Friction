@@ -1,0 +1,66 @@
+beta = 0.38, kappa = 2, I = [-0.886071, -0.513632]
+  93 intervals: Gamma(I) in [[-0.886067105 +/- 2.67e-11], [-0.513634019 +/- 7.24e-11]], inside I: True
+  Gamma' has the sign of s - c outside [[-0.71912813 +/- 2.08e-9], [-0.71876442 +/- 2.04e-9]], and Gamma'' > 0 there
+  critical point c = -0.71893804855353813023
+  Gamma(c) = [-0.886062802739027 +/- 4.65e-16], Gamma^2(c) = [-0.513673123695196 +/- 4.54e-16]
+  kneading sequence (L: left of c, R: right of c): LRRLRLRRLRLLRLLRLLLRRLRRLRRLRLLLLLRRLRLRRLRLLRRLRRLRRLRRLRLLLRRLRLRLLRLRLRLRLLRLLRRLRLRLLLRRLRLLRLLLRLLRLLRRLRLLLRLRRLRL
+  120 symbols; smallest distance of the orbit from c: [0.002214 +/- 1.75e-7]; radius of the last point [2.0e-120 +/- 6.33e-123]
+  D > 0 on [0, t1] (2 intervals): True; D(t2) < 0; t* in [[0.582314497975373 +/- 1.89e-16], [0.582314497975573 +/- 3.00e-16]]
+  topological entropy in [[0.54074460267196 +/- 2.31e-15], [0.54074460267231 +/- 4.06e-15]]; growth number in [[1.7172850813032 +/- 2.49e-14], [1.7172850813038 +/- 3.48e-14]]
+  proved: True  (5 s)
+beta = 0.39, kappa = 2, I = [-0.821159, -0.488277]
+  90 intervals: Gamma(I) in [[-0.821155922 +/- 1.45e-10], [-0.488279001 +/- 4.19e-10]], inside I: True
+  Gamma' has the sign of s - c outside [[-0.66056944 +/- 1.41e-9], [-0.65991928 +/- 1.26e-9]], and Gamma'' > 0 there
+  critical point c = -0.66031272607593955783
+  Gamma(c) = [-0.821151586395330 +/- 3.09e-16], Gamma^2(c) = [-0.488312373669672 +/- 4.07e-16]
+  kneading sequence (L: left of c, R: right of c): LRRLRRLRRLRRLRRLRRLRRLRRLRRLRRLRRLRRLRRLRRLRRLRRLRRLRRLRRLRRLRRLRRLRRLRRLRRLRRLRRLRRLRRLRRLRRLRRLRRLRRLRRLRRLRRLRRLRRLRR
+  120 symbols; smallest distance of the orbit from c: [0.0008129 +/- 3.99e-8]; radius of the last point [1.2e-145 +/- 1.14e-147]
+  D > 0 on [0, t1] (2 intervals): True; D(t2) < 0; t* in [[0.618033988749795 +/- 2.09e-16], [0.618033988749995 +/- 9.75e-17]]
+  topological entropy in [[0.48121182505944 +/- 1.56e-15], [0.48121182505977 +/- 4.66e-15]]; growth number in [[1.6180339887496 +/- 3.30e-14], [1.6180339887502 +/- 4.33e-14]]
+  attracting cycle of period 3 through -0.659497528575: multiplier [-0.07 +/- 4.66e-3], Gamma^3(K) in K for K of radius 1e-5: True
+  the critical orbit enters K at step 6, so the kneading sequence is periodic from there on: LRRLR, RLR
+  proved: True  (4 s)
+  negative Schwarzian derivative on I: 2 G' G3 - 3 (G2)^2 <= [-0.10541 +/- 7.21e-7] on 1785 intervals  (32 s)
+  Gamma(s) < s for all s in I to the right of the critical point: True (18 intervals)
+beta = 0.4, kappa = 2, I = [-0.7640, -0.4379]
+  98 intervals: Gamma(I) in [[-0.763924576 +/- 3.62e-10], [-0.437933224 +/- 4.65e-10]], inside I: True
+  Gamma' has the sign of s - c outside [[-0.60063154 +/- 2.97e-9], [-0.59999463 +/- 1.10e-9]], and Gamma'' > 0 there
+  critical point c = -0.60038458830979142895
+  Gamma(c) = [-0.763921908274223 +/- 5.70e-17], Gamma^2(c) = [-0.438274575350140 +/- 8.96e-17]
+  kneading sequence (L: left of c, R: right of c): LRLLRLLLRLLRLRLRLRLRLRLLRLRLRLLRLLLRLLRLRLRLRLRLRLLRLRLRLLRLLLRLLRLRLRLRLRLRLLLLLLLRLLRLRLLLLLLRLRLLRLRLRLRLRLLLLRLLRLRL
+  120 symbols; smallest distance of the orbit from c: [4.782e-5 +/- 2.46e-9]; radius of the last point [1.7e-129 +/- 4.30e-131]
+  D > 0 on [0, t1] (2 intervals): True; D(t2) < 0; t* in [[0.642409882117713 +/- 3.09e-16], [0.642409882117913 +/- 1.98e-16]]
+  topological entropy in [[0.44252873334537 +/- 4.89e-15], [0.44252873334569 +/- 3.62e-15]]; growth number in [[1.5566385696048 +/- 2.49e-14], [1.5566385696053 +/- 4.00e-14]]
+  proved: True  (5 s)
+beta = 0.41, kappa = 2, I = [-0.714274, -0.366859]
+  150 intervals: Gamma(I) in [[-0.714267421 +/- 2.89e-10], [-0.366859402 +/- 3.23e-10]], inside I: True
+  Gamma' has the sign of s - c outside [[-0.53887014 +/- 2.31e-9], [-0.53870050 +/- 1.47e-9]], and Gamma'' > 0 there
+  critical point c = -0.53881092488413039372
+  Gamma(c) = [-0.714266894756147 +/- 4.54e-16], Gamma^2(c) = [-0.366894867537745 +/- 4.24e-16]
+  kneading sequence (L: left of c, R: right of c): LRLLLLRLLLRLRLLLLLLRLLLLRLLLRLRLRLLLLLLLRLRLLLLRLRLRLLLLLRLRLRLRLLLLLLLRLRLLLLLLLRLRLLLLLRLRLRLLLLRLRLRLLLLRLRLRLLLLRLRL
+  120 symbols; smallest distance of the orbit from c: [0.006415 +/- 1.14e-7]; radius of the last point [3.3e-125 +/- 9.21e-129]
+  D > 0 on [0, t1] (2 intervals): True; D(t2) < 0; t* in [[0.668330225926391 +/- 1.72e-16], [0.668330225926591 +/- 6.06e-17]]
+  topological entropy in [[0.40297287740678 +/- 3.68e-15], [0.40297287740708 +/- 3.10e-15]]; growth number in [[1.4962663084908 +/- 3.87e-15], [1.4962663084912 +/- 4.42e-14]]
+  proved: True  (7 s)
+beta = 0.38, kappa = 2.1, I = [-0.844098, -0.364473]
+  356 intervals: Gamma(I) in [[-0.844093469 +/- 2.43e-10], [-0.364478833 +/- 3.63e-10]], inside I: True
+  Gamma' has the sign of s - c outside [[-0.62583115 +/- 4.30e-9], [-0.62536277 +/- 5.08e-10]], and Gamma'' > 0 there
+  critical point c = -0.62561873357376510917
+  Gamma(c) = [-0.844087573893230 +/- 9.80e-17], Gamma^2(c) = [-0.364523957873099 +/- 5.06e-17]
+  kneading sequence (L: left of c, R: right of c): LRLLRLLRLLRLLRLLRLLRLLRLLRLLRLLRLLRLLRLLRLLRLLRLLRLLRLLRLLRLLRLLRLLRLLRLLRLLRLLRLLRLLRLLRLLRLLRLLRLLRLLRLLRLLRLLRLLRLLRL
+  120 symbols; smallest distance of the orbit from c: [0.002269 +/- 4.24e-7]; radius of the last point [4.5e-145 +/- 2.64e-147]
+  D > 0 on [0, t1] (2 intervals): True; D(t2) < 0; t* in [[0.618033988749795 +/- 2.09e-16], [0.618033988749995 +/- 9.75e-17]]
+  topological entropy in [[0.48121182505944 +/- 1.56e-15], [0.48121182505977 +/- 4.66e-15]]; growth number in [[1.6180339887496 +/- 3.30e-14], [1.6180339887502 +/- 4.33e-14]]
+  attracting cycle of period 3 through -0.628055882401: multiplier [0.138 +/- 8.33e-4], Gamma^3(K) in K for K of radius 1e-5: True
+  the critical orbit enters K at step 9, so the kneading sequence is periodic from there on: LRLLRLLR, LLR
+  proved: True  (12 s)
+beta = 0.39, kappa = 2.1, I = [-0.785754, -0.325336]
+  305 intervals: Gamma(I) in [[-0.785746335 +/- 2.01e-10], [-0.325344148 +/- 3.59e-10]], inside I: True
+  Gamma' has the sign of s - c outside [[-0.56633605 +/- 3.13e-9], [-0.56543679 +/- 2.97e-9]], and Gamma'' > 0 there
+  critical point c = -0.56588108398213424439
+  Gamma(c) = [-0.785744609590692 +/- 8.72e-17], Gamma^2(c) = [-0.325383806579800 +/- 3.94e-16]
+  kneading sequence (L: left of c, R: right of c): LRLLRLLLRLLRLRLRLLRLRLLRLRLLLLRLLLRLRLLRLRLLLRLRLLRLRLRLRLLLLRLLLRLLRLLLRLLRLRLRLLRLRLLLRLLLLLLLLLLLLLLLRLLLLRLRLLLLLRLL
+  120 symbols; smallest distance of the orbit from c: [0.002312 +/- 1.66e-7]; radius of the last point [1.2e-123 +/- 1.08e-125]
+  D > 0 on [0, t1] (2 intervals): True; D(t2) < 0; t* in [[0.642627875618637 +/- 1.33e-16], [0.642627875618837 +/- 2.44e-16]]
+  topological entropy in [[0.44218945381572 +/- 2.01e-15], [0.44218945381603 +/- 3.41e-15]]; growth number in [[1.5561105235857 +/- 7.91e-15], [1.5561105235862 +/- 7.53e-15]]
+  proved: True  (9 s)

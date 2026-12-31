@@ -1,0 +1,61 @@
+S1 = (0.6793899268, 0.6405785000), multipliers -1.74565964, -0.57284935, e_u = (-1, 0.2136139106), e_s = (1, -0.6918917383)
+node Q1: s in [-0.1060, 0.0260], left side from -0.06660 to -0.07843, right side from 0.10563 to 0.10793
+node Q2: s in [-0.0980, -0.0300], left side from -0.06590 to -0.06595, right side from 0.06829 to 0.08172
+node Q3: s in [-0.0300, 0.0780], left side from -0.06594 to -0.11522, right side from 0.10433 to 0.10894
+node Q4: s in [0.0660, 0.0920], left side from -0.10087 to -0.14148, right side from 0.10900 to 0.10900
+node Q5: s in [0.0690, 0.0940], left side from -0.12100 to -0.12100, right side from 0.10900 to 0.10900
+node Q6: s in [0.0530, 0.0750], left side from -0.09120 to -0.11052, right side from 0.10900 to 0.10900
+  Q1 -> Q3, 1 flights: proved, 1972 boxes, s' in [-0.02223, 0.06161] in the target, sides pass the target by 0.00112 and 0.00084
+  Q1 -> Q4, 7 flights: proved, 84194 boxes, s' in [0.06600, 0.08892] in the target, sides pass the target by 0.00003 and 0.00000
+  Q1 -> Q6, 9 flights: proved, 566514 boxes, s' in [0.05643, 0.07500] in the target, sides pass the target by 0.00092 and 0.00072
+  Q3 -> Q1, 1 flights: proved, 2716 boxes, s' in [-0.07638, 0.01868] in the target, sides pass the target by 0.00109 and 0.00094
+  Q3 -> Q5, 7 flights: proved, 33610 boxes, s' in [0.06902, 0.09400] in the target, sides pass the target by 0.00031 and 0.00040
+  Q3 -> Q6, 9 flights: proved, 470750 boxes, s' in [0.05593, 0.07437] in the target, sides pass the target by 0.00055 and 0.00012
+  Q4 -> Q1, 1 flights: proved, 3168 boxes, s' in [-0.10152, -0.03750] in the target, sides pass the target by 0.00087 and 0.00117
+  Q4 -> Q5, 7 flights: proved, 5506 boxes, s' in [0.07194, 0.09399] in the target, sides pass the target by 0.00096 and 0.00098
+  Q4 -> Q6, 9 flights: proved, 46944 boxes, s' in [0.05561, 0.07012] in the target, sides pass the target by 0.00101 and 0.00090
+  Q5 -> Q2, 1 flights: proved, 1618 boxes, s' in [-0.08362, -0.03943] in the target, sides pass the target by 0.00107 and 0.00118
+  Q5 -> Q5, 7 flights: proved, 5392 boxes, s' in [0.07251, 0.09390] in the target, sides pass the target by 0.00098 and 0.00100
+  Q5 -> Q6, 9 flights: proved, 46506 boxes, s' in [0.05577, 0.06971] in the target, sides pass the target by 0.00000 and 0.00093
+  Q2 -> Q3, 1 flights: proved, 1062 boxes, s' in [0.01493, 0.05749] in the target, sides pass the target by 0.00115 and 0.00085
+  Q2 -> Q6, 9 flights: proved, 347992 boxes, s' in [0.05847, 0.07499] in the target, sides pass the target by 0.00095 and 0.00076
+  Q6 -> Q1, 1 flights: proved, 1780 boxes, s' in [-0.07227, -0.02952] in the target, sides pass the target by 0.00117 and 0.00117
+  Q6 -> Q5, 7 flights: proved, 5088 boxes, s' in [0.07271, 0.09168] in the target, sides pass the target by 0.00011 and 0.00018
+  Q6 -> Q6, 9 flights: proved, 46176 boxes, s' in [0.05673, 0.06930] in the target, sides pass the target by 0.00037 and 0.00103
+strip Q1 -> Q3, 1 flights: images in it have s in [-0.06240, 0.00100]
+strip Q1 -> Q4, 7 flights: images in it have s in [-0.08544, -0.00031]
+strip Q1 -> Q6, 9 flights: images in it have s in [-0.07263, 0.00000]
+strip Q3 -> Q1, 1 flights: images in it have s in [-0.00110, 0.03516]
+strip Q3 -> Q5, 7 flights: images in it have s in [-0.00283, 0.03821]
+strip Q3 -> Q6, 9 flights: images in it have s in [-0.00196, 0.03821]
+strip Q4 -> Q1, 1 flights: images in it have s in [0.07117, 0.08456]
+strip Q4 -> Q5, 7 flights: images in it have s in [0.07488, 0.07996]
+strip Q4 -> Q6, 9 flights: images in it have s in [0.07424, 0.07913]
+strip Q5 -> Q2, 1 flights: images in it have s in [0.07495, 0.08239]
+strip Q5 -> Q5, 7 flights: images in it have s in [0.07812, 0.08178]
+strip Q5 -> Q6, 9 flights: images in it have s in [0.07756, 0.08104]
+strip Q2 -> Q3, 1 flights: images in it have s in [-0.06106, -0.04325]
+strip Q2 -> Q6, 9 flights: images in it have s in [-0.07042, -0.06076]
+strip Q6 -> Q1, 1 flights: images in it have s in [0.05735, 0.06583]
+strip Q6 -> Q5, 7 flights: images in it have s in [0.06548, 0.07031]
+strip Q6 -> Q6, 9 flights: images in it have s in [0.06459, 0.06913]
+  Q1 -> Q3, 1 flights: cones proved with -1.970 <= ds/du <= 2.510, 302 boxes, |D g^1| <= 2.798
+  Q1 -> Q4, 7 flights: cones proved with -6.000 <= ds/du <= 2.150, 374880 boxes, |D g^7| <= 46.283
+  Q1 -> Q6, 9 flights: cones proved with -3.210 <= ds/du <= 2.080, 2518394 boxes, |D g^9| <= 88.121
+  Q3 -> Q1, 1 flights: cones proved with -1.500 <= ds/du <= 3.040, 306 boxes, |D g^1| <= 2.212
+  Q3 -> Q5, 7 flights: cones proved with -2.820 <= ds/du <= 1.940, 34258 boxes, |D g^7| <= 57.095
+  Q3 -> Q6, 9 flights: cones proved with -2.140 <= ds/du <= 3.710, 2195856 boxes, |D g^9| <= 89.604
+  Q4 -> Q1, 1 flights: cones proved with -0.480 <= ds/du <= 1.230, 470 boxes, |D g^1| <= 2.334
+  Q4 -> Q5, 7 flights: cones proved with -0.250 <= ds/du <= 0.980, 1692 boxes, |D g^7| <= 68.058
+  Q4 -> Q6, 9 flights: cones proved with -0.260 <= ds/du <= 1.600, 36424 boxes, |D g^9| <= 103.213
+  Q5 -> Q2, 1 flights: cones proved with -0.870 <= ds/du <= 0.890, 242 boxes, |D g^1| <= 2.367
+  Q5 -> Q5, 7 flights: cones proved with -0.720 <= ds/du <= 1.370, 1336 boxes, |D g^7| <= 57.652
+  Q5 -> Q6, 9 flights: cones proved with -0.730 <= ds/du <= 1.370, 21652 boxes, |D g^9| <= 109.228
+  Q2 -> Q3, 1 flights: cones proved with -2.280 <= ds/du <= 1.550, 52 boxes, |D g^1| <= 2.902
+  Q2 -> Q6, 9 flights: cones proved with -6.000 <= ds/du <= 2.090, 612148 boxes, |D g^9| <= 81.079
+  Q6 -> Q1, 1 flights: cones proved with -0.840 <= ds/du <= 2.140, 434 boxes, |D g^1| <= 2.061
+  Q6 -> Q5, 7 flights: cones proved with -0.770 <= ds/du <= 1.030, 1676 boxes, |D g^7| <= 64.735
+  Q6 -> Q6, 9 flights: cones proved with -0.770 <= ds/du <= 2.900, 54094 boxes, |D g^9| <= 95.849
+phases of all impacts in [0.2974, 1.3228]
+measure of maximal entropy: mean flights per loop from the weights, exponent per flight <= 0.647318, dimension 2 h / exponent >= 0.825035
+beta = 0.400000 +- 0.0e+00, kappa = 2.000000 +- 0.0e+00: PROVED, entropy per flight 0.267030 (8494934 boxes, smallest speed >= 0.0293, 1956.5 s)

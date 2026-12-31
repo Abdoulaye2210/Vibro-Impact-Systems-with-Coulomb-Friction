@@ -1,0 +1,2 @@
+e = 0.800000: A_e = (1.143822662, 0.846304625), A_e' = (0.620274850, 1.032454958) in (phi, W); trapping disc of radius 0.00286 in normalized coordinates
+cells |y| <= 0.500, 50 x 50, depth 5: area in (phi, E) from which convergence is proved: 0.191374 around A_e, 0.040943 more around A_e'; by the centers of the cells: 0.275935, 0.067950 (761130 boxes, 346 s)

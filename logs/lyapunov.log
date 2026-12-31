@@ -1,0 +1,20 @@
+# lyapunov beta kappa transient periods nstart: F = 50 at f = 0.4, R = 2
+start 0: exponent 4.5024 per period; 16.04 impacts, 14.917 reversals, 0.0066 rests per period; smallest impact speed 9.7e-04; tangent vector lost 0 times
+start 1: exponent 4.5153 per period; 16.01 impacts, 14.894 reversals, 0.0069 rests per period; smallest impact speed 1.1e-03; tangent vector lost 0 times
+start 2: exponent 4.5004 per period; 16.00 impacts, 14.888 reversals, 0.0070 rests per period; smallest impact speed 7.1e-04; tangent vector lost 0 times
+start 3: exponent 4.5176 per period; 15.91 impacts, 14.801 reversals, 0.0064 rests per period; smallest impact speed 7.0e-04; tangent vector lost 0 times
+start 4: exponent 4.5011 per period; 16.00 impacts, 14.888 reversals, 0.0060 rests per period; smallest impact speed 9.4e-04; tangent vector lost 0 times
+start 5: exponent 4.5052 per period; 16.02 impacts, 14.907 reversals, 0.0059 rests per period; smallest impact speed 5.3e-04; tangent vector lost 0 times
+start 6: exponent 4.4995 per period; 16.02 impacts, 14.909 reversals, 0.0066 rests per period; smallest impact speed 1.1e-03; tangent vector lost 0 times
+start 7: exponent 4.5156 per period; 15.99 impacts, 14.872 reversals, 0.0070 rests per period; smallest impact speed 7.3e-04; tangent vector lost 0 times
+beta 0.008 kappa 0.04: mean 4.5071, standard deviation 0.0072 over 8 orbits of 20000 periods
+# the reference point
+start 0: exponent 0.2307 per period; 2.00 impacts, 0.667 reversals, 0.6667 rests per period; smallest impact speed 4.8e-01; tangent vector lost 0 times
+start 1: exponent 0.2295 per period; 2.00 impacts, 0.667 reversals, 0.6667 rests per period; smallest impact speed 4.8e-01; tangent vector lost 0 times
+start 2: exponent 0.2287 per period; 2.00 impacts, 0.667 reversals, 0.6667 rests per period; smallest impact speed 4.8e-01; tangent vector lost 0 times
+start 3: exponent 0.2300 per period; 2.00 impacts, 0.667 reversals, 0.6667 rests per period; smallest impact speed 4.8e-01; tangent vector lost 0 times
+start 4: exponent 0.2311 per period; 2.00 impacts, 0.667 reversals, 0.6667 rests per period; smallest impact speed 4.8e-01; tangent vector lost 0 times
+start 5: exponent 0.2306 per period; 2.00 impacts, 0.667 reversals, 0.6667 rests per period; smallest impact speed 4.8e-01; tangent vector lost 0 times
+start 6: exponent 0.2300 per period; 2.00 impacts, 0.667 reversals, 0.6667 rests per period; smallest impact speed 4.8e-01; tangent vector lost 0 times
+start 7: exponent 0.2302 per period; 2.00 impacts, 0.667 reversals, 0.6667 rests per period; smallest impact speed 4.8e-01; tangent vector lost 0 times
+beta 0.4 kappa 2: mean 0.2301, standard deviation 0.0007 over 8 orbits of 400000 periods

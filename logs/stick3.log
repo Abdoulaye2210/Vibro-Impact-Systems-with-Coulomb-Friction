@@ -1,0 +1,7 @@
+check at beta = 0.4: Gamma(c) in [-0.7639219082999, -0.7639219082486], Gamma'(c) in [-3.61e-10, 3.61e-10], Gamma''(c)/2 in [9.44968140, 9.44968141]
+at (s0, b0): u in [-1.67e-10, 1.67e-10], u_s in [-3.26e-09, 3.26e-09], u_beta in [-4.898082, -4.898082], u_ss in [-99.69884, -99.69884]
+1. u_ss <= -88.88 and u_beta <= -1.294 on the box: 1 (1023 boxes, 3 s)
+2. 0.3895 <= beta <= 0.4: core invariant, one critical point, Gamma(s) < s - 0.1528 for s >= c: 1 (1816 boxes)
+3. b0 <= beta <= 0.4: u = 0 on [p, p'] only at p and in the box of 1: 1 (75448 boxes: 38688 with u != 0, 106 with u_s < 0 near p, 10 in the box of 1; 225 s)
+4. 0.3895 <= beta <= b0: u(s0 + 0.02) < 0, and u(s0) > 0 for beta <= b0 - 0.0002: 1 (35 intervals, 226 s)
+processor time: 225.313 s

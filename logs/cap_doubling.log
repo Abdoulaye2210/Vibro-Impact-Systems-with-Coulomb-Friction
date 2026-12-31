@@ -1,0 +1,50 @@
+ball arithmetic with 300 bits; Taylor degree 5
+beta = 0.42, kappa = 1.78, two-cycle A with phases 1.252780237, 0.378590656
+  exactly one orbit in the box of radius 1e-20: True; minimal period four: True
+  phases [1.28613803646 +/- 1.83e-12], [0.374369084288 +/- 4.30e-13], [1.21374303330 +/- 4.47e-12], [0.386084432540 +/- 1.79e-13]
+  speeds [0.850121700212 +/- 4.23e-13], [1.23903880081 +/- 1.93e-12], [0.869649019788 +/- 3.00e-13], [1.21129149142 +/- 1.98e-12]
+  smallest speed on the flights >= 0.00070, no velocity zero: True
+  trace of D g^4 in [1.59303695047 +/- 2.11e-12]
+  elliptic, theta/(2 pi) in [0.1033363455 +/- 1.04e-12], |lambda^3-1| >= 1.65419, |lambda^4-1| >= 1.92634, b1 in [-24905.92028 +/- 4.37e-6], b1 != 0: True
+beta = 0.45, kappa = 1.68, two-cycle A with phases 1.289935471, 0.470014838
+  exactly one orbit in the box of radius 1e-20: True; minimal period four: True
+  phases [1.22784499995 +/- 3.96e-12], [0.481539302064 +/- 3.79e-14], [1.33812276788 +/- 2.67e-12], [0.466171573305 +/- 4.42e-13]
+  speeds [0.808949158770 +/- 3.64e-13], [1.13598034144 +/- 3.52e-12], [0.772998473296 +/- 2.42e-13], [1.17418289223 +/- 3.74e-12]
+  smallest speed on the flights >= 0.00588, no velocity zero: True
+  trace of D g^4 in [0.898766452714 +/- 9.04e-14]
+  elliptic, theta/(2 pi) in [0.1758218909 +/- 5.34e-12], |lambda^3-1| >= 1.99255, |lambda^4-1| >= 1.60580, b1 in [-14669.12854 +/- 9.40e-7], b1 != 0: True
+beta = 0.5, kappa = 1.49, two-cycle A with phases 1.340053210, 0.640129882
+  exactly one orbit in the box of radius 1e-20: True; minimal period four: True
+  phases [1.29675869319 +/- 2.08e-12], [0.646451208581 +/- 4.34e-14], [1.37525233642 +/- 4.05e-12], [0.638021081951 +/- 4.64e-13]
+  speeds [0.687254507983 +/- 3.06e-13], [1.00665546853 +/- 2.97e-12], [0.654758160568 +/- 2.31e-13], [1.02912656955 +/- 4.11e-12]
+  smallest speed on the flights >= 0.01901, no velocity zero: True
+  trace of D g^4 in [1.24118272162 +/- 1.03e-13]
+  elliptic, theta/(2 pi) in [0.1434463010 +/- 1.04e-11], |lambda^3-1| >= 1.95229, |lambda^4-1| >= 1.94650, b1 in [-41333.33829 +/- 9.95e-7], b1 != 0: True
+beta = 0.5, kappa = 1.48, two-cycle A with phases 1.348055207, 0.637888812
+  exactly one orbit in the box of radius 1e-20: True; minimal period four: True
+  phases [1.40120637063 +/- 2.21e-12], [0.636594532009 +/- 4.99e-13], [1.27372528263 +/- 4.16e-12], [0.650117786336 +/- 1.53e-13]
+  speeds [0.640531758613 +/- 4.76e-14], [1.03215587968 +/- 3.92e-12], [0.693452605600 +/- 2.52e-14], [0.995938151993 +/- 1.92e-13]
+  smallest speed on the flights >= 0.01305, no velocity zero: True
+  trace of D g^4 in [-0.0379852625366 +/- 4.19e-14]
+  elliptic, theta/(2 pi) in [0.2530229529 +/- 7.21e-12], |lambda^3-1| >= 1.37335, |lambda^4-1| >= 0.07595, b1 in [-13598.09171 +/- 4.60e-6], b1 != 0: True
+beta = 0.5, kappa = 1.465, two-cycle A with phases 1.359923121, 0.634714712
+  exactly one orbit in the box of radius 1e-20: True; minimal period four: True
+  phases [1.42836247706 +/- 4.52e-14], [0.635820648422 +/- 2.38e-13], [1.25095845088 +/- 3.65e-12], [0.654288476659 +/- 3.50e-14]
+  speeds [0.623990033315 +/- 1.59e-13], [1.03317605294 +/- 5.43e-13], [0.697935224697 +/- 1.74e-13], [0.983355106500 +/- 9.11e-14]
+  smallest speed on the flights >= 0.00587, no velocity zero: True
+  trace of D g^4 in [-2.05625833192 +/- 1.38e-12]
+beta = 0.55, kappa = 1.21, two-cycle A with phases 1.408700315, 0.834535660
+  exactly one orbit in the box of radius 1e-20: True; minimal period four: True
+  phases [1.46057086886 +/- 1.53e-12], [0.836269023834 +/- 4.49e-13], [1.32907555216 +/- 3.26e-12], [0.846167392517 +/- 2.07e-13]
+  speeds [0.488950941142 +/- 1.44e-13], [0.840519973812 +/- 1.11e-13], [0.554675583141 +/- 3.96e-13], [0.812072053037 +/- 4.49e-13]
+  smallest speed on the flights >= 0.00680, no velocity zero: True
+  trace of D g^4 in [-1.52586839962 +/- 8.93e-13]
+  elliptic, theta/(2 pi) in [0.3881209938 +/- 2.54e-11], |lambda^3-1| >= 0.98743, |lambda^4-1| >= 1.97287, b1 in [-509678.0926 +/- 3.20e-5], b1 != 0: True
+beta = 0.57, kappa = 1.08, two-cycle A with phases 1.427437305, 0.928907168
+  exactly one orbit in the box of radius 1e-20: True; minimal period four: True
+  phases [1.46756780834 +/- 1.12e-12], [0.929924881084 +/- 2.39e-13], [1.36975364940 +/- 1.92e-12], [0.936189796989 +/- 1.38e-13]
+  speeds [0.431386740672 +/- 2.71e-13], [0.743387092829 +/- 4.93e-13], [0.483410809430 +/- 2.10e-13], [0.724998321685 +/- 1.50e-13]
+  smallest speed on the flights >= 0.00122, no velocity zero: True
+  trace of D g^4 in [-0.516157235091 +/- 4.24e-13]
+  elliptic, theta/(2 pi) in [0.2915446794 +/- 3.50e-11], |lambda^3-1| >= 0.76749, |lambda^4-1| >= 0.99734, b1 in [41756.82216 +/- 3.62e-7], b1 != 0: True
+processor time: 0.279 s

@@ -1,0 +1,24 @@
+node Q1: s in [-0.106, 0.026], sides of the node and of its 3 strips in the right order: True
+node Q2: s in [-0.098, -0.03], sides of the node and of its 2 strips in the right order: True
+node Q3: s in [-0.03, 0.078], sides of the node and of its 3 strips in the right order: True
+node Q4: s in [0.066, 0.092], sides of the node and of its 3 strips in the right order: True
+node Q5: s in [0.069, 0.094], sides of the node and of its 3 strips in the right order: True
+node Q6: s in [0.053, 0.075], sides of the node and of its 3 strips in the right order: True
+  Q1 -> Q3, 1 flights: carried across, 216 pieces of the boundary, smallest speed >= 0.2230, phases in [0.5452, 0.8237], 0 s
+  Q1 -> Q4, 7 flights: carried across, 59750 pieces of the boundary, smallest speed >= 0.0392, phases in [0.3217, 1.3160], 10 s
+  Q1 -> Q6, 9 flights: carried across, 299750 pieces of the boundary, smallest speed >= 0.0304, phases in [0.3029, 1.2590], 69 s
+  Q3 -> Q1, 1 flights: carried across, 150 pieces of the boundary, smallest speed >= 0.2645, phases in [0.4932, 0.8706], 69 s
+  Q3 -> Q5, 7 flights: carried across, 33914 pieces of the boundary, smallest speed >= 0.0450, phases in [0.3170, 1.3224], 74 s
+  Q3 -> Q6, 9 flights: carried across, 253446 pieces of the boundary, smallest speed >= 0.0298, phases in [0.2977, 1.2502], 127 s
+  Q4 -> Q1, 1 flights: carried across, 116 pieces of the boundary, smallest speed >= 0.3155, phases in [0.4720, 0.9123], 127 s
+  Q4 -> Q5, 7 flights: carried across, 7070 pieces of the boundary, smallest speed >= 0.0497, phases in [0.3157, 1.3240], 128 s
+  Q4 -> Q6, 9 flights: carried across, 69802 pieces of the boundary, smallest speed >= 0.0297, phases in [0.2964, 1.2410], 148 s
+  Q5 -> Q2, 1 flights: carried across, 116 pieces of the boundary, smallest speed >= 0.3214, phases in [0.5221, 0.8646], 148 s
+  Q5 -> Q5, 7 flights: carried across, 7070 pieces of the boundary, smallest speed >= 0.0498, phases in [0.3155, 1.3242], 150 s
+  Q5 -> Q6, 9 flights: carried across, 63802 pieces of the boundary, smallest speed >= 0.0296, phases in [0.2962, 1.2407], 168 s
+  Q2 -> Q3, 1 flights: carried across, 112 pieces of the boundary, smallest speed >= 0.2271, phases in [0.5520, 0.8183], 168 s
+  Q2 -> Q6, 9 flights: carried across, 151994 pieces of the boundary, smallest speed >= 0.0311, phases in [0.3091, 1.2580], 205 s
+  Q6 -> Q1, 1 flights: carried across, 110 pieces of the boundary, smallest speed >= 0.3079, phases in [0.4975, 0.8639], 205 s
+  Q6 -> Q5, 7 flights: carried across, 7070 pieces of the boundary, smallest speed >= 0.0491, phases in [0.3173, 1.3220], 206 s
+  Q6 -> Q6, 9 flights: carried across, 53150 pieces of the boundary, smallest speed >= 0.0298, phases in [0.2980, 1.2422], 216 s
+all 17 strips are carried across their targets: True (1007638 pieces, smallest speed >= 0.0296, phases of all impacts in [0.2962, 1.3242], 216 s)

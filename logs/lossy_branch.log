@@ -1,0 +1,16 @@
+beta = 0.30, kappa = 2.3
+r = 0: e_p in [0.611344526138, 0.611344526138], psi in [0.847276164007, 0.847276164007], F'' > 0 and e'' > 0 for 0 <= r <= 0.003
+branch of A, beta = 0.3, kappa = 2.3: for every e with e_p < e <= 1 one pair r > 0, attracting for e < 1: 1 (1224 intervals up to r = 0.392720), smallest speed >= 0.08688, real multipliers for e_p < e <= 0.667436, complex ones for e >= 0.668327, 0.5 s
+beta = 0.40, kappa = 2.0
+r = 0: e_p in [0.631452618408, 0.631452618409], psi in [1.012740770312, 1.012740770312], F'' > 0 and e'' > 0 for 0 <= r <= 0.003
+branch of A, beta = 0.4, kappa = 2: for every e with e_p < e <= 1 one pair r > 0, attracting for e < 1: 1 (1303 intervals up to r = 0.371198), smallest speed >= 0.06900, real multipliers for e_p < e <= 0.676543, complex ones for e >= 0.677375, 0.5 s
+beta = 0.40, kappa = 1.9
+r = 0: e_p in [0.537471545924, 0.537471545925], psi in [1.109551894277, 1.109551894277], F'' > 0 and e'' > 0 for 0 <= r <= 0.003
+branch of A, beta = 0.4, kappa = 1.9: for every e with e_p < e <= 1 one pair r > 0, attracting for e < 1: 1 (1281 intervals up to r = 0.423672), smallest speed >= 0.02554, real multipliers for e_p < e <= 0.597524, complex ones for e >= 0.598355, 0.5 s
+beta = 0.45, kappa = 1.8
+r = 0: e_p in [0.642560403507, 0.642560403507], psi in [1.105519165159, 1.105519165159], F'' > 0 and e'' > 0 for 0 <= r <= 0.002
+branch of A, beta = 0.45, kappa = 1.8: for every e with e_p < e <= 1 one pair r > 0, attracting for e < 1: 1 (1823 intervals up to r = 0.347788), smallest speed >= 0.06399, real multipliers for e_p < e <= 0.681559, complex ones for e >= 0.682404, 0.5 s
+beta = 0.50, kappa = 1.6
+r = 0: e_p in [0.709332376307, 0.709332376307], psi in [1.156860229594, 1.156860229594], F'' > 0 and e'' > 0 for 0 <= r <= 0.002
+branch of A, beta = 0.5, kappa = 1.6: for every e with e_p < e <= 1 one pair r > 0, attracting for e < 1: 1 (1994 intervals up to r = 0.290672), smallest speed >= 0.07108, real multipliers for e_p < e <= 0.734545, complex ones for e >= 0.735457, 0.5 s
+processor time: 2.516 s

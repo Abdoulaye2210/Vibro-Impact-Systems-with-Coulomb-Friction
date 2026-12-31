@@ -1,0 +1,36 @@
+states of A and A' at beta = 0.42: [0.12156299226376499, 0.5618555257155357, 0.48379905392573536, 0.9946532137327665]
+mu = 0.01: (largest modulus of a multiplier - 1)/mu = 0.4221
+mu = 0.001: (largest modulus of a multiplier - 1)/mu = 0.4198
+mu = 0.0001: (largest modulus of a multiplier - 1)/mu = 0.4196
+equal     mu 1.00e-02: median       36, smallest       13, largest      245, survivors of 20000 periods: 0
+equal     mu 5.00e-03: median      450, smallest       87, largest     1627, survivors of 40000 periods: 0
+equal     mu 3.00e-03: median     1073, smallest      430, largest     2367, survivors of 66666 periods: 0
+equal     mu 2.00e-03: median     1770, smallest      903, largest     2737, survivors of 100000 periods: 0
+equal     mu 1.00e-03: median     4352, smallest     2648, largest    26659, survivors of 200000 periods: 0
+equal     mu 5.00e-04: median     8876, smallest     3721, largest    13394, survivors of 400000 periods: 0
+equal     mu 3.00e-04: median    17762, smallest     8006, largest    26193, survivors of 666666 periods: 0
+equal     mu 2.00e-04: median    33904, smallest    17342, largest    50012, survivors of 1000000 periods: 0
+equal     mu 1.40e-04: median    60959, smallest    40001, largest   106853, survivors of 1428571 periods: 0
+equal     mu 1.00e-04: median    96763, smallest    60668, largest   219492, survivors of 2000000 periods: 0
+equal     mu 7.00e-05: median   161470, smallest   102570, largest   481571, survivors of 2857142 periods: 0
+equal     mu 5.00e-05: median   261391, smallest   152521, largest   840161, survivors of 4000000 periods: 0
+equal     mu 3.50e-05: median   539571, smallest   327045, largest  1946392, survivors of 5714285 periods: 0
+equal     mu 1.00e-02, equal friction forces: survivors of 200000 periods: 11 of 24
+equal     mu 3.00e-03, equal friction forces: survivors of 200000 periods: 24 of 24
+equal     mu 1.00e-03, equal friction forces: survivors of 200000 periods: 24 of 24
+different mu 1.00e-02: median       49, smallest       20, largest      173, survivors of 20000 periods: 0
+different mu 5.00e-03: median      453, smallest      185, largest      993, survivors of 40000 periods: 0
+different mu 3.00e-03: median     1212, smallest      596, largest     2238, survivors of 66666 periods: 0
+different mu 2.00e-03: median     1798, smallest      981, largest     3364, survivors of 100000 periods: 0
+different mu 1.00e-03: median     3862, smallest     1080, largest    10710, survivors of 200000 periods: 0
+different mu 5.00e-04: median     5615, smallest     3123, largest     9011, survivors of 400000 periods: 0
+different mu 3.00e-04: median    13232, smallest     7456, largest    17291, survivors of 666666 periods: 0
+different mu 2.00e-04: median    33292, smallest    29303, largest   104533, survivors of 1000000 periods: 0
+different mu 1.40e-04: median    68816, smallest    64228, largest   154539, survivors of 1428571 periods: 0
+different mu 1.00e-04: median   136869, smallest   131365, largest   353927, survivors of 2000000 periods: 0
+different mu 7.00e-05: median   285284, smallest   270844, largest  1293528, survivors of 2857142 periods: 0
+different mu 5.00e-05: median   561921, smallest   544967, largest  2530243, survivors of 4000000 periods: 0
+different mu 3.50e-05: median  1144715, smallest  1129550, largest  3743848, survivors of 5714285 periods: 0
+different mu 1.00e-02, equal friction forces: survivors of 200000 periods: 1 of 24
+different mu 3.00e-03, equal friction forces: survivors of 200000 periods: 24 of 24
+different mu 1.00e-03, equal friction forces: survivors of 200000 periods: 24 of 24

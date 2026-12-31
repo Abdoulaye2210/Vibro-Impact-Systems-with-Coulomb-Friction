@@ -1,0 +1,9 @@
+# noise beta kappa sigma M nmax seed
+beta 0.3 kappa 10 sigma 0.03: 20000 realizations, 20000 lost before 100000000 flights; mean life 139.2 flights, median 114.0, 5% 42.0, 95% 324.0; mean x sigma^2 = 0.1253, median x sigma^2 = 0.1026
+beta 0.3 kappa 10 sigma 0.01: 20000 realizations, 20000 lost before 100000000 flights; mean life 707.6 flights, median 580.0, 5% 213.0, 95% 1641.0; mean x sigma^2 = 0.0708, median x sigma^2 = 0.0580
+beta 0.3 kappa 10 sigma 0.003: 10000 realizations, 10000 lost before 100000000 flights; mean life 4986.9 flights, median 4185.0, 5% 1510.0, 95% 11398.0; mean x sigma^2 = 0.0449, median x sigma^2 = 0.0377
+beta 0.3 kappa 10 sigma 0.001: 4000 realizations, 4000 lost before 1000000000 flights; mean life 35160.0 flights, median 29003.0, 5% 10277.0, 95% 80706.0; mean x sigma^2 = 0.0352, median x sigma^2 = 0.0290
+beta 0.3 kappa 10 sigma 0.0003: 2000 realizations, 2000 lost before 400000000 flights; mean life 315313.4 flights, median 261276.0, 5% 93064.0, 95% 719683.0; mean x sigma^2 = 0.0284, median x sigma^2 = 0.0235
+beta 0.3 kappa 10 sigma 0.0003: 2000 realizations, 2000 lost before 400000000 flights; mean life 310931.0 flights, median 259740.0, 5% 94548.0, 95% 706709.0; mean x sigma^2 = 0.0280, median x sigma^2 = 0.0234
+beta 0.3 kappa 10 sigma 0.0001: 400 realizations, 400 lost before 400000000 flights; mean life 2563112.1 flights, median 2097578.0, 5% 862489.0, 95% 5657803.0; mean x sigma^2 = 0.0256, median x sigma^2 = 0.0210
+beta 0.3 kappa 10 sigma 0.0001: 400 realizations, 400 lost before 400000000 flights; mean life 2651141.2 flights, median 2185413.0, 5% 768848.0, 95% 6151752.0; mean x sigma^2 = 0.0265, median x sigma^2 = 0.0219

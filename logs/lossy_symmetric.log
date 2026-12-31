@@ -1,0 +1,27 @@
+e 0.99 phi 0.68670388 W 1.12327018  check: time - pi 4.4e-16, e u - W -2.2e-16; tr M -2.29220114; multipliers of Phi (0.3233654 + 0.0j), (2.970621 + 0.0j); smallest speed 0.322503
+e 0.90 phi 0.75624911 W 1.04182724  check: time - pi 4.4e-16, e u - W 2.2e-16; tr M -2.05943104; multipliers of Phi (0.280266 + 0.0j), (2.34099 + 0.0j); smallest speed 0.321084
+e 0.70 phi 0.93906682 W 0.83388124  check: time - pi 4.4e-16, e u - W 3.3e-16; tr M -1.56400704; multipliers of Phi (0.1878292 + 0.0j), (1.278289 + 0.0j); smallest speed 0.307075
+e 0.50 phi 1.17439832 W 0.58827833  check: time - pi 4.4e-16, e u - W 0.0e+00; tr M -1.08044657; multipliers of Phi (0.1126757 + 0.0j), (0.5546891 + 0.0j); smallest speed 0.271055
+e 0.30 phi 1.49486281 W 0.31611420  check: time - pi -4.4e-16, e u - W -5.6e-17; tr M -0.52883176; multipliers of Phi (0.04983151 - 0.07494545j), (0.04983151 + 0.07494545j); smallest speed 0.201737
+e 0.20 phi 1.72279188 W 0.18007618  check: time - pi -4.4e-16, e u - W 8.3e-17; tr M -0.08257766; multipliers of Phi (-0.03659047 - 0.01615976j), (-0.03659047 + 0.01615976j); smallest speed 0.148223
+e 0.15 phi 1.90367756 W 0.11180691  check: time - pi 0.0e+00, e u - W 2.8e-17; tr M 0.45081482; multipliers of Phi (0.1549672 + 0.0j), (0.003266821 + 0.0j); smallest speed 0.108942
+pitchfork e = 0.631452618408586
+focus below e = 0.3667965811  node again below 0.157677358762
+reference point: fold of S1 and S2 at K = 4.152690699, e = 0.138615131372; there phi 2.0196284, W 0.087745839, tr M 1.0192141, smallest speed inside the flight 0.087111286, phi < pi - a: False
+   e 0.9990  S1: W 1.13102 tr -2.31587 min speed 0.32252   S2: phi 2.46211 W 0.14132 tr 36.52242 min speed 0.04512   1+e^2 1.99800
+   e 0.9900  S1: W 1.12327 tr -2.29220 min speed 0.32250   S2: phi 2.46129 W 0.14101 tr 36.01234 min speed 0.04512   1+e^2 1.98010
+   e 0.9500  S1: W 1.08796 tr -2.18788 min speed 0.32217   S2: phi 2.45747 W 0.13958 tr 33.78454 min speed 0.04512   1+e^2 1.90250
+   e 0.9000  S1: W 1.04183 tr -2.05943 min speed 0.32108   S2: phi 2.45233 W 0.13768 tr 31.08980 min speed 0.04514   1+e^2 1.81000
+   e 0.8000  S1: W 0.94264 tr -1.80849 min speed 0.31625   S2: phi 2.44057 W 0.13344 tr 25.99974 min speed 0.04523   1+e^2 1.64000
+   e 0.7500  S1: W 0.88947 tr -1.68559 min speed 0.31227   S2: phi 2.43379 W 0.13107 tr 23.60401 min speed 0.04532   1+e^2 1.56250
+   e 0.7200  S1: W 0.85641 tr -1.61250 min speed 0.30931   S2: phi 2.42938 W 0.12956 tr 22.21418 min speed 0.04538   1+e^2 1.51840
+   e 0.7126  S1: W 0.84812 tr -1.59454 min speed 0.30851   S2: phi 2.42825 W 0.12917 tr 21.87684 min speed 0.04540   1+e^2 1.50780
+display point: fold of S1 and S2 at K = 18.7105519, e = 0.712468252683; there phi 1.6772835, W 2.5923383, tr M 1.507611, smallest speed inside the flight 2.5732731, phi < pi - a: True
+   e 0.9990  S1: W 3.74209 tr 0.52071 min speed 2.84646   S2: phi 2.64941 W 2.62073 tr 4.10739 min speed 2.37152   1+e^2 1.99800
+   e 0.9900  S1: W 3.71926 tr 0.52687 min speed 2.84633   S2: phi 2.63587 W 2.61297 tr 4.04860 min speed 2.37158   1+e^2 1.98010
+   e 0.9500  S1: W 3.61272 tr 0.55990 min speed 2.84306   S2: phi 2.57221 W 2.57904 tr 3.78321 min speed 2.37323   1+e^2 1.90250
+   e 0.9000  S1: W 3.46663 tr 0.61656 min speed 2.83165   S2: phi 2.48265 W 2.53872 tr 3.43965 min speed 2.37921   1+e^2 1.81000
+   e 0.8000  S1: W 3.11732 tr 0.81330 min speed 2.77276   S2: phi 2.24578 W 2.47581 tr 2.68091 min speed 2.41367   1+e^2 1.64000
+   e 0.7500  S1: W 2.89300 tr 1.00892 min speed 2.70911   S2: phi 2.05866 W 2.47259 tr 2.21021 min speed 2.45694   1+e^2 1.56250
+   e 0.7200  S1: W 2.70487 tr 1.26193 min speed 2.63420   S2: phi 1.85236 W 2.51682 tr 1.79403 min speed 2.51657   1+e^2 1.51840
+   e 0.7126  S1: W 2.60509 tr 1.47288 min speed 2.58117   S2: phi 1.70082 W 2.58024 tr 1.54305 min speed 2.56545   1+e^2 1.50780

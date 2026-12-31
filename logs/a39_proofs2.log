@@ -1,0 +1,97 @@
+Theorem 14.1 with the box and the orbit of Propositions L.5 and L.6: ball arithmetic with 200 bits, B of half-side 1e-3, k = 1/50
+     (H1) and (H2) hold with strict inequalities
+  beta = 0.40, kappa = 2: S1 = (0.343526059, 0.775319501), closed form against the map 5e-58; lambda_u = 3.0473276; lambda_* = 2.50
+     (H1) to (H3) on B: matrices within [[[3.05 +/- 9.65e-3], [+/- 1.99e-3]], [[+/- 7.30e-3], [0.328 +/- 9.38e-4]]]; |b| <= 0.3320 rho, |a| >= 3.0429 rho on the edges
+     homoclinic orbit: side -1, s_* = 3.042221838e-8; sets N_0 to N_12, back in B after 13 iterates; smallest |u'| at the edges 1.576, largest |s'| 0.800; |u| of S1 in the frame of N_1 3.5e+00; last slope 0.0018; 2467 boxes, 2.7 s
+     Proposition L.5: all printed numbers and intervals confirmed; Proposition L.6: |b(zeta)| <= 0.34137 rho; the centres differ from those of Table 23 by at most 6e-08 (j <= 7) and 1e-05 (j >= 8)
+Theorem 14.1 and Theorem O.1 (a) with boxes and orbits of this program
+     (H1) and (H2) hold with strict inequalities
+  beta = 0.40, kappa = 2: S1 = (0.343526059, 0.775319501), closed form against the map 5e-58; lambda_u = 3.0473276; lambda_* = 2.43
+     (H1) to (H3) on B: matrices within [[[3.05 +/- 9.65e-3], [+/- 1.99e-3]], [[+/- 7.30e-3], [0.328 +/- 9.38e-4]]]; |b| <= 0.3320 rho, |a| >= 3.0429 rho on the edges
+     homoclinic orbit: side -1, s_* = 2.438662786e-8; sets N_0 to N_12, back in B after 13 iterates; smallest |u'| at the edges 1.565, largest |s'| 0.834; |u| of S1 in the frame of N_1 2.8e+00; last slope 0.0022; 2005 boxes, 10.1 s
+     (H1) and (H2) hold with strict inequalities
+  beta = 0.36, kappa = 2.2: S1 = (0.463149876, 0.876220318), closed form against the map 6e-58; lambda_u = 2.5816211; lambda_* = 2.06
+     (H1) to (H3) on B: matrices within [[[2.58 +/- 5.98e-3], [+/- 1.38e-3]], [[+/- 5.43e-3], [0.39 +/- 3.33e-3]]]; |b| <= 0.3903 rho, |a| >= 2.5788 rho on the edges
+     homoclinic orbit: side -1, s_* = 2.514285084e-8; sets N_0 to N_14, back in B after 15 iterates; smallest |u'| at the edges 1.145, largest |s'| 0.800; |u| of S1 in the frame of N_1 6.9e+00; last slope 0.0017; 2267 boxes, 10.7 s
+     (H1) and (H2) hold with strict inequalities
+  beta = 0.38, kappa = 2: S1 = (0.372468408, 0.793547221), closed form against the map 5e-58; lambda_u = 3.4381288; lambda_* = 2.50
+     (H1) to (H3) on B: matrices within [[[3.44 +/- 9.20e-3], [+/- 2.53e-3]], [[+/- 7.29e-3], [0.291 +/- 7.77e-4]]]; |b| <= 0.2947 rho, |a| >= 3.4333 rho on the edges
+     homoclinic orbit: side -1, s_* = 1.870049445e-8; sets N_0 to N_11, back in B after 12 iterates; smallest |u'| at the edges 1.176, largest |s'| 0.800; |u| of S1 in the frame of N_1 2.6e+00; last slope 0.0017; 1901 boxes, 7.8 s
+     (H1) and (H2) hold with strict inequalities
+  beta = 0.38, kappa = 2.1: S1 = (0.402108195, 0.825378210), closed form against the map 6e-58; lambda_u = 2.8208177; lambda_* = 2.25
+     (H1) to (H3) on B: matrices within [[[2.82 +/- 6.34e-3], [+/- 1.69e-3]], [[+/- 6.30e-3], [0.35 +/- 5.24e-3]]]; |b| <= 0.3579 rho, |a| >= 2.8173 rho on the edges
+     homoclinic orbit: side -1, s_* = 1.328226768e-8; sets N_0 to N_13, back in B after 14 iterates; smallest |u'| at the edges 1.176, largest |s'| 0.800; |u| of S1 in the frame of N_1 2.2e+00; last slope 0.0019; 2149 boxes, 10.2 s
+     (H1) and (H2) hold with strict inequalities
+  beta = 0.38, kappa = 2.2: S1 = (0.431747982, 0.857209198), closed form against the map 4e-58; lambda_u = 2.2278587; lambda_* = 1.78
+     (H1) to (H3) on B: matrices within [[[2.23 +/- 6.23e-3], [+/- 1.36e-3]], [[+/- 5.40e-3], [0.45 +/- 1.99e-3]]]; |b| <= 0.4518 rho, |a| >= 2.2255 rho on the edges
+     homoclinic orbit: side -1, s_* = 1.331738012e-8; sets N_0 to N_17, back in B after 18 iterates; smallest |u'| at the edges 1.141, largest |s'| 0.800; |u| of S1 in the frame of N_1 2.1e+00; last slope 0.0022; 2469 boxes, 10.0 s
+     (H1) and (H2) hold with strict inequalities
+  beta = 0.39, kappa = 2: S1 = (0.358004167, 0.784333983), closed form against the map 5e-58; lambda_u = 3.2477525; lambda_* = 2.50
+     (H1) to (H3) on B: matrices within [[[3.2 +/- 0.0549], [+/- 2.28e-3]], [[+/- 7.30e-3], [0.308 +/- 7.88e-4]]]; |b| <= 0.3118 rho, |a| >= 3.2431 rho on the edges
+     homoclinic orbit: side -1, s_* = 1.223647768e-8; sets N_0 to N_11, back in B after 12 iterates; smallest |u'| at the edges 1.581, largest |s'| 0.800; |u| of S1 in the frame of N_1 2.7e+00; last slope 0.0019; 1921 boxes, 6.0 s
+     (H1) and (H2) hold with strict inequalities
+  beta = 0.39, kappa = 2.1: S1 = (0.387016109, 0.816164971), closed form against the map 5e-58; lambda_u = 2.6316600; lambda_* = 2.10
+     (H1) to (H3) on B: matrices within [[[2.63 +/- 7.01e-3], [+/- 1.40e-3]], [[+/- 6.29e-3], [0.380 +/- 8.07e-4]]]; |b| <= 0.3834 rho, |a| >= 2.6283 rho on the edges
+     homoclinic orbit: side +1, s_* = 2.560904453e-8; sets N_0 to N_14, back in B after 15 iterates; smallest |u'| at the edges 1.149, largest |s'| 0.800; |u| of S1 in the frame of N_1 2.3e+00; last slope 0.0021; 2229 boxes, 9.3 s
+     (H1) and (H2) hold with strict inequalities
+  beta = 0.41, kappa = 2: S1 = (0.329018185, 0.766506953), closed form against the map 6e-58; lambda_u = 2.8355772; lambda_* = 2.26
+     (H1) to (H3) on B: matrices within [[[2.8 +/- 0.0423], [+/- 1.67e-3]], [[+/- 7.29e-3], [0.35 +/- 3.54e-3]]]; |b| <= 0.3566 rho, |a| >= 2.8314 rho on the edges
+     homoclinic orbit: side -1, s_* = 1.065166234e-8; sets N_0 to N_13, back in B after 14 iterates; smallest |u'| at the edges 1.176, largest |s'| 0.800; |u| of S1 in the frame of N_1 2.7e+00; last slope 0.0021; 2149 boxes, 8.1 s
+     (H1) and (H2) hold with strict inequalities
+  beta = 0.42, kappa = 2: S1 = (0.314463049, 0.757899759), closed form against the map 6e-58; lambda_u = 2.6106424; lambda_* = 2.08
+     (H1) to (H3) on B: matrices within [[[2.61 +/- 7.05e-3], [+/- 1.74e-3]], [[+/- 7.28e-3], [0.38 +/- 4.03e-3]]]; |b| <= 0.3869 rho, |a| >= 2.6068 rho on the edges
+     homoclinic orbit: side +1, s_* = 2.568127860e-8; sets N_0 to N_14, back in B after 15 iterates; smallest |u'| at the edges 1.148, largest |s'| 0.800; |u| of S1 in the frame of N_1 2.5e+00; last slope 0.0024; 2229 boxes, 8.9 s
+     (H1) and (H2) hold with strict inequalities
+  beta = 0.44, kappa = 1.8: S1 = (0.233710525, 0.677654531), closed form against the map 5e-58; lambda_u = 3.4492243; lambda_* = 2.50
+     (H1) to (H3) on B: matrices within [[[3.4 +/- 0.0599], [+/- 2.59e-3]], [[+/- 9.79e-3], [0.29 +/- 9.86e-4]]]; |b| <= 0.2951 rho, |a| >= 3.4427 rho on the edges
+     homoclinic orbit: side +1, s_* = 2.493046651e-8; sets N_0 to N_10, back in B after 11 iterates; smallest |u'| at the edges 1.721, largest |s'| 0.800; |u| of S1 in the frame of N_1 2.9e+00; last slope 0.0026; 1775 boxes, 5.9 s
+     (H1) and (H2) hold with strict inequalities
+  beta = 0.44, kappa = 2: S1 = (0.285131368, 0.741316509), closed form against the map 4e-58; lambda_u = 2.1071271; lambda_* = 1.68
+     (H1) to (H3) on B: matrices within [[[2.11 +/- 8.55e-3], [+/- 3.20e-3]], [[+/- 7.22e-3], [0.47 +/- 5.90e-3]]]; |b| <= 0.4785 rho, |a| >= 2.1042 rho on the edges
+     homoclinic orbit: side -1, s_* = 1.614432528e-8; sets N_0 to N_17, back in B after 18 iterates; smallest |u'| at the edges 1.139, largest |s'| 0.800; |u| of S1 in the frame of N_1 1.9e+00; last slope 0.0033; 2469 boxes, 10.6 s
+  the fixed points and the multipliers printed in Table 24 agree with the enclosures
+Proposition O.4
+  fixed points A = (0.100279889844, 0.541943306766), A' = (0.559163254961, 1.06697002690)
+  z_e  one zero of Phi^7 - id in the box of radius 1e-10 about (0.082555859140501, 0.52592339775795); it lies within 2.0e-13 of the centre; trace of D Phi^7 in [1.9940209 +/- 8.27e-8]; not a fixed point; distance 0.02389 from A; the printed numbers agree
+  z_h  one zero of Phi^7 - id in the box of radius 1e-10 about (0.066912833517274, 0.52414247334401); it lies within 6.8e-14 of the centre; trace of D Phi^7 in [2.0052076 +/- 5.41e-8]; not a fixed point; distance 0.03782 from A; the printed numbers agree
+  z_e' one zero of Phi^7 - id in the box of radius 1e-10 about (0.55521346584443, 1.0826121760817); it lies within 4.0e-13 of the centre; trace of D Phi^7 in [1.994021 +/- 2.68e-7]; not a fixed point; distance 0.01613 from A'; the printed numbers agree
+  the orbits of z_e and z_e' are disjoint (49 pairs of boxes)
+Theorem 12.4 and Theorem O.2 (the program certifies the sequence of events on every interval)
+  beta = 0.4, kappa = 2, I = [-0.7640, -0.4379]: Gamma(I) in [-0.7639777, -0.4379226] and one fixed point in I (66 intervals): p_* = -0.68432313751801, Gamma'(p_*) = -2.0144367
+     the sticks begin at times in [7.6516, 8.0451]; the first orbit lies within 1e-6 of the printed points; the two orbits are at least 0.0033 apart
+     orbit of minimal period 5 through a point within 1e-9 of -0.755883385559: Gamma^5 - id = [-8.481e-9 +/- 6.63e-14], [8.488e-9 +/- 2.56e-14] at y -+ 1e-9
+     orbit of minimal period 5 through a point within 1e-9 of -0.659669548324: Gamma^5 - id = [6.887e-9 +/- 1.42e-14], [-6.893e-9 +/- 1.65e-13] at y -+ 1e-9
+     1.3 s
+  beta = 0.38, kappa = 2, I = [-0.886071, -0.513632]: Gamma(I) in [-0.8860647, -0.5136358] and one fixed point in I (71 intervals): p_* = -0.80041254454382, Gamma'(p_*) = -2.1658378
+     orbit of minimal period 3 through a point within 1e-9 of -0.878017161289: Gamma^3 - id = [4.301e-9 +/- 8.50e-14], [-4.302e-9 +/- 1.11e-14] at y -+ 1e-9
+     1.3 s
+  beta = 0.39, kappa = 2, I = [-0.821159, -0.488277]: Gamma(I) in [-0.8211549, -0.4882806] and one fixed point in I (68 intervals): p_* = -0.74125029044276, Gamma'(p_*) = -2.0620649
+     orbit of minimal period 3 through a point within 1e-9 of -0.821144494362: Gamma^3 - id = [1.074e-9 +/- 4.23e-13], [-1.074e-9 +/- 1.43e-13] at y -+ 1e-9
+     1.2 s
+  beta = 0.4, kappa = 2, I = [-0.763929, -0.438241]: Gamma(I) in [-0.7639250, -0.4382449] and one fixed point in I (71 intervals): p_* = -0.68432313751801, Gamma'(p_*) = -2.0144367
+     orbit of minimal period 5 through a point within 1e-9 of -0.759164093578: Gamma^5 - id = [6.889e-9 +/- 2.82e-13], [-6.891e-9 +/- 1.03e-13] at y -+ 1e-9
+     1.3 s
+  beta = 0.41, kappa = 2, I = [-0.714274, -0.366859]: Gamma(I) in [-0.7142695, -0.3668629] and one fixed point in I (98 intervals): p_* = -0.62974796928603, Gamma'(p_*) = -2.0183005
+     orbit of minimal period 7 through a point within 1e-9 of -0.711339936272: Gamma^7 - id = [1.414e-8 +/- 7.15e-13], [-1.414e-8 +/- 3.43e-13] at y -+ 1e-9
+     1.7 s
+  beta = 0.38, kappa = 2.1, I = [-0.844098, -0.364473]: Gamma(I) in [-0.8440938, -0.3644785] and one fixed point in I (331 intervals): p_* = -0.73256399010765, Gamma'(p_*) = -2.1715055
+     orbit of minimal period 3 through a point within 1e-9 of -0.844037097528: Gamma^3 - id = [8.618e-10 +/- 9.70e-15], [-8.624e-10 +/- 3.55e-14] at y -+ 1e-9
+     5.5 s
+  beta = 0.39, kappa = 2.1, I = [-0.785754, -0.325336]: Gamma(I) in [-0.7857489, -0.3253410] and one fixed point in I (272 intervals): p_* = -0.67603171585218, Gamma'(p_*) = -2.1117537
+     orbit of minimal period 5 through a point within 1e-9 of -0.778207399300: Gamma^5 - id = [6.403e-9 +/- 1.75e-13], [-6.408e-9 +/- 1.76e-13] at y -+ 1e-9
+     4.5 s
+Theorems 8.5 (b) and 8.6, table of Appendix F: ball arithmetic with 300 bits
+  S1, reduced map  (0.50, 2): theta = 2.661017841743379, b1 = -36.163273067569; radii 2e-88, 2e-83; the printed digits agree
+  S1, reduced map  (0.55, 2): theta = 2.282080314477039, b1 = -30.832565705473; radii 2e-88, 2e-83; the printed digits agree
+  S1, reduced map  (0.60, 2): theta = 1.809347741456618, b1 = -7.0775939840961; radii 2e-88, 7e-84; the printed digits agree
+  S1, reduced map  (0.45, 3.5): theta = 2.004785796738554, b1 = 2.4911697685144; radii 8e-89, 8e-85; the printed digits agree
+  S1, reduced map  (0.20, 8): theta = 1.517346776244100, b1 = -0.058745960525049; radii 2e-89, 8e-88; the printed digits agree
+  A, return map    (0.42, 2): theta = 1.491744695259283, b1 = -89.185696351865; radii 2e-86, 2e-81; the printed digits agree
+  A, return map    (0.44, 2): theta = 1.112927748870724, b1 = -170.12669296494; radii 3e-86, 1e-80; the printed digits agree
+  A, return map    (0.3998, 2): theta = 1.805935965325682, b1 = 1.8335739328473; radii 1e-86, 2e-81; the printed digits agree
+  A, return map    (0.40, 2): theta = 1.803021380358501, b1 = 0.22695595407342; radii 1e-86, 2e-81; the printed digits agree
+  A, return map    (0.40003, 2): theta = 1.802583932578521, b1 = -0.011402305973147; radii 1e-86, 2e-81; the printed digits agree
+  A, return map    (0.4002, 2): theta = 1.800103773753071, b1 = -1.3493864334745; radii 1e-86, 2e-81; the printed digits agree
+  S1, return map   (0.50, 2): theta = 0.9611496236928282, b1 = 72.326546135137; radii 1e-87, 4e-82; the printed digits agree
+  A for all beta in [0.4, 0.4002] (400 subintervals): -0.2306721 <= cos theta <= -0.2267730, speed at least 0.0891; within the bounds [-0.23146, -0.22598] of the theorem
+all checks passed

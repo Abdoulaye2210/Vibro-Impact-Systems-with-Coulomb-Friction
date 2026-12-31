@@ -1,0 +1,11 @@
+map and flow agree up to the order h^5
+H_1 and H_2 agree with the formulas of the paper, up to constants
+{K, H_0} = H_1 and the normal form of H_2 + {H_1, K}/2 are identities
+constant as in the paper up to the constant of H_2: True
+parity: H_j(phi, -P) = (-1)^j H_j(phi, P), j = 0, ..., 4
+H_0 = L^2*P^2/2 - L*b*f - 2*c
+H_1 = L^3*P^3/2 + 2*L*P*c
+H_2 = 5*L^4*P^4/8 + L^4*P^2*c/6 + L^3*b*s/6 + L^2*P^2*c + L^2*c^2/6 - 2*L*b*s
+H_3 = 7*L^5*P^5/8 + L^5*P^3*c/3 + L^3*P^3*c + 2*L^3*P*c^2/3
+H_4 = L^8*P^4*c/360 + L^7*P^2*b*s/60 + 21*L^6*P^6/16 + 5*L^6*P^4*c/8 + L^6*P^2*c^2/10 - L^6*P^2/30 - L^6*b^2*c/120 + L^5*b*c*s/30 + 5*L^4*P^4*c/4 + L^4*P^2*c^2 + L^4*c^3/30 - L^4*c/30 + 2*L^2*c^3/3
+processor time: 0.391 s

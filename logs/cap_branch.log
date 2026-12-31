@@ -1,0 +1,16 @@
+ball arithmetic with 300 bits; Taylor degree 2
+beta_x in (0.618028866802, 0.618028866803)
+1  on [0, 1/50]: second derivative of kappa_end between -13.031 and -1.096 (kappa_end is even in beta)
+1  on [1/50, beta_x], 6000 subintervals: d kappa_end/d beta <= -0.140615
+   rho_end <= 0.5248 on [0, beta_x]
+3  signs of T + 2 along the end curve from beta = 0 to beta_x (d, u: zero possible, derivative negative, positive): + d - u +
+   hence T = -2 on the end curve at exactly two values of beta
+   beta_1 in (0.399374476508, 0.399374476509), with rho = [0.4542172533 +/- 3.47e-11], kappa = [1.840827321 +/- 3.01e-11]
+   beta_2 in (0.582441626920, 0.582441626921), with rho = [0.2189540367 +/- 7.14e-12], kappa = [0.9928255880 +/- 2.58e-11]
+2  boxes in (beta, rho): 1507 with M < 0, 12307 with T_rho < 0, 72 at rho = 0 with T_rho_rho < 0 (depth 8)
+   hence T is strictly decreasing in rho for 0 < rho <= rho_end(beta)
+4  kappa = 2: the branch ends at rho = [0.476422882354 +/- 2.32e-13], beta = [0.347829754923 +/- 2.31e-13], T = [-1.637833771 +/- 3.83e-10], rotation number [0.4027125455 +/- 1.09e-11]
+   beta and T are strictly decreasing in rho on (0, rho_end] (20 + 2000 subintervals); beta runs from [0.465903555588 +/- 4.93e-13] to [0.347829754923 +/- 2.31e-13];
+   T >= -1.66110 > -2 on the branch, so that A and A' are elliptic for all these beta
+5  on [beta_1, beta_2], 3000 subintervals: d kappa_pd/d beta <= -2.47371, and kappa_end(beta - 0.013) > kappa_pd(beta)
+all statements proved

@@ -1,0 +1,15 @@
+kappa 1  C = 0.0500  beta = 0.6358235: area 3.865105e-04, quotient by the law 1.004477, (quotient - 1)/C = 0.0895; the loop closes within 1.5e-04 of S2, cos theta of S1 0.5514
+kappa 1  C = 0.0200  beta = 0.6364924: area 3.899909e-05, quotient by the law 1.002233, (quotient - 1)/C = 0.1116; the loop closes within 4.0e-07 of S2, cos theta of S1 0.8102
+kappa 1  C = 0.0100  beta = 0.6365879: area 6.886332e-06, quotient by the law 1.001193, (quotient - 1)/C = 0.1193; the loop closes within 6.0e-10 of S2, cos theta of S1 0.9032
+kappa 1  C = 0.0050  beta = 0.6366118: area 1.216612e-06, quotient by the law 1.000615, (quotient - 1)/C = 0.1231; the loop closes within 2.8e-10 of S2, cos theta of S1 0.9511
+kappa 1  C = 0.0025  beta = 0.6366178: area 2.150023e-07, quotient by the law 1.000312, (quotient - 1)/C = 0.1250; the loop closes within 1.5e-10 of S2, cos theta of S1 0.9754
+kappa 2  C = 0.0500  beta = 0.6358235: area 1.091454e-03, quotient by the law 1.002857, (quotient - 1)/C = 0.0571; the loop closes within 7.2e-06 of S2, cos theta of S1 0.7650
+kappa 2  C = 0.0200  beta = 0.6364924: area 1.101945e-04, quotient by the law 1.001220, (quotient - 1)/C = 0.0610; the loop closes within 2.7e-09 of S2, cos theta of S1 0.9032
+kappa 2  C = 0.0100  beta = 0.6365879: area 1.946638e-05, quotient by the law 1.000622, (quotient - 1)/C = 0.0622; the loop closes within 2.9e-10 of S2, cos theta of S1 0.9511
+kappa 2  C = 0.0050  beta = 0.6366118: area 3.440062e-06, quotient by the law 1.000314, (quotient - 1)/C = 0.0628; the loop closes within 3.4e-10 of S2, cos theta of S1 0.9754
+kappa 2  C = 0.0025  beta = 0.6366178: area 6.080242e-07, quotient by the law 1.000158, (quotient - 1)/C = 0.0631; the loop closes within 3.0e-10 of S2, cos theta of S1 0.9877
+kappa 5  C = 0.0500  beta = 0.6358235: area 4.308095e-03, quotient by the law 1.001404, (quotient - 1)/C = 0.0281; the loop closes within 1.0e-08 of S2, cos theta of S1 0.9032
+kappa 5  C = 0.0200  beta = 0.6364924: area 4.352817e-04, quotient by the law 1.000529, (quotient - 1)/C = 0.0264; the loop closes within 3.5e-10 of S2, cos theta of S1 0.9608
+kappa 5  C = 0.0100  beta = 0.6365879: area 7.691970e-05, quotient by the law 1.000259, (quotient - 1)/C = 0.0259; the loop closes within 2.4e-10 of S2, cos theta of S1 0.9803
+kappa 5  C = 0.0050  beta = 0.6366118: area 1.359551e-05, quotient by the law 1.000128, (quotient - 1)/C = 0.0256; the loop closes within 9.4e-11 of S2, cos theta of S1 0.9902
+kappa 5  C = 0.0025  beta = 0.6366178: area 2.403201e-06, quotient by the law 1.000064, (quotient - 1)/C = 0.0255; the loop closes within 1.8e-10 of S2, cos theta of S1 0.9951

@@ -1,0 +1,7 @@
+   0.050572 reached: 63 intervals, quotient^2 in [0.589597, 0.97948], r = 0.429732, kappa = 2.598107, speed 0.1025, 0 s
+   0.100629 reached: 126 intervals, quotient^2 in [0.646913, 0.972809], r = 0.425156, kappa = 2.575139, speed 0.1041, 0 s
+   0.150170 reached: 200 intervals, quotient^2 in [0.794495, 0.901355], r = 0.417630, kappa = 2.536775, speed 0.1081, 0 s
+   0.200245 reached: 302 intervals, quotient^2 in [0.895259, 0.959723], r = 0.406903, kappa = 2.481229, speed 0.1119, 0 s
+  not decided near 0.234107056704: quotient^2 in [0.999999, 1], speed 0.1161
+A4: beta <= 0.234107: (2|d|/b1)^2 in [0.568366, 1], smallest speed >= 0.10206: 0 (476 intervals, 1 s)
+processor time: 0.545 s
