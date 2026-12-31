@@ -1,0 +1,64 @@
+orbit of A: impact on the right wall                                       1.099   caption 1.099   ok
+orbit of A: impact on the left wall                                        3.516   caption 3.516   ok
+orbit of A: x at t = 0                                                     0.100280   caption 0.100280   ok
+orbit of A: velocity at t = 0                                              0.541943   caption 0.541943   ok
+orbit of A: smallest speed                                                 0.089   caption 0.089   ok
+four regimes (a): determinant                                              1.00   caption 1.00   ok
+four regimes (a): number of impacts                                        3   caption 3   ok
+four regimes (b): determinant                                              0.43   caption 0.43   ok
+four regimes (b): time of the reversal in periods                          0.481   caption 0.481   ok
+four regimes (c): time of the release in periods                           0.315   caption 0.315   ok
+four regimes (d): time of the release from the wall in periods             0.815   caption 0.815   ok
+two solutions (a): impacts                                                 2   caption 2   ok
+two solutions (a): reversals                                               1   caption 1   ok
+two solutions (a): begin of the first rest                                 4.283   caption 4.283   ok
+two solutions (b): impact from (-0.95, 0.95), time                         1.410   caption 1.410   ok
+two solutions (b): impact from (-0.95, 0.95), speed                        1.570   caption 1.570   ok
+two solutions (b): impact from (-0.95, 1.00), time                         1.367   caption 1.367   ok
+two solutions (b): impact from (-0.95, 1.00), speed                        1.628   caption 1.628   ok
+accumulation of impacts: time                                              0.96164   caption 0.96164   ok
+accumulation of impacts: force                                             0.572   caption 0.572   ok
+accumulation of impacts: release                                           1.982313   caption 1.982313   ok
+display point: first velocity zero from (0.239, 1.998), in periods         4.42   caption 4.42   ok
+display point: impacts before this zero                                    8   caption 8   ok
+display point: the last impact, in periods                                 4.79   caption 4.79   ok
+display point: no velocity zero from (2.60, 3.10) in 5000 periods
+display point: no velocity zero from (1.60, 3.40) in 5000 periods
+display point: velocity of the sliding family at t = 0                     0.3240   caption 0.3240   ok
+display point: swing of the sliding family                                 1.764   caption 1.764   ok
+below the threshold: first velocity zero, in periods                       1.88   caption 1.88   ok
+just outside the island of A: first velocity zero, in periods              21.67   caption 21.67   ok
+motion near A, d = 0.019: first velocity zero, in periods                  99.73   caption 99.73   ok
+motions near A, d = 0, 0.005, 0.012: no velocity zero in 800 periods
+F = 3.0: x at t = 0                                                        0.406442   caption 0.406442   ok
+F = 3.0: velocity at t = 0                                                 -0.670759   caption -0.670759   ok
+F = 3.0: determinant                                                       0.578452   caption 0.578452   ok
+F = 3.0: multiplier, real part                                             -0.4839   caption -0.4839   ok
+F = 3.0: multiplier, imaginary part                                        0.5868   caption 0.5868   ok
+F = 3.0: x at t = 0                                                        0.199179   caption 0.199179   ok
+F = 3.0: velocity at t = 0                                                 -1.400233   caption -1.400233   ok
+F = 3.0: determinant                                                       0.554845   caption 0.554845   ok
+F = 3.0: larger multiplier                                                 11.7181   caption 11.7181   ok
+F = 3.0: smaller multiplier                                                0.0473   caption 0.0473   ok
+F = 1.5: x at t = 0                                                        0.627567   caption 0.627567   ok
+F = 1.5: velocity at t = 0                                                 -0.118384   caption -0.118384   ok
+F = 1.5: determinant                                                       0.578301   caption 0.578301   ok
+F = 1.5: multiplier, real part                                             -0.6621   caption -0.6621   ok
+F = 1.5: multiplier, imaginary part                                        0.3741   caption 0.3741   ok
+F = 4.5: x at t = 0                                                        0.215619   caption 0.215619   ok
+F = 4.5: velocity at t = 0                                                 -0.829305   caption -0.829305   ok
+F = 4.5: determinant                                                       0.559479   caption 0.559479   ok
+F = 4.5: multiplier, real part                                             -0.2602   caption -0.2602   ok
+F = 4.5: multiplier, imaginary part                                        0.7013   caption 0.7013   ok
+F = 6.0: x at t = 0                                                        0.026747   caption 0.026747   ok
+F = 6.0: velocity at t = 0                                                 -0.481606   caption -0.481606   ok
+F = 6.0: determinant                                                       0.538276   caption 0.538276   ok
+F = 6.0: multiplier, real part                                             -0.3327   caption -0.3327   ok
+F = 6.0: multiplier, imaginary part                                        0.6539   caption 0.6539   ok
+F = 12.0: x at t = 0                                                       0.474484   caption 0.474484   ok
+F = 12.0: velocity at t = 0                                                -0.910229   caption -0.910229   ok
+F = 12.0: determinant                                                      0.624716   caption 0.624716   ok
+F = 12.0: multiplier, real part                                            -0.7543   caption -0.7543   ok
+F = 12.0: multiplier, imaginary part                                       0.2362   caption 0.2362   ok
+residue of S2 at the reference point                                       -333.5   caption -333.5   ok
+60 numbers agree with the captions

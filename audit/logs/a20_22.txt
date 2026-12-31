@@ -1,0 +1,32 @@
+--- Figure 24
+long ticks x [ 44.64 105.31 165.98 226.65 287.32 348.  ] y [ 20.02  47.54  75.07 102.59]
+x axis from 0.01 to 1200, y axis from 0.0005 to 1.6
+   blue: from 0.01 to 397.8, shares 0.9800 to 0.00106; largest distance from the recomputed share 0.0014 decades
+   red: from 0.01 to 1200, shares 1.0000 to 0.00412; largest distance from the recomputed share 0.0004 decades
+   circles [(1.0, 0.31578, 'recomputed 0.31578'), (10.0, 0.0296, 'recomputed 0.02959'), (100.0, 0.00467, 'recomputed 0.00467'), (1000.04, 0.00412, 'recomputed 0.00412')]
+   map 1: periods 1, picture (663, 960), blue agrees with the recomputed set on 99.9753% of the pixels, blue share 0.0225% of the window (recomputed 31.5784%) marks [('black', 'black', 0.344, 0.775), ('red', 'red', -0.791, 0.498)]
+   map 2: periods 10, picture (663, 960), blue agrees with the recomputed set on 99.6825% of the pixels, blue share 0.0021% of the window (recomputed 2.9594%) marks [('black', 'black', 0.344, 0.775), ('red', 'red', -0.791, 0.498)]
+   map 3: periods 100, picture (661, 960), blue agrees with the recomputed set on 99.9879% of the pixels, blue share 0.0003% of the window (recomputed 0.4675%) marks [('red', None, 0.1, 0.542), ('red', None, 0.559, 1.067), ('black', 'black', 0.344, 0.775), ('red', 'red', -0.791, 0.498)]
+   map 4: periods 1000, picture (661, 960), blue agrees with the recomputed set on 99.9934% of the pixels, blue share 0.0003% of the window (recomputed 0.4122%) marks [('red', None, 0.1, 0.542), ('red', None, 0.559, 1.067), ('black', 'black', 0.344, 0.775), ('red', 'red', -0.791, 0.498)]
+--- Figure 25
+frames [(39.6, 352.8, 17.3, 84.2), (39.6, 185.0, 128.9, 346.3), (226.8, 347.8, 128.9, 249.8), (226.8, 347.8, 287.3, 346.3)]
+     green 1.0 points [[-0.764, -0.764], [-0.764, -0.4379], [-0.4379, -0.4379], [-0.4379, -0.764], [-0.764, -0.764]]
+     black 0.699999988079071 points [[-0.8, -0.8], [-0.4, -0.4]]
+(c) blue: s from -0.7714 to -0.4000, off the recomputed stick map by 0.00000; events between two rests [('release', 'right', 'left', 'right', 'rev', 'rest')]
+     red 0.800000011920929 points [[-0.75588, -0.75588], [-0.75588, -0.47051], [-0.47051, -0.47051], [-0.47051, -0.67136], [-0.67136, -0.67136], [-0.67136, -0.70816], [-0.70816, -0.70816], [-0.70816, -0.62851], [-0.62851, -0.62851], [-0.62851, -0.75588], [-0.75588, -0.75588]]
+    image of I = [-.7640,-.4379]: [-0.763922, -0.437954] fixed point -0.68432314
+    orbit of period five [-0.7558834 -0.4705133 -0.6713597 -0.7081583 -0.6285069 -0.7558834]
+    marks [('red', 'white', -0.75588, -0.47051), ('red', 'white', -0.47051, -0.67136), ('red', 'white', -0.67136, -0.70816), ('red', 'white', -0.70816, -0.62851), ('red', 'white', -0.62851, -0.75588), ('black', 'black', -0.68432, -0.68432)]
+    10^6 rests: from -0.763922 to -0.438275, kinds of the event sequences 1 (the histogram in (d) is checked by a21d.py)
+(a) start near [0.00331124 1.0975532 ] largest error of the drawn vertices over seven periods 0.0000 distance of the start from the attractor 2.3e-05
+    rests [(np.float64(0.78), np.float64(0.815)), (np.float64(2.263), np.float64(2.315)), (np.float64(3.758), np.float64(3.815)), (np.float64(5.27), np.float64(5.315)), (np.float64(6.775), np.float64(6.815))] thick segments [(np.float64(0.78), np.float64(0.815)), (np.float64(2.263), np.float64(2.315)), (np.float64(3.758), np.float64(3.815)), (np.float64(5.27), np.float64(5.315)), (np.float64(6.775), np.float64(6.815))]
+(b) blue pixels farthest from the attractor 6.2, attractor farthest from a pixel 0.7 marks [('black', 'black', 0.3435, 0.7753), ('red', 'red', -0.7914, 0.4979), ('black', 'blue', 0.1003, 0.5419), ('black', 'green', 0.5592, 1.067)] red bar [([-0.8875, -0.4434], 0.3566)]
+--- Figure 26
+frames [(39.6, 352.8, 18.7, 226.1), (39.6, 352.8, 255.6, 310.3), (39.6, 352.8, 325.4, 380.2)]
+shares: no zero in 600 periods 7.526% (area 9.934), sliding family 92.474%, impacts at the end 0, failed 0
+(a) pixels (1344, 1990) blue agrees on 99.9102%
+    sliding family: velocity 0.32403, x from -4.9229 to 3.3131; drawn [([-4.9229, 3.3131], 0.324)] marks [('white', 'white', 3.2397, 3.4206), ('black', 'black', 3.2397, 3.4206), ('red', 'red', -3.6365, 2.9456), ('white', 'blue', 1.6, 3.4), ('black', 'green', 0.239, 1.998)] S1 [3.2397 3.4206] S2 [-3.6365  2.9456]
+(b) curve off by 0.00, 0.14 pt impacts at [ 0.1466  0.5709  1.0044  1.5473  2.157   2.6454  3.0658  3.5006  4.0535
+  4.6613  5.1442  5.5618  5.9979  6.5588  7.1642  7.6428  8.0586  8.4963
+  9.0635  9.6657 10.1409 10.5557 10.9955 11.5681] first zero 3000.0000 T state at 12 T [1.7561 2.7867] red line []
+(c) curve off by 0.00, 0.17 pt impacts at [0.3148 0.8403 1.2623 1.6159 1.956  2.4034 3.341  4.0811 4.7948] first zero 4.4222 T state at 12 T [1.8767 0.3241] red line [4.4222]

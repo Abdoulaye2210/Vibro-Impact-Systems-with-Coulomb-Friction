@@ -1,0 +1,11 @@
+exact: the terms of order zero cancel
+exact: phi' - phi agrees with the formula at the order h^0
+exact: phi' - phi agrees with the formula at the order h^1
+exact: phi' - phi agrees with the formula at the order h^2
+exact: P' agrees with the formula at the order h^0
+exact: P' agrees with the formula at the order h^1
+exact: P' agrees with the formula at the order h^2
+exact: the energy of the pendulum changes by O(h^3): order h^0
+exact: the energy of the pendulum changes by O(h^3): order h^1
+exact: the energy of the pendulum changes by O(h^3): order h^2
+exact: rotation angle of S1 = pi h sqrt(2 C) (1 + O(h^2))

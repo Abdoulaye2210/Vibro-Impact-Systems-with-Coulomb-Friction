@@ -1,0 +1,7 @@
+reference point: rho = -0.3623375614, phi = 1.099172910712, delta = 2.416917530695, W = 0.9931060333, W_L = 1.2829760824
+A  = (0.1002798898, 0.5419433068)
+A' = (0.5591632550, 1.0669700269)
+trace -0.460286834574, smallest speed 0.089140, sum rule -4.4e-16
+integrator, A : (0.100279889844, 0.541943306766), trace -0.460286834574, zero-free True, difference from the closed form 1.2e-15
+integrator, A': (0.559163254961, 1.066970026899), trace -0.460286834574, zero-free True, difference from the closed form 2.4e-15
+beta_x = 0.6180289, kappa there 0.7040606; beta_pf(2) = 0.4659035556; beta_s = 0.537029; kappa_1(2/pi) = 0.661348

@@ -1,0 +1,4 @@
+beta_x = 0.6180289; the end curve runs from kappa = 2.456739 to 0.704079 and is decreasing: True
+the period doubling meets the end curve at beta = 0.399374476509 (kappa = 1.840827) and 0.582441626921 (kappa = 0.992826)
+largest distance in beta of the period doubling from the end of the branch: 0.0128
+random points: 4000 tests of S1, 4000 of S2, 2790 of the pair; disagreements of the closed form and the integrator: 0

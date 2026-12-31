@@ -1,0 +1,5 @@
+reference point: Gamma maps [-0.76392, -0.43827] into itself, minimum at -0.6004, fixed point -0.6843 with Gamma' = -2.0144
+one step takes 3 half periods, with 3 impacts and 1 reversal
+mean of log|Gamma'| along 10^7 iterates: 0.3453; divided by the time 1.5 T of one step: 0.2302 per period
+means over stretches of 1000 iterates: between 0.291 and 0.405, 5 and 95 percent points 0.317 and 0.371
+density of 10^6 iterates in bins of width 1/500: largest value 27.6 near -0.763

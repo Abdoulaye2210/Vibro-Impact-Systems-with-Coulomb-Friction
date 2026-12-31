@@ -1,0 +1,32 @@
+I(0.1) = 4.06926374
+I(0.3) = 2.03802883
+I(0.5) = 0.61379945
+(the nine lines for the table come from the run on the graphs of the sixth version; the table has not changed)
+k =   8  recomputed ['0.1894', '0.3170', '0.5748']  table (0.19, 0.318, 0.575)  differences ['-0.0006', '-0.0010', '-0.0002']  touches the box [] 86 s
+k =  12  recomputed ['0.3064', '0.4343', '0.8058']  table (0.307, 0.434, 0.806)  differences ['-0.0006', '+0.0003', '-0.0002']  touches the box [] 206 s
+k =  16  recomputed ['0.4014', '0.5629', '0.9307']  table (0.402, 0.563, 0.931)  differences ['-0.0006', '-0.0001', '-0.0003']  touches the box [] 358 s
+k =  20  recomputed ['0.4945', '0.7124', '0.9771']  table (0.496, 0.712, 0.977)  differences ['-0.0015', '+0.0004', '+0.0001']  touches the box [] 493 s
+k =  30  recomputed ['0.6897', '0.9054', '1.0000']  table (0.691, 0.906, 1.0)  differences ['-0.0013', '-0.0006', '+0.0000']  touches the box [] 616 s
+k =  50  recomputed ['0.9359', '0.9943', '1.0014']  table (0.937, 0.995, 1.001)  differences ['-0.0011', '-0.0007', '+0.0004']  touches the box [] 747 s
+k =  80  recomputed ['0.9966', '1.0008', '1.0008']  table (0.997, 1.001, 1.001)  differences ['-0.0004', '-0.0002', '-0.0002']  touches the box [] 761 s
+k = 130  recomputed ['1.0005', '1.0007', '1.0005']  table (1.001, 1.001, 1.001)  differences ['-0.0005', '-0.0003', '-0.0005']  touches the box [] 773 s
+k = 200  recomputed ['1.0004', '1.0004', '1.0003']  table (1.0, 1.0, 1.0)  differences ['+0.0004', '+0.0004', '+0.0003']  touches the box [] 786 s
+(b) ticks [(np.float64(219.6), np.float64(2.0)), (np.float64(224.693), np.float64(2.0)), (np.float64(229.186), np.float64(2.0)), (np.float64(233.204), np.float64(3.6)), (np.float64(259.643), np.float64(2.0)), (np.float64(275.108), np.float64(2.0)), (np.float64(286.081), np.float64(2.0)), (np.float64(294.592), np.float64(2.0)), (np.float64(301.547), np.float64(2.0)), (np.float64(307.426), np.float64(2.0)), (np.float64(312.52), np.float64(2.0)), (np.float64(317.012), np.float64(2.0)), (np.float64(321.031), np.float64(3.6)), (np.float64(347.469), np.float64(2.0))] words [('10', 233.0, 148.9), ('100', 320.9, 148.9)]
+   blue squares [(8, 0.19), (12, 0.307), (16, 0.402), (20, 0.496), (30, 0.691), (50, 0.937), (80, 0.997), (130, 1.001), (200, 1.0)] largest difference from the table 0.0005
+   red circles [(8, 0.318), (12, 0.434), (16, 0.563), (20, 0.712), (30, 0.906), (50, 0.995), (80, 1.001), (130, 1.001), (200, 1.0)] largest difference from the table 0.0005
+   green triangles [(8, 0.575), (12, 0.806), (16, 0.931), (20, 0.977), (30, 1.0), (50, 1.001), (80, 1.001), (130, 1.001), (200, 1.0)] largest difference from the table 0.0005
+   dashed line at [1.0]
+(c) ticks of the phase in units of pi [-1.  -0.5  0.   0.5  1. ]
+   S1 (0.4907, 16.4770), S2 (2.6509, 15.3540); marks [('black', 0.4907, 16.477), ('red', 2.6509, 15.354)]
+   pictures [(2566, 1338)]
+   lengths of the eighteen orbits [3000]
+   color (0, 0, 255) pixels 41438 farthest from its orbits 5.4 pixels, orbits farthest from its pixels 0.7
+   color (255, 0, 0) pixels 46473 farthest from its orbits 5.3 pixels, orbits farthest from its pixels 0.7
+   color (0, 128, 0) pixels 42944 farthest from its orbits 5.4 pixels, orbits farthest from its pixels 0.7
+   color (191, 0, 191) pixels 42577 farthest from its orbits 5.3 pixels, orbits farthest from its pixels 0.7
+   color (0, 191, 191) pixels 42639 farthest from its orbits 5.5 pixels, orbits farthest from its pixels 2.4
+   color (191, 191, 0) pixels 49151 farthest from its orbits 5.4 pixels, orbits farthest from its pixels 0.7
+   gray orbits, points until the velocity vanishes [7, 8, 9, 10, 10, 6, 6, 6, 5, 7]
+   gray pixels farthest from these orbits 5.6, points farthest from a gray pixel 0.6
+   separatrix piece: phase -0.760 to 2.651 (well from -0.760 to 2.651), largest |H - H(S2)| 0.0000
+   separatrix piece: phase -0.760 to 2.651 (well from -0.760 to 2.651), largest |H - H(S2)| 0.0000

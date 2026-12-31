@@ -1,0 +1,23 @@
+A [0.10027989 0.54194331] long axis [0.91410904 0.40546845] axis ratio 3.994 invariance of the form 4e-09
+edge of the island along this ray, coarse search: 0.06500
+edge used for the comparison with the figure 0.06483908
+(a) seventeen orbits, zeros of the velocity within 4,000 periods: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+   color (0, 0, 255) pixels 52857 farthest from its orbits 5.6 pixels; points of the orbits farthest from a pixel of the color 0.7 (hidden under others possible)
+   color (255, 0, 0) pixels 50388 farthest from its orbits 8.2 pixels; points of the orbits farthest from a pixel of the color 7.3 (hidden under others possible)
+   color (0, 128, 0) pixels 48065 farthest from its orbits 56.4 pixels; points of the orbits farthest from a pixel of the color 8.3 (hidden under others possible)
+   color (191, 0, 191) pixels 72417 farthest from its orbits 5.3 pixels; points of the orbits farthest from a pixel of the color 2.4 (hidden under others possible)
+   color (0, 191, 191) pixels 66444 farthest from its orbits 5.4 pixels; points of the orbits farthest from a pixel of the color 0.7 (hidden under others possible)
+   color (191, 191, 0) pixels 45470 farthest from its orbits 5.3 pixels; points of the orbits farthest from a pixel of the color 0.7 (hidden under others possible)
+   outside, start at 1.012 of the edge: first zero at 109.268 T
+   outside, start at 1.030 of the edge: first zero at 98.273 T
+   outside, start at 1.060 of the edge: first zero at 667.235 T
+   outside, start at 1.100 of the edge: first zero at 21.680 T
+   outside, start at 1.150 of the edge: first zero at 17.808 T
+   gray pixels 26669 farthest from the five orbits 75.4 pixels points in the frame 867
+   circle at [(np.float64(0.1003), np.float64(0.5419))]
+(b) rotation number 0.286960 at 0.020, 0.275591 at 0.995 of the edge; line: largest error at its vertices 9.64e-08; marks 30, largest error 1.39e-07; green line at 0.285714, 2/7 = 0.285714; locked at 2/7 for d/dmax = [0.582 0.598 0.615]
+(c) window t/T from 18.00 to 25.00, first zero at 21.6797 T
+   blue from 17.9996 to 21.6729, farthest vertex from the motion 0.18 pt
+   red from 21.6732 to 25.0000, farthest vertex from the motion 0.41 pt
+   events [('rev', np.float64(21.68)), ('rest', np.float64(21.689)), ('release', np.float64(21.815)), ('rev', np.float64(23.081)), ('rest', np.float64(23.279)), ('release', np.float64(23.315)), ('rev', np.float64(24.612)), ('rest', np.float64(24.752)), ('release', np.float64(24.815))]
+   green dots at [(np.float64(21.673), np.float64(-0.623)), (np.float64(23.08), np.float64(0.617)), (np.float64(24.61), np.float64(-0.404))]  thick segments [(np.float64(21.696), np.float64(21.816), np.float64(-0.623)), (np.float64(23.279), np.float64(23.316), np.float64(0.759)), (np.float64(24.754), np.float64(24.816), np.float64(-0.459))]

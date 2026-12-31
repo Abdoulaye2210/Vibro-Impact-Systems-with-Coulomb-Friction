@@ -1,0 +1,9 @@
+frames [(44.6, 352.8, 20.2, 165.6), (44.6, 352.8, 188.6, 334.1)] pictures [(2568, 1212, [45, 20, 353, 166]), (1855, 907, [83, 36, 306, 145]), (2568, 1212, [45, 189, 353, 334]), (1855, 907, [83, 205, 306, 314])]
+loss 0.001: velocity zero 81128 of 108900; others by period of the end (1: A, -1: A'): {-1: 41, 1: 27017, 11: 593, 55: 121}; no period up to 60: 0; 129 s
+    picture (972, 2052): colors agree with the recomputed ends on 99.999% of the 1994544 pixels off the black curve; pixels by color {-1: 744, 0: 1485522, 1: 495217, 11: 10850, 55: 2211}
+    where they differ: (drawn, recomputed) counts {(0, 11): 21}
+    circle [(0.1003, 0.5419)] multipliers of A: modulus 0.998001, (1-q)^2 = 0.998001
+loss 0.0002: velocity zero 44674 of 57600; others by period of the end (1: A, -1: A'): {-1: 3, 1: 12317, 7: 503, 11: 83, 44: 20}; no period up to 60: 0; 232 s
+    picture (960, 2064): colors agree with the recomputed ends on 99.941% of the 1981440 pixels off the black curve; pixels by color {-1: 96, 0: 1536636, 1: 423920, 7: 17224, 11: 2848, 44: 716}
+    where they differ: (drawn, recomputed) counts {(0, 1): 452, (0, 7): 36, (1, 0): 620, (1, 7): 36, (44, 1): 32}
+    circle [(0.1003, 0.5419)] multipliers of A: modulus 0.999600, (1-q)^2 = 0.999600

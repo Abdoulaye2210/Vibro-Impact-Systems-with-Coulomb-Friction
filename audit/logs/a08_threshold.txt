@@ -1,0 +1,17 @@
+F=0.95 A at (0.197899, 0.615985), closure 1e-15, trace 1.1567; curve off by 0.00, 0.17 pt; impacts 8 marks 8 largest error of a mark in t/T 0.0000 speeds never zero True
+   mark in the state plane [('black', 'blue', 0.1979, 0.61599)]
+   color (191, 0, 191) dots 15152 90% of the dots within ... pixels of the orbit started at .002, .004, .006, .008: [(np.float64(337.1), '-v'), (np.float64(215.1), '-v'), (np.float64(100.1), '-v'), (np.float64(3.9), '+v')]
+   color (0, 0, 255) dots 12565 90% of the dots within ... pixels of the orbit started at .002, .004, .006, .008: [(np.float64(212.1), '-v'), (np.float64(97.6), '-v'), (np.float64(4.1), '+v'), (np.float64(20.5), '+x')]
+   color (0, 128, 0) dots 8579 90% of the dots within ... pixels of the orbit started at .002, .004, .006, .008: [(np.float64(108.0), '-v'), (np.float64(3.9), '-v'), (np.float64(25.8), '+x'), (np.float64(54.8), '+x')]
+   color (255, 0, 0) dots 4519 90% of the dots within ... pixels of the orbit started at .002, .004, .006, .008: [(np.float64(4.1), '-v'), (np.float64(27.6), '+x'), (np.float64(52.3), '+x'), (np.float64(75.4), '+x')]
+F=0.85 S1 at (0.273982, 0.705495), closure 1e-15, trace 0.5379; curve off by 0.00, 0.03 pt; impacts 8 marks 8 largest error of a mark in t/T 0.0000 speeds never zero True
+   mark in the state plane [('black', 'black', 0.27398, 0.7055)]
+   color (191, 0, 191) dots 17072 90% of the dots within ... pixels of the orbit started at .002, .004, .006, .008: [(np.float64(318.0), '-x'), (np.float64(190.3), '-x'), (np.float64(65.9), '-x'), (np.float64(4.1), '-v')]
+   color (0, 0, 255) dots 12998 90% of the dots within ... pixels of the orbit started at .002, .004, .006, .008: [(np.float64(206.0), '-x'), (np.float64(80.4), '-x'), (np.float64(3.8), '-v'), (np.float64(66.3), '+v')]
+   color (0, 128, 0) dots 8916 90% of the dots within ... pixels of the orbit started at .002, .004, .006, .008: [(np.float64(95.6), '-x'), (np.float64(3.9), '+v'), (np.float64(60.3), '+v'), (np.float64(105.9), '+v')]
+   color (255, 0, 0) dots 4710 90% of the dots within ... pixels of the orbit started at .002, .004, .006, .008: [(np.float64(4.2), '+v'), (np.float64(53.1), '+v'), (np.float64(94.0), '+v'), (np.float64(132.6), '+v')]
+S1 at F=0.64: [-0.01719566  0.63756788]  first zero for F=0.62 at 1.8772 T rev  pi f/2 = 0.6283
+(e) curve off by 0.00, 0.18 pt; black ends at t/T = 1.8772, red begins at 1.8772 green line at [1.8772] marks [(np.float64(0.223), np.float64(1.0)), (np.float64(1.297), np.float64(1.0)), (np.float64(0.749), np.float64(-1.0))] impacts [('right', np.float64(0.223)), ('left', np.float64(0.749)), ('right', np.float64(1.297))]
+   two periods at the end: [('rest', np.float64(0.2893), np.float64(-0.3315)), ('release', np.float64(0.3616), np.float64(-0.3315)), ('rest', np.float64(0.7893), np.float64(-0.7117)), ('release', np.float64(0.8616), np.float64(-0.7117)), ('rest', np.float64(0.2893), np.float64(-0.3315)), ('release', np.float64(0.3616), np.float64(-0.3315)), ('rest', np.float64(0.7893), np.float64(-0.7117)), ('release', np.float64(0.8616), np.float64(-0.7117))]
+(f) black: 115 vertices, farthest from the motion 23.91 pt
+(f) red: 260 vertices, farthest from the motion 0.00 pt

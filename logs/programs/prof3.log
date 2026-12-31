@@ -1,0 +1,6 @@
+beta = 0.390: 25 orbits up to the action 5.81e-04; largest angle theta + 2.140e-02 at the action 2.22e-04; at the edge theta -0.0255
+beta = 0.395: 28 orbits up to the action 6.25e-04; largest angle theta + 3.598e-03 at the action 1.40e-04; at the edge theta -0.0439
+beta = 0.400: 31 orbits up to the action 7.00e-04; largest angle theta + -1.701e-07 at the action 2.05e-06; at the edge theta -0.0729
+beta = 0.405: 33 orbits up to the action 5.42e-04; largest angle theta + -6.590e-05 at the action 2.04e-06; at the edge theta -0.0678
+beta = 0.410: 24 orbits up to the action 2.88e-04; largest angle theta + -1.120e-04 at the action 2.03e-06; at the edge theta -0.0393
+reference point, spacing 5e-8 of the actions: the angle is largest at the action 7.61e-07 and exceeds theta by 8.499e-08

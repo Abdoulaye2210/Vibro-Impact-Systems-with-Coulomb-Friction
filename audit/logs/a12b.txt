@@ -1,0 +1,6 @@
+blue: 34 vertices, k from 0.751 to 2.455, smallest speed vanishes within 3.7e-07 in b of the drawn point
+#bf00bf: 16 vertices, k from 0.994 to 1.841, trace + 2 vanishes within 6.0e-07 in b of the drawn point
+Table 2, last number: [(1.0, 0.2226), (1.2, 0.3063), (1.4, 0.3666), (1.6, 0.4122), (1.8, 0.4479), (2.0, 0.4764), (2.2, 0.4996), (2.4, 0.5188)]
+period doubling meets the end near k = [1.84083] at b = [0.3993]
+period doubling meets the end near k = [0.99283] at b = [0.5824]
+largest distance in b between period doubling and end: (0.012773134684858467, np.float64(1.5))

@@ -1,0 +1,45 @@
+--- Figure 39
+frames [(36.0, 171.4, 19.4, 213.8), (195.8, 318.2, 19.4, 213.8)] pictures [(1128, 1620, [36, 19, 171, 214]), (1020, 1620, [196, 19, 318, 214])]
+shares a, b, c, d: [12.864 26.604 58.799  1.733] %, largest factor 0.4286, smallest 7.3e-07
+(a) colors agree on 99.9639% of (1300, 904) pixels
+(b) color bar [0.0, -1.0, -2.0, -3.0, -4.0] classes [(-3.999, -3.499), (-3.499, -2.999), (-2.999, -2.499), (-2.499, -1.999), (-1.999, -1.499), (-1.499, -0.999), (-0.999, -0.499), (-0.499, 0.001)] ; white where the regime is not (b): 99.9809% recomputed value in the class of the color on 99.920% of the pixels, distance from the class 99.9% 0.001; colors off those of the bar by at most 0.0
+--- Figure 40
+frames [(41.8, 309.6, 18.0, 219.6), (41.8, 309.6, 246.2, 370.1)] pictures [(2232, 1680, [42, 18, 310, 220]), (2232, 1032, [42, 246, 310, 370])]
+color bar [1000.0, 100.0, 10.0, 1.0, 0.1] classes [(0.1, 0.317), (0.317, 1.004), (1.004, 3.174), (3.174, 10.038), (10.038, 31.743), (31.743, 100.379), (100.379, 317.426), (317.426, 1003.79)]
+(a) white where no zero within 400 periods: agrees on 99.9989%; recomputed time in the class of the color on 99.9344% of the pixels, distance from the class 99.9% 0.000; share within one period 87.14%, median 0.4121
+    marks []
+(b) white where no zero within 1200 periods: agrees on 99.9961%; recomputed time in the class of the color on 99.7437% of the pixels, distance from the class 99.9% 0.222; share within one period 68.42%, median 0.6342
+    marks [('white', 'white', 0.344, 0.775), ('white', 'white', -0.791, 0.498), ('black', 'black', 0.344, 0.775), ('red', 'red', -0.791, 0.498), ('black', 'blue', 0.1, 0.542), ('black', 'green', 0.559, 1.067)]
+--- Figure 42
+d = 0.000: window 0..8, first zero 20000.0000 T; curve vertices off by 0.00 pt; rests in the window []  green segments 0 green line []
+     circle [('blue', 0.1003, 0.5419)]
+d = 0.005: window 0..8, first zero 20000.0000 T; curve vertices off by 0.00 pt; rests in the window []  green segments 0 green line []
+     dots: farthest pixel from the recomputed set 4.9, farthest point of the set from a pixel 0.7
+     circle [('blue', 0.1003, 0.5419)]
+d = 0.012: window 0..8, first zero 20000.0000 T; curve vertices off by 0.00 pt; rests in the window []  green segments 0 green line []
+     dots: farthest pixel from the recomputed set 4.8, farthest point of the set from a pixel 0.7
+     circle [('blue', 0.1003, 0.5419)]
+d = 0.019: window 96..104, first zero 99.7319 T; curve vertices off by 0.00 pt; rests in the window [ 99.732 101.189 102.777]  green segments 3 green line [99.732]
+     dots: farthest pixel from the recomputed set 4.7, farthest point of the set from a pixel 0.7
+     red dots 100, off the first 100 states by 0.0000
+     circle [('blue', 0.1003, 0.5419)]
+--- Figure 41
+frames [(39.6, 177.8, 19.4, 154.8), (216.0, 354.2, 19.4, 154.8), (39.6, 177.8, 187.2, 322.6), (216.0, 354.2, 187.2, 322.6)] pictures [(1153, 1129, [40, 19, 178, 155]), (941, 1113, [221, 19, 334, 153]), (1153, 1129, [40, 187, 178, 323]), (1153, 1129, [216, 187, 354, 323])]
+multipliers S1 3.0473 0.3282, S2 1336.04 0.000748
+(a) x 0.234..0.454 v 0.665..0.885, pictures [0]
+     picture 0 red: 95680 pixels (pixel 0.00019); smallest distance to the saddle along the orbit: median 0.0377, 90% 0.0822; random states of the frame: median 0.0771, 10% 0.0275
+     picture 0 blue: 83334 pixels (pixel 0.00019); smallest distance to the saddle along the orbit: median 0.0383, 90% 0.0872; random states of the frame: median 0.0761, 10% 0.0261
+     marks [('green', 'white', 0.3801, 0.8521), ('green', 'white', 0.3554, 0.8004), ('green', 'white', 0.348, 0.784), ('green', 'white', 0.347, 0.7797), ('green', 'white', 0.3508, 0.7814), ('green', 'white', 0.3646, 0.7916), ('green', 'white', 0.406, 0.8243), ('#bf00bf', 'white', 0.3076, 0.6982), ('#bf00bf', 'white', 0.3312, 0.7491), ('#bf00bf', 'white', 0.3389, 0.7662), ('#bf00bf', 'white', 0.3402, 0.7709), ('#bf00bf', 'white', 0.3369, 0.7697), ('#bf00bf', 'white', 0.3245, 0.7608), ('#bf00bf', 'white', 0.2854, 0.7322), ('black', 'black', 0.3435, 0.7753)]
+(b) x -0.220..0.720 v 0.440..1.200, pictures [1]
+     picture 1 red: 20826 pixels (pixel 0.00082); smallest distance to the saddle along the orbit: median 0.0487, 90% 0.1061; random states of the frame: median 0.2688, 10% 0.0754
+     picture 1 blue: 20648 pixels (pixel 0.00082); smallest distance to the saddle along the orbit: median 0.0476, 90% 0.1265; random states of the frame: median 0.2644, 10% 0.0627
+     marks [('black', 'white', 0.3433, 0.7752), ('black', 'white', 0.343, 0.7749), ('black', 'white', 0.3419, 0.7741), ('black', 'white', 0.3384, 0.7715), ('black', 'white', 0.3279, 0.7636), ('black', 'white', 0.2956, 0.7397), ('black', 'white', 0.1965, 0.6695), ('black', 'white', -0.0466, 0.5052), ('black', 'white', 0.2366, 0.5714), ('black', 'white', 0.3073, 0.6975), ('black', 'white', 0.3313, 0.749), ('black', 'white', 0.3395, 0.7666), ('black', 'white', 0.3422, 0.7725), ('black', 'white', 0.3431, 0.7744), ('black', 'white', 0.3434, 0.775), ('black', 'white', 0.3435, 0.7752), ('black', 'white', 0.3435, 0.7753), ('black', 'white', 0.3435, 0.7753), ('black', 'white', 0.3435, 0.7753), ('black', 'black', 0.3435, 0.7753), ('black', 'blue', 0.1003, 0.5419), ('black', 'green', 0.5592, 1.067)]
+(c) x -0.950..0.950 v 0.250..1.400, pictures [2]
+     picture 2 red: 88853 pixels (pixel 0.00165); smallest distance to the saddle along the orbit: median 0.0811, 90% 0.1807; random states of the frame: median 0.5757, 10% 0.1801
+     picture 2 blue: 58387 pixels (pixel 0.00165); smallest distance to the saddle along the orbit: median 0.0999, 90% 0.2509; random states of the frame: median 0.5598, 10% 0.1541
+     marks [('black', 'black', 0.3435, 0.7753), ('red', 'red', -0.7915, 0.4979)]
+(d) x -0.950..0.950 v 0.250..1.400, pictures [3]
+     picture 3 red: 11453 pixels (pixel 0.00165); smallest distance to the saddle along the orbit: median 0.2195, 90% 0.6282; random states of the frame: median 0.7638, 10% 0.2585
+     picture 3 blue: 3151 pixels (pixel 0.00165); smallest distance to the saddle along the orbit: median 0.2296, 90% 0.5643; random states of the frame: median 0.8432, 10% 0.2916
+     picture 3 green: 99671 pixels (pixel 0.00165); smallest distance to the saddle along the orbit: median 0.0821, 90% 0.1930; random states of the frame: median 0.5502, 10% 0.1438
+     marks [('black', 'black', 0.3435, 0.7753), ('red', 'red', -0.7915, 0.4979), ('black', 'white', -0.6312, 0.6846)]

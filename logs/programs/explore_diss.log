@@ -1,0 +1,9 @@
+sliding family at kappa = 10: multiplier of the integrator and ((C - beta)/(C + beta))^2
+   beta = 0.1: 0.66602980  0.66602980, return error 1.3e-15, 2 reversals
+   beta = 0.2: 0.42508229  0.42508229, return error 1.2e-15, 2 reversals
+   beta = 0.3: 0.24244614  0.24244614, return error 3.9e-16, 2 reversals
+   beta = 0.4: 0.10294959  0.10294959, return error 1.0e-15, 2 reversals
+   beta = 0.5: 0.01130770  0.01130770, return error 7.2e-16, 2 reversals
+stick attractor, 29,000 periods: x from -0.5702 to 0.9996, v from -0.9651 to 1.1951
+   share of the states on the line v = 0.452803: 0.3333
+   events per period: 1.000 impacts right, 1.000 left, 0.667 reversals, 0.667 rests in the gap

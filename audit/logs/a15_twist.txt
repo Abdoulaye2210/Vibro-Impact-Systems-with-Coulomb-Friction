@@ -1,0 +1,26 @@
+Table 4 again:
+   f/F = 0.37     rotation number 0.3531341 (sign -1), b1 with respect to the positive angle = -644.0093648   checks: real part 2e-38, quadratic terms 1e-39, det - 1 0e+00
+   f/F = 0.38     rotation number 0.3315547 (sign -1), b1 with respect to the positive angle = 4333.422372   checks: real part 1e-35, quadratic terms 5e-38, det - 1 1e-40
+   f/F = 0.39     rotation number 0.3096397 (sign -1), b1 with respect to the positive angle = 155.675607   checks: real part 3e-38, quadratic terms 2e-39, det - 1 9e-41
+   f/F = 0.3998   rotation number 0.2874236 (sign -1), b1 with respect to the positive angle = 1.833573933   checks: real part 2e-38, quadratic terms 5e-40, det - 1 5e-41
+   f/F = 0.4      rotation number 0.2869598 (sign -1), b1 with respect to the positive angle = 0.2269559541   checks: real part 1e-38, quadratic terms 6e-40, det - 1 0e+00
+   f/F = 0.40003  rotation number 0.2868901 (sign -1), b1 with respect to the positive angle = -0.01140230597   checks: real part 1e-38, quadratic terms 1e-39, det - 1 9e-41
+   f/F = 0.4002   rotation number 0.2864954 (sign -1), b1 with respect to the positive angle = -1.349386433   checks: real part 2e-38, quadratic terms 1e-39, det - 1 9e-41
+   f/F = 0.41     rotation number 0.2630693 (sign -1), b1 with respect to the positive angle = -54.90770892   checks: real part 4e-39, quadratic terms 2e-39, det - 1 9e-41
+   f/F = 0.42     rotation number 0.2374185 (sign -1), b1 with respect to the positive angle = -89.18569635   checks: real part 5e-38, quadratic terms 1e-38, det - 1 6e-40
+zero of b1 at f/F = 0.400028562946
+rotation number 1/3 at f/F = 0.3791788
+frame 0 [43.2, 172.8, 18.0, 131.8] x labels [(0.35, np.float64(53.02)), (0.4, np.float64(102.11)), (0.45, np.float64(151.2))] y labels [(0.4, np.float64(25.94)), (0.3, np.float64(52.39)), (0.2, np.float64(78.85)), (0.1, np.float64(105.3)), (0.0, np.float64(131.76))]
+frame 1 [223.2, 352.8, 18.0, 131.8] x labels [(0.35, np.float64(233.02)), (0.4, np.float64(282.11)), (0.45, np.float64(331.2))] y labels [(600.0, np.float64(18.0)), (300.0, np.float64(46.44)), (0.0, np.float64(74.88)), (-300.0, np.float64(103.32)), (-600.0, np.float64(131.76))]
+frame 2 [43.2, 352.8, 167.8, 306.0] x labels [(0.0, np.float64(43.2)), (1.0, np.float64(87.43)), (2.0, np.float64(131.66)), (3.0, np.float64(175.89)), (4.0, np.float64(220.11)), (5.0, np.float64(264.34)), (6.0, np.float64(308.57)), (7.0, np.float64(352.8))] y labels [(2.0, np.float64(180.33)), (0.0, np.float64(205.46)), (-2.0, np.float64(230.6)), (-4.0, np.float64(255.73)), (-6.0, np.float64(280.86)), (-8.0, np.float64(306.0))]
+(a) blue from f = 0.3478 to 0.4659, largest error of the rotation number 0.00000
+    green lines [0.33333, 0.25, 0.2] dotted [0.4]
+(b) piece from f = 0.3478 to 0.3777: 6 vertices tested, largest error of b1 where |b1| < 100: nan; where |b1| < 600, relative: 0.0000
+(b) piece from f = 0.3829 to 0.4635: 24 vertices tested, largest error of b1 where |b1| < 100: 0.00; where |b1| < 600, relative: 0.0000
+    red dashed line at [0.379179] circle at [(0.400029, -0.0)]
+(c) axis words [('I', 206, 325)]
+    f = 0.390, black: drawn for 10^4 I from -0.000 to 7.000; 29 orbits recomputed, difference in 100 dtheta: median 0.0004, largest 0.8989 (orbits in chains included); marks 8; highest 3.000 at -0.00; last recomputed (6.11, -2.57)
+    f = 0.395, blue: drawn for 10^4 I from 0.059 to 6.331; 26 orbits recomputed, difference in 100 dtheta: median 0.0003, largest 0.0045 (orbits in chains included); marks 7; highest 0.360 at 1.35; last recomputed (6.01, -3.86)
+    f = 0.400, red: drawn for 10^4 I from 0.060 to 6.818; 26 orbits recomputed, difference in 100 dtheta: median 0.0004, largest 0.0093 (orbits in chains included); marks 6; highest -0.000 at 0.06; last recomputed (6.78, -6.70)
+    f = 0.405, green: drawn for 10^4 I from 0.061 to 5.562; 22 orbits recomputed, difference in 100 dtheta: median 0.0002, largest 0.0541 (orbits in chains included); marks 6; highest -0.020 at 0.06; last recomputed (5.49, -7.06)
+    f = 0.410, #bf00bf: drawn for 10^4 I from 0.061 to 2.803; 14 orbits recomputed, difference in 100 dtheta: median 0.0001, largest 0.0049 (orbits in chains included); marks 4; highest -0.034 at 0.06; last recomputed (2.84, -3.76)

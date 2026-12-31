@@ -1,0 +1,4 @@
+accumulation at t = 0.96164 with 21 impacts resolved, force 0.572 there, limit of the ratios 0.420835
+ratios of the speeds: first 0.710, then 0.6514 0.6069 0.5582 0.5110, last four 0.420848 0.420844 0.420842 0.420879
+release from the wall at the phase 1.982313 (pi - arccos(f/F) = 1.982313)
+states at t = -1.1 brought to rest on the right wall in this way: area 0.0558, x from 0.876, v between -0.353 and 0.355

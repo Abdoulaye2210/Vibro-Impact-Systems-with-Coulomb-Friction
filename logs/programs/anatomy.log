@@ -1,0 +1,8 @@
+reference point, 1400 x 1540 states, |x| <= 1, |v| <= 2.2, first period:
+   (a) no velocity zero                      12.9 percent, det D Phi between 1 and 1
+   (b) reversals only                        26.6 percent, det D Phi between 7.08834e-07 and 0.428571
+   (c) rest in the gap                       58.8 percent, det D Phi between -3.63798e-12 and 7.27596e-12
+   (d) completed accumulation of impacts      1.7 percent, det D Phi between 0 and 0
+bound for one reversal (F - f)/(F + f) = 0.428571
+states with v < 0 whose velocity vanishes within one period: 94 percent
+edge of the times of the first zero: sin a + beta (pi - a) = 1.7094

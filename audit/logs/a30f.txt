@@ -1,0 +1,6 @@
+widths of black lines [0.4, 0.5, 0.6, 0.7, 0.8, 0.9]
+pieces of the line 24 vertices 380 ; farthest vertex from the recomputed trajectory 30.51 pt; farthest point of the trajectory from the line 0.17 pt ; largest speed 9.90
+   off: vertices 2 from [ -1.2 -20. ] to [-1.2 20. ] distance 26.3 pt 0.699999988079071 [] 0
+   off: vertices 2 from [  1.2 -20. ] to [ 1.2 20. ] distance 30.5 pt 0.699999988079071 [] 0
+   off: vertices 2 from [ -1.2 -20. ] to [  1.2 -20. ] distance 30.5 pt 0.699999988079071 [] 0
+   off: vertices 2 from [-1.2 20. ] to [ 1.2 20. ] distance 30.5 pt 0.699999988079071 [] 0

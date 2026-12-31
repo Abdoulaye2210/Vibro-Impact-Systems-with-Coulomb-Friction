@@ -1,0 +1,11 @@
+edge used by the program of the figure: 0.06483908081054687 axis [0.91410904 0.40546845]
+axis of the audit [0.91410904 0.40546845]
+zero-free for   4000 periods on the ray: from the center to 0.06491; then pieces [(0.06492, 0.06492), (0.06493, 0.06493), (0.06494, 0.06495), (0.06498, 0.06498), (0.065, 0.065), (0.06503, 0.06503), (0.06513, 0.06513), (0.06523, 0.06523)]
+zero-free for  20000 periods on the ray: from the center to 0.06483; then pieces [(0.06484, 0.06484), (0.06486, 0.06486), (0.06487, 0.06488), (0.06489, 0.0649), (0.06493, 0.06493), (0.06494, 0.06494), (0.06498, 0.06498)]
+zero-free for 100000 periods on the ray: from the center to 0.06467; then pieces [(0.06468, 0.06481), (0.06486, 0.06486), (0.06488, 0.06488)]
+start at 1.012 of the edge: first zero at 109.2681 T
+start at 1.030 of the edge: first zero at 98.2733 T
+start at 1.060 of the edge: first zero at 667.2351 T
+start at 1.100 of the edge: first zero at 21.6797 T
+start at 1.150 of the edge: first zero at 17.8078 T
+state of (c): [0.16547688 0.57086253]  first zero with the state rounded to 4, 5, 6 digits: [23.733, 22.726, 21.673]

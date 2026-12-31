@@ -1,0 +1,2 @@
+frame (np.float64(226.8000030517578), np.float64(347.760009765625), np.float64(287.27996826171875), np.float64(346.32000732421875)) total mass of the drawing 1.0000, largest 27.65; recomputed largest 27.84; largest difference 0.235, mean difference 0.0354
+mean of log|slope| over 600,000 rests: 0.34479; means of six blocks [0.3482 0.3464 0.3417 0.345  0.3435 0.3439]

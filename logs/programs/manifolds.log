@@ -1,0 +1,11 @@
+S1 = (0.343526059, 0.775319501), multiplier 3.047328; S2 = (-0.791447820, 0.497920044), multiplier 1336.0445
+   Wu_S1_0: 1087361 points in the window
+   Wu_S1_1: 1083826 points in the window
+   Ws_S1_0: 1123956 points in the window
+   Ws_S1_1: 1152690 points in the window
+   Wu_S2_0: 664532 points in the window
+   Wu_S2_1: 515437 points in the window
+   Ws_S2_0: 559526 points in the window
+   Ws_S2_1: 527724 points in the window
+manifolds of S1 cross at (-0.04664, 0.50521), at the distance 6.1e-08 from (-0.0466, 0.5052), with the angle 0.857 rad; 974 crossings within 0.02 of this state
+W^u(S2) and W^s(S1) cross at (-0.63121, 0.68089), at the distance 1.8e-05 from (-0.6312, 0.6809), with the angle 1.214 rad; 4 crossings within 0.02 of this state

@@ -1,0 +1,5 @@
+ray from A in the direction (0.9141, 0.4055): the states up to the distance 0.0648 have no velocity zero during 20,000 periods
+rotation numbers: 0.2870 near A, 0.2756 at 99.5 percent of the edge distance
+orbits with the rotation number 2/7: distances from 0.60 to 0.60 of the edge distance
+state (0.165477, 0.570863): distance 1.10 of the edge distance
+   first velocity zero at t = 21.67 periods

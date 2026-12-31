@@ -1,0 +1,7 @@
+branch of A at kappa = 2: beta from 0.347830 to 0.4659036; rotation number from 0.4027 to 0.0000, decreasing: True
+residue of S2 at beta = 0.4: -333.5
+59 fixed points followed by the integrator agree with the closed form, states and traces, to 1.4e-13
+beta = 0.37: rotation number 0.3531
+beta = 0.38: rotation number 0.3316
+beta = 0.39: rotation number 0.3096
+beta = 0.41: rotation number 0.2631

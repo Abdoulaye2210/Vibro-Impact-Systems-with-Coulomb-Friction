@@ -1,0 +1,15 @@
+matrices of the events against differences: 2.3637385382357934e-09
+frames [(43.2, 303.8, 10.8, 177.8)] pictures [(2022, 1266, [48.1, 15.6, 290.8, 167.5])]
+picture of (1266, 2022, 4) x 0.013630365388388736 0.1904212815090489 v 0.6087413938211117 0.5069596883626448 circle at [(np.float64(0.1003), np.float64(0.5419))]
+color bar labels [0.0, -2.0, -4.0, -6.0, -8.0] classes [((213, 62, 79), -7.997, -6.997), ((244, 109, 67), -6.997, -5.997), ((253, 174, 97), -5.997, -4.997), ((254, 224, 139), -4.997, -3.997), ((230, 245, 152), -3.997, -2.997), ((171, 221, 164), -2.997, -1.997), ((102, 194, 165), -1.997, -0.997), ((50, 136, 189), -0.997, 0.003)]
+index recomputed in 82 s; share with a zero of the velocity 0.7886
+grid columns covered by the picture 12 607 rows 26 407 zero-free states outside it 1
+white in the picture and a zero of the velocity in the audit agree on 99.898% of the pixels white share of the picture 0.7502
+the recomputed log10 lies in the class of the color on 97.256% of the pixels; distance from the class: 99% 0.674, 99.9% 3.054; colors off those of the bar by at most 0.0; index below 1e-8 on 0.6566% of them near A (within .01): [-5.09 -0.7   0.  ]  smallest values [-8.   -6.95 -5.41]
+--- Figure 20
+frames [(37.4, 170.6, 20.9, 141.8), (219.6, 352.8, 20.9, 141.8), (37.4, 352.8, 176.4, 350.6)]
+(a) ticks of the angle in units of pi [0. 1. 2. 3.]
+   black dash [ 7 4.2 ] 0: cos psi + b psi with b = 0.0000, largest error 0.0000
+   blue dash [] 0: cos psi + b psi with b = 0.4712, largest error 0.0000
+   red dash [] 0: cos psi + b psi with b = 0.9000, largest error 0.0000
+   hilltop psi = 0.1562 pi, height 1.1132; closes the well at 1.2418 pi  drawn: [([0.1562, 1.2418], 1.1132)] plus sign at [(np.float64(0.1562), np.float64(1.1132))]  minimum of the well at 0.8438 pi

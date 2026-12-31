@@ -1,0 +1,15 @@
+exact: kappa_A(beta, 0) = kappa_pf(beta)
+exact: the coefficient of rho in kappa_A is zero
+exact: rho^2 = 2 C (kappa_pf - kappa) / (2 + pi^2/6 - pi^2 beta^2 (1 - pi^2/12)) to first order
+exact: trace of A equals 2 at rho = 0
+exact: the coefficient of rho in the trace is zero
+exact: the coefficient of rho^2 is -8 (2 pi^2 + 24 - pi^2 beta^2 (12 - pi^2)) / (3 pi^2 C^2)
+exact: trace of A = 2 - 64 (kappa_pf - kappa) / (pi^2 C) to first order
+exact: trace of S1 equals 2 at kappa_pf
+exact: trace of S1 = 2 + 32 (kappa_pf - kappa) / (pi^2 C) to first order
+beta = 0.20, rho = 0.02: quotients of the closed form and the expansions: rho^2 1.000056, trace of A 0.999906
+beta = 0.20, rho = 0.01: quotients of the closed form and the expansions: rho^2 1.000014, trace of A 0.999977
+beta = 0.40, rho = 0.02: quotients of the closed form and the expansions: rho^2 1.000013, trace of A 1.000094
+beta = 0.40, rho = 0.01: quotients of the closed form and the expansions: rho^2 1.000003, trace of A 1.000023
+beta = 0.55, rho = 0.02: quotients of the closed form and the expansions: rho^2 0.999799, trace of A 1.000918
+beta = 0.55, rho = 0.01: quotients of the closed form and the expansions: rho^2 0.999950, trace of A 1.000229

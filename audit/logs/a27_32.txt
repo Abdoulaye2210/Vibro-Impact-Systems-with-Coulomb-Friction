@@ -1,0 +1,51 @@
+--- Table 27
+   F =  1.5 state (0.627567, -0.118384) closure 4e-15 multipliers [-0.6621+0.3741j -0.6621-0.3741j] det 0.578301, product of the reversal factors 0.578301, impacts 2+1 reversals 1 rests 0
+   F =  3.0 state (0.406442, -0.670759) closure 2e-16 multipliers [-0.4839+0.5868j -0.4839-0.5868j] det 0.578452, product of the reversal factors 0.578452, impacts 2+2 reversals 2 rests 0
+   F =  3.0 state (0.199179, -1.400233) closure 5e-15 multipliers [ 0.0473+0.j 11.7181+0.j] det 0.554845, product of the reversal factors 0.554845, impacts 2+2 reversals 2 rests 0
+   F =  4.5 state (0.215619, -0.829305) closure 9e-16 multipliers [-0.2602+0.7013j -0.2602-0.7013j] det 0.559479, product of the reversal factors 0.559479, impacts 2+3 reversals 3 rests 0
+   F =  6.0 state (0.026747, -0.481606) closure 3e-15 multipliers [-0.3327+0.6539j -0.3327-0.6539j] det 0.538276, product of the reversal factors 0.538276, impacts 2+4 reversals 4 rests 0
+   F = 12.0 state (0.474484, -0.910229) closure 7e-14 multipliers [-0.7543+0.2362j -0.7543-0.2362j] det 0.624716, product of the reversal factors 0.624716, impacts 4+4 reversals 6 rests 0
+   F = 12.0 state (0.786177, -1.021618) closure 5e-14 multipliers [-0.7325+0.1478j -0.7325-0.1478j] det 0.558334, product of the reversal factors 0.558334, impacts 6+3 reversals 7 rests 0
+--- Figure 33
+fold 0.6283, pitchfork 0.9269, end of the pair 1.0512, end of S1 1.8224 (smallest speed zero), end of S2 1.1810 (speed at the wall 2.8e-16)
+   black dash [] 0: F from 0.6283 to 0.9269, phase off by 0.0000
+   black dash [ 4.8 2.4 ] 0: F from 0.9269 to 1.8224, phase off by 0.0000
+   red dash [ 4.8 2.4 ] 0: F from 0.6283 to 1.1810, phase off by 0.0000
+   blue dash [] 0: F from 0.9269 to 1.0512, phase off by 0.0001
+   green dash [] 0: F from 0.9269 to 1.0512, phase off by 0.0001
+   vertical black [ 1 2 ] 0 at 1.0000
+   marks [('black', 'white', 0.6283, 1.5708), ('black', 'black', 0.9269, 0.7448), ('blue', 'blue', 1.0512, 1.1949), ('green', 'green', 1.0512, 0.2684), ('black', 'white', 1.8224, 0.352), ('red', 'white', 1.181, 2.5806)]
+   S1 elliptic between the fold and the pitchfork: True  saddle beyond: True  pair elliptic: True
+(b) states without a zero in 200 periods 0, not within 1e-6 of an attractor 0, shares [28.62 35.67 35.71], 174 s
+    colors agree with the recomputed basins on 94.9282% of the pixels marks [('white', 0.4064, -0.6708), ('white', 0.9935, 0.343), ('white', 0.2598, 2.3984)] attractors [[0.406442, -0.670759], [0.99348, 0.342954], [0.2598, 2.398388]]
+    attractor [ 0.406442 -0.670759] closure 3e-16 multipliers [-0.483911+0.586755j -0.483911-0.586755j] moduli [0.76056 0.76056] det 0.578452 impacts, reversals, rests [np.int64(2), np.int64(2), np.int64(2), np.int64(0)]
+    attractor [0.99348  0.342954] closure 3e-14 multipliers [-0.283874+0.j -0.      +0.j] moduli [0.283874 0.      ] det 0.000000 impacts, reversals, rests [np.int64(11), np.int64(1), np.int64(10), np.int64(1)]
+    attractor [0.2598   2.398388] closure 0e+00 multipliers [-0.283874+0.j  0.      +0.j] moduli [0.283874 0.      ] det 0.000000 impacts, reversals, rests [np.int64(1), np.int64(11), np.int64(10), np.int64(1)]
+(c) blue off by 0.00, 0.07 pt; rest [] drawn []
+(c) red off by 0.00, 0.16 pt; rest [(np.float64(0.2411), np.float64(0.2713))] drawn [(0.2411, 0.2713)]
+(c) olive off by 0.00, 0.17 pt; rest [(np.float64(0.7411), np.float64(0.7713))] drawn [(0.7411, 0.7713)]
+--- Figure 34
+(a) curve off by 0.00, 0.18 pt; impacts 8 (right 4, left 4), triangles 8 (error 0.0000); reversals 4, dots 4 (error 0.0000); rests 0
+(b) trajectory: farthest vertex 0.00 pt, start at [(0.4064, -0.6708)]
+(c) curve off by 0.00, 0.09 pt; impacts 8 (right 4, left 4), triangles 8 (error 0.0000); reversals 4, dots 4 (error 0.0000); rests 0
+(d) trajectory: farthest vertex 0.00 pt, start at [(0.1992, -1.4002)]
+--- Figure 35
+F = 1.5: curve off by 0.00, 0.17 pt; impacts 12 (right 8, left 4), triangles 12 (error 0.0000); reversals 4, dots 4 (error 0.0000); rests 0
+F = 3.0: curve off by 0.00, 0.06 pt; impacts 16 (right 8, left 8), triangles 16 (error 0.0000); reversals 8, dots 8 (error 0.0000); rests 0
+F = 4.5: curve off by 0.00, 0.13 pt; impacts 20 (right 8, left 12), triangles 20 (error 0.0000); reversals 12, dots 12 (error 0.0000); rests 0
+--- Figure 36
+F = 50 after 1000 periods from rest at the center: [0.59486782 6.17095887]
+F = 6: curve off by 0.00, 0.06 pt; impacts 12 (right 4, left 8), triangles 12 (error 0.0000); reversals 8, dots 8 (error 0.0000); rests 0
+        trajectory: farthest vertex 0.00 pt, start at [(0.0267, -0.4816)]
+F = 12: curve off by 0.00, 0.17 pt; impacts 8 (right 4, left 4), triangles 8 (error 0.0000); reversals 6, dots 6 (error 0.0000); rests 0
+        trajectory: farthest vertex 0.00 pt, start at [(0.4745, -0.9102)]
+F = 50: curve off by 12.82, 27.47 pt; impacts 15 (right 8, left 7), triangles 19 (error 0.3277); reversals 13, dots 17 (error 1.0372); rests 0
+        trajectory: farthest vertex 16.05 pt, start at [(0.895, -0.9375)]
+--- Figure 38
+   (a) horizontal black [ 4.5 2.7 ] 0 at -10.000
+   (a) horizontal black [ 4.5 2.7 ] 0 at 10.000
+   (a) black dash [] 0: f from 0.0000 to 0.6366, position off by 0.0022
+   (a) red dash [ 4.8 2.4 ] 0: f from 0.0000 to 0.6366, position off by 0.0022
+   mark black black 0.6366 -0.2146
+   circles 24 agree with fixed points of the audit integrator; at the fold x = -0.2146
+   (b) f from 0.0000 to 0.6366, multiplier off by 0.03617 at .6: 3.165911 and 0.315865 marks [('blue', 0.6, 3.1659), ('black', 0.6366, 1.0)] integrator [0.31586484+0.j 3.16591113+0.j]

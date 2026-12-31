@@ -1,0 +1,34 @@
+intersection of the pitchfork and k1: b = 0.6180 k = 0.7041  2/pi: k1 0.661348
+Table 2 again, k: pitchfork, period doubling, end
+   1.0 0.598523 0.581599 0.581300
+   1.2 0.580970 0.554692 0.546908
+   1.4 0.559516 0.520078 0.507854
+   1.6 0.533690 0.475141 0.463301
+   1.8 0.502820 0.414590 0.411222
+   2.0 0.465904 none 0.347830
+   2.2 0.421355 none 0.264594
+   2.4 0.366401 none 0.126231
+period doubling found for k from 1.0 to 1.83
+--- frame 0
+   black: b from -0.000 to 0.618, k from 0.704 to 2.935, largest error in k 0.0000, that is 0.00 pt
+   green: b from -0.000 to 0.637, k from 0.661 to 1.142, largest error in k 0.0000, that is 0.00 pt
+   red: b from -0.000 to 0.637, k from 0.661 to 2.000, largest error in k 0.0000, that is 0.00 pt
+   blue: k from 0.704 to 2.457, b from -0.000 to 0.618; off the end of the pair by 1.83 pt (range checked k = 0.75 to 2.44)
+   #bf00bf: k from 0.9941 to 1.8406, b from 0.399 to 0.582; off the period doubling by 0.04 pt
+   straight line black [ 5.5 3.3 ] 0 b = [0.6366] k from -0.00 to 3.40
+   rectangle b 0.380..0.650 k 0.600..1.950
+   black: b from -0.000 to 0.033, k from 0.056 to 0.131, largest error in k 2.8745, that is 168.01 pt
+   mark black red at (0.4000, 2.0082)
+   label I at (0.329, 3.063): S1 elliptic | S2 saddle | pair absent
+   label II at (0.180, 2.613): S1 saddle | S2 saddle | pair elliptic
+   label III at (0.120, 2.183): S1 saddle | S2 saddle | pair absent
+   label IV at (0.199, 1.513): S1 saddle | S2 absent | pair absent
+   label V at (0.250, 0.563): S1 absent | S2 absent | pair absent
+--- frame 1
+   black: b from 0.483 to 0.618, k from 0.704 to 1.910, largest error in k 0.0000, that is 0.00 pt
+   green: b from 0.380 to 0.637, k from 0.661 to 1.003, largest error in k 0.0000, that is 0.00 pt
+   red: b from 0.380 to 0.637, k from 0.661 to 1.605, largest error in k 0.0000, that is 0.00 pt
+   blue: k from 0.704 to 1.886, b from 0.386 to 0.618; off the end of the pair by 0.17 pt (range checked k = 0.75 to 2.44)
+   #bf00bf: k from 0.9942 to 1.8406, b from 0.399 to 0.582; off the period doubling by 0.21 pt
+   straight line black [ 5.5 3.3 ] 0 b = [0.6366] k from 0.60 to 1.95
+   mark black white at (0.6180, 0.7041)

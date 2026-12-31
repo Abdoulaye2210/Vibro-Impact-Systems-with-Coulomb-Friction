@@ -1,0 +1,4 @@
+kappa = 2.0, smallest odd period among 3, 5, 7:  0.3800: 3; 0.3825: 3; 0.3850: 3; 0.3875: 3; 0.3900: 3; 0.3925: 5; 0.3950: 5; 0.3975: 5; 0.4000: 5; 0.4025: 5; 0.4050: 5; 0.4075: 7; 0.4100: 7
+kappa = 2.1, smallest odd period among 3, 5, 7:  0.3800: 3; 0.3825: 5; 0.3850: 5; 0.3875: 5; 0.3900: 5; 0.3925: 5; 0.3950: none; 0.3975: none; 0.4000: none; 0.4025: none; 0.4050: none; 0.4075: none; 0.4100: none
+kappa = 2.0: the last two orbits of period three merge at beta = 0.391222975
+kappa = 2.1: the last two orbits of period three merge at beta = 0.381041270

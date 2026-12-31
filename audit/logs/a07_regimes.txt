@@ -1,0 +1,23 @@
+words: [('x', 10, 47), ('100 ¢ _', 268, 47), ('x', 268, 34), ('x', 10, 125), ('100 ¢ _', 268, 125), ('x', 268, 112), ('x', 10, 202), ('100 ¢ _', 268, 203), ('x', 268, 190), ('t=T', 138, 328), ('x', 10, 280), ('100 ¢', 313, 328), ('x', 329, 328), ('100 ¢ _', 268, 281), ('x', 268, 267), ('(a)', 20, 7), ('(b)', 20, 85), ('(c)', 21, 162), ('(d)', 20, 240)]
+(a) from (0.3675, 0.1059) curve off by 0.00, 0.10 pt | events: [('right', np.float64(0.237), np.float64(1.0)), ('left', np.float64(0.6642), np.float64(-1.0)), ('right', np.float64(0.9844), np.float64(1.0)), ('end', np.float64(1.0), np.float64(0.885))]
+     marks [('red', (np.float64(0.237), np.float64(1.0))), ('red', (np.float64(0.984), np.float64(1.0))), ('red', (np.float64(0.664), np.float64(-1.0)))]  rests []
+     dashed square: corners [[-1.0, -1.0], [1.0, 1.0]]
+     image: drawn outline off by 0.00, 0.00 pt area of the drawn image / area of the square 1.0000, recomputed 1.0000
+     regime [0] factor of the area from the reversals [1.] det D Phi 1.000000
+(b) from (-0.1559, 1.6164) curve off by 0.00, 0.08 pt | events: [('right', np.float64(0.1023), np.float64(1.0)), ('left', np.float64(0.3345), np.float64(-1.0)), ('rev', np.float64(0.4811), np.float64(-0.453)), ('left', np.float64(0.7246), np.float64(-1.0)), ('end', np.float64(1.0), np.float64(-0.195))]
+     marks [('red', (np.float64(0.102), np.float64(1.0))), ('red', (np.float64(0.335), np.float64(-1.0))), ('red', (np.float64(0.725), np.float64(-1.0))), ('green', (np.float64(0.481), np.float64(-0.453)))]  rests []
+     dashed square: corners [[-1.0, -1.0], [1.0, 1.0]]
+     image: drawn outline off by 0.00, 0.00 pt area of the drawn image / area of the square 0.4257, recomputed 0.4257
+     regime [1] factor of the area from the reversals [0.42568795] det D Phi 0.425688
+(c) from (0.7421, 0.8611) curve off by 0.00, 0.17 pt | events: [('right', np.float64(0.0436), np.float64(1.0)), ('rest', np.float64(0.1888), np.float64(0.575)), ('release', np.float64(0.3155), np.float64(0.575)), ('left', np.float64(0.7836), np.float64(-1.0)), ('end', np.float64(1.0), np.float64(0.145))]
+     marks [('red', (np.float64(0.044), np.float64(1.0))), ('red', (np.float64(0.784), np.float64(-1.0)))]  rests [(np.float64(0.1888), np.float64(0.3155), np.float64(0.575))]
+     dashed square: corners [[-1.0, -1.0], [1.0, 1.0]]
+     image: drawn outline off by 0.00, 0.03 pt area of the drawn image / area of the square 0.0002, recomputed 0.0000
+     regime [2] factor of the area from the reversals [1.] 
+(d) from (0.2502, -1.7308) curve off by 0.00, 0.07 pt | events: [('left', np.float64(0.3459), np.float64(-1.0)), ('rev', np.float64(0.352), np.float64(-0.999)), ('left', np.float64(0.3649), np.float64(-1.0)), ('rev', np.float64(0.3677), np.float64(-1.0)), ('left', np.float64(0.3731), np.float64(-1.0)), ('rev', np.float64(0.3745), np.float64(-1.0)), ('left', np.float64(0.3772), np.float64(-1.0)), ('rev', np.float64(0.3779), np.float64(-1.0)), ('left', np.float64(0.3793), np.float64(-1.0))]
+     marks [('red', (np.float64(0.346), np.float64(-1.0)))]  rests [(np.float64(0.3818), np.float64(0.8155), np.float64(-1.0))]
+     dashed square: corners [[-1.0, -1.0], [1.0, 1.0]]
+     image: one point; drawn as a mark of 6.0 pt at [-0. -0.]
+     regime [3] factor of the area from the reversals [1.02689961e-13] 
+window begins at (pi-a)/2pi = 0.3155, left wall released at (2pi-a)/2pi = 0.8155
+shares of the regimes a, b, c, d in percent: [12.863 26.596 58.809  1.732] largest factor on (b) 0.4286 3/7 = 0.4286 2.4 s

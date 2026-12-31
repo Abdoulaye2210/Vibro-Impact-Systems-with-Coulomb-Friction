@@ -1,0 +1,11 @@
+kappa   beta_pf     beta_pd     beta_end    |rho| at the end
+ 1.0    0.598523    0.581599    0.581300    0.2226
+ 1.2    0.580970    0.554692    0.546908    0.3063
+ 1.4    0.559516    0.520078    0.507854    0.3666
+ 1.6    0.533690    0.475141    0.463301    0.4122
+ 1.8    0.502820    0.414590    0.411222    0.4479
+ 2.0    0.465904    none        0.347830    0.4764
+ 2.2    0.421355    none        0.264594    0.4996
+ 2.4    0.366401    none        0.126231    0.5188
+integrator: the motion A is zero-free at beta_end + 1e-5 and not at beta_end - 1e-5, and its trace agrees in the middle of every branch
+without friction the pair exists above kappa = 4 pi/3 - sqrt(3) = 2.456739 and below pi^2/2 - 2 = 2.934802

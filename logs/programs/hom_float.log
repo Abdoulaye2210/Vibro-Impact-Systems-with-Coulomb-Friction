@@ -1,0 +1,77 @@
+beta = 0.36, kappa = 2.2, lambda_u = 2.581621: 33 homoclinic orbits
+   eps = -1   s_* = 1.890924623837e-08   j0 = 11   jr = 27   |a(zeta_j0)| = 0.642 rho
+   eps = -1   s_* = 2.514285348353e-08   j0 = 10   jr = 26   |a(zeta_j0)| = 0.331 rho
+   eps = +1   s_* = 1.176868243582e-08   j0 = 11   jr = 27   |a(zeta_j0)| = 0.399 rho
+   eps = +1   s_* = 1.564833840145e-08   j0 = 11   jr = 27   |a(zeta_j0)| = 0.531 rho
+   eps = +1   s_* = 1.772485624241e-08   j0 = 11   jr = 30   |a(zeta_j0)| = 0.602 rho
+   eps = -1   s_* = 1.091057634271e-08   j0 = 11   jr = 31   |a(zeta_j0)| = 0.370 rho
+beta = 0.38, kappa = 2.0, lambda_u = 3.438129: 9 homoclinic orbits
+   eps = -1   s_* = 1.870049359399e-08   j0 = 8   jr = 20   |a(zeta_j0)| = 0.365 rho
+   eps = +1   s_* = 1.008537594444e-08   j0 = 9   jr = 21   |a(zeta_j0)| = 0.677 rho
+   eps = -1   s_* = 1.643397695846e-08   j0 = 8   jr = 24   |a(zeta_j0)| = 0.321 rho
+   eps = +1   s_* = 3.047220105226e-08   j0 = 8   jr = 24   |a(zeta_j0)| = 0.595 rho
+   eps = -1   s_* = 1.701574029762e-08   j0 = 8   jr = 30   |a(zeta_j0)| = 0.332 rho
+   eps = -1   s_* = 1.716504212295e-08   j0 = 8   jr = 33   |a(zeta_j0)| = 0.335 rho
+beta = 0.38, kappa = 2.1, lambda_u = 2.820818: 21 homoclinic orbits
+   eps = +1   s_* = 2.230795458044e-08   j0 = 10   jr = 24   |a(zeta_j0)| = 0.711 rho
+   eps = -1   s_* = 1.034481530172e-08   j0 = 10   jr = 25   |a(zeta_j0)| = 0.330 rho
+   eps = -1   s_* = 1.328226683117e-08   j0 = 10   jr = 25   |a(zeta_j0)| = 0.424 rho
+   eps = +1   s_* = 1.737441884517e-08   j0 = 10   jr = 25   |a(zeta_j0)| = 0.554 rho
+   eps = -1   s_* = 1.514036569165e-08   j0 = 10   jr = 28   |a(zeta_j0)| = 0.483 rho
+   eps = -1   s_* = 2.605891038667e-08   j0 = 9   jr = 27   |a(zeta_j0)| = 0.295 rho
+beta = 0.38, kappa = 2.2, lambda_u = 2.227859: 138 homoclinic orbits
+   eps = -1   s_* = 2.147110538461e-08   j0 = 13   jr = 31   |a(zeta_j0)| = 0.715 rho
+   eps = +1   s_* = 1.987754068862e-08   j0 = 13   jr = 31   |a(zeta_j0)| = 0.662 rho
+   eps = -1   s_* = 1.331737987285e-08   j0 = 13   jr = 32   |a(zeta_j0)| = 0.444 rho
+   eps = +1   s_* = 1.438502256091e-08   j0 = 13   jr = 32   |a(zeta_j0)| = 0.479 rho
+   eps = -1   s_* = 1.563798041061e-08   j0 = 13   jr = 37   |a(zeta_j0)| = 0.521 rho
+   eps = -1   s_* = 1.589201982308e-08   j0 = 13   jr = 37   |a(zeta_j0)| = 0.529 rho
+beta = 0.39, kappa = 2.0, lambda_u = 3.247753: 15 homoclinic orbits
+   eps = -1   s_* = 1.223647620532e-08   j0 = 9   jr = 22   |a(zeta_j0)| = 0.492 rho
+   eps = +1   s_* = 1.790812229864e-08   j0 = 9   jr = 22   |a(zeta_j0)| = 0.720 rho
+   eps = +1   s_* = 2.205199588805e-08   j0 = 8   jr = 21   |a(zeta_j0)| = 0.273 rho
+   eps = -1   s_* = 3.227315747110e-08   j0 = 8   jr = 22   |a(zeta_j0)| = 0.400 rho
+   eps = -1   s_* = 1.054632922150e-08   j0 = 9   jr = 26   |a(zeta_j0)| = 0.424 rho
+   eps = -1   s_* = 1.085051978242e-08   j0 = 9   jr = 26   |a(zeta_j0)| = 0.436 rho
+beta = 0.39, kappa = 2.1, lambda_u = 2.631660: 40 homoclinic orbits
+   eps = -1   s_* = 1.578623220751e-08   j0 = 11   jr = 26   |a(zeta_j0)| = 0.662 rho
+   eps = +1   s_* = 2.560904387725e-08   j0 = 10   jr = 25   |a(zeta_j0)| = 0.408 rho
+   eps = -1   s_* = 1.205681953535e-08   j0 = 11   jr = 27   |a(zeta_j0)| = 0.506 rho
+   eps = +1   s_* = 1.955904170821e-08   j0 = 10   jr = 26   |a(zeta_j0)| = 0.312 rho
+   eps = +1   s_* = 1.221037944141e-08   j0 = 11   jr = 29   |a(zeta_j0)| = 0.512 rho
+   eps = +1   s_* = 1.234237577823e-08   j0 = 11   jr = 29   |a(zeta_j0)| = 0.517 rho
+beta = 0.40, kappa = 2.0, lambda_u = 3.047328: 19 homoclinic orbits
+   eps = -1   s_* = 3.042221646854e-08   j0 = 9   jr = 22   |a(zeta_j0)| = 0.690 rho
+   eps = +1   s_* = 1.742734862211e-08   j0 = 9   jr = 22   |a(zeta_j0)| = 0.395 rho
+   eps = -1   s_* = 2.438662672344e-08   j0 = 9   jr = 23   |a(zeta_j0)| = 0.553 rho
+   eps = +1   s_* = 1.396986513253e-08   j0 = 9   jr = 23   |a(zeta_j0)| = 0.317 rho
+   eps = +1   s_* = 2.268371518581e-08   j0 = 9   jr = 24   |a(zeta_j0)| = 0.514 rho
+   eps = -1   s_* = 1.287898772512e-08   j0 = 9   jr = 25   |a(zeta_j0)| = 0.292 rho
+beta = 0.41, kappa = 2.0, lambda_u = 2.835577: 25 homoclinic orbits
+   eps = -1   s_* = 1.065166186163e-08   j0 = 10   jr = 24   |a(zeta_j0)| = 0.358 rho
+   eps = +1   s_* = 1.793651522897e-08   j0 = 10   jr = 24   |a(zeta_j0)| = 0.603 rho
+   eps = -1   s_* = 2.379004595236e-08   j0 = 9   jr = 24   |a(zeta_j0)| = 0.282 rho
+   eps = +1   s_* = 1.412779861684e-08   j0 = 10   jr = 25   |a(zeta_j0)| = 0.475 rho
+   eps = +1   s_* = 2.029192416011e-08   j0 = 10   jr = 26   |a(zeta_j0)| = 0.682 rho
+   eps = -1   s_* = 1.205042948798e-08   j0 = 10   jr = 27   |a(zeta_j0)| = 0.405 rho
+beta = 0.42, kappa = 2.0, lambda_u = 2.610642: 49 homoclinic orbits
+   eps = -1   s_* = 1.589435564162e-08   j0 = 11   jr = 26   |a(zeta_j0)| = 0.610 rho
+   eps = +1   s_* = 2.568127832503e-08   j0 = 10   jr = 25   |a(zeta_j0)| = 0.378 rho
+   eps = -1   s_* = 1.222127866820e-08   j0 = 11   jr = 27   |a(zeta_j0)| = 0.469 rho
+   eps = +1   s_* = 1.974651122618e-08   j0 = 10   jr = 26   |a(zeta_j0)| = 0.290 rho
+   eps = -1   s_* = 1.741097749548e-08   j0 = 11   jr = 29   |a(zeta_j0)| = 0.669 rho
+   eps = +1   s_* = 1.217307566852e-08   j0 = 11   jr = 29   |a(zeta_j0)| = 0.467 rho
+beta = 0.44, kappa = 1.8, lambda_u = 3.449224: 14 homoclinic orbits
+   eps = -1   s_* = 1.342361821382e-08   j0 = 8   jr = 20   |a(zeta_j0)| = 0.269 rho
+   eps = +1   s_* = 2.493046890090e-08   j0 = 8   jr = 20   |a(zeta_j0)| = 0.499 rho
+   eps = -1   s_* = 1.123084374293e-08   j0 = 8   jr = 21   |a(zeta_j0)| = 0.225 rho
+   eps = +1   s_* = 2.085802603938e-08   j0 = 8   jr = 21   |a(zeta_j0)| = 0.418 rho
+   eps = +1   s_* = 2.203657684024e-08   j0 = 8   jr = 24   |a(zeta_j0)| = 0.441 rho
+   eps = -1   s_* = 1.235926641877e-08   j0 = 8   jr = 26   |a(zeta_j0)| = 0.248 rho
+beta = 0.44, kappa = 2.0, lambda_u = 2.107127: 128 homoclinic orbits
+   eps = -1   s_* = 1.171612109914e-08   j0 = 14   jr = 33   |a(zeta_j0)| = 0.399 rho
+   eps = -1   s_* = 1.614432408959e-08   j0 = 14   jr = 33   |a(zeta_j0)| = 0.549 rho
+   eps = +1   s_* = 1.112178931950e-08   j0 = 14   jr = 33   |a(zeta_j0)| = 0.378 rho
+   eps = +1   s_* = 1.700706575363e-08   j0 = 14   jr = 33   |a(zeta_j0)| = 0.578 rho
+   eps = -1   s_* = 2.025276500905e-08   j0 = 14   jr = 39   |a(zeta_j0)| = 0.689 rho
+   eps = -1   s_* = 1.757152543700e-08   j0 = 14   jr = 40   |a(zeta_j0)| = 0.598 rho

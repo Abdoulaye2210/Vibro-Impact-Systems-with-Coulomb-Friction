@@ -1,0 +1,23 @@
+three periods forward and back: 5 states, error 4.6e-14
+points [2171472, 2564994, 1270836, 1373104] 9 s
+(a) red    95680 pixels: within 5 pixels of the recomputed manifold 99.986%, farthest 7.3; 1554395 recomputed points in the frame, farthest from a drawn pixel 0.7 (pixel 0.00019)
+(a) blue   83334 pixels: within 5 pixels of the recomputed manifold 99.987%, farthest 6.5; 1540800 recomputed points in the frame, farthest from a drawn pixel 0.7 (pixel 0.00019)
+(b) red    20826 pixels: within 5 pixels of the recomputed manifold 100.000%, farthest 4.8; 924930 recomputed points in the frame, farthest from a drawn pixel 0.7 (pixel 0.00082)
+(b) blue   20648 pixels: within 5 pixels of the recomputed manifold 100.000%, farthest 4.9; 937060 recomputed points in the frame, farthest from a drawn pixel 0.7 (pixel 0.00082)
+(c) red    88853 pixels: within 5 pixels of the recomputed manifold 100.000%, farthest 3.1; 2171203 recomputed points in the frame, farthest from a drawn pixel 0.7 (pixel 0.00165)
+(c) blue   58387 pixels: within 5 pixels of the recomputed manifold 99.981%, farthest 8.1; 2276681 recomputed points in the frame, farthest from a drawn pixel 6.0 (pixel 0.00165)
+(d) red    11453 pixels: within 5 pixels of the recomputed manifold 99.991%, farthest 5.8; 1179969 recomputed points in the frame, farthest from a drawn pixel 0.7 (pixel 0.00165)
+(d) blue    3151 pixels: within 5 pixels of the recomputed manifold 99.968%, farthest 5.4; 1087249 recomputed points in the frame, farthest from a drawn pixel 0.7 (pixel 0.00165)
+(d) green  99671 pixels: within 5 pixels of the recomputed manifold 100.000%, farthest 4.2; 2276681 recomputed points in the frame, farthest from a drawn pixel 0.8 (pixel 0.00165)
+(a) green orbit, first zero in period 16; distances to S1: [0.085 0.023 0.009 0.045 0.145 0.406 0.415 0.192 0.067 0.017 0.018 0.073
+ 0.216 0.453 0.405 0.169 0.627]
+    circles 7, off the orbit by at most 0.01336; which states are drawn [0, 1, 2, 10, 11]
+    in the frame, in the order of time: [(0, 0.3794, 0.8524), (1, 0.3513, 0.7974), (2, 0.3349, 0.7741), (3, 0.3065, 0.7494), (8, 0.3165, 0.7139), (9, 0.3403, 0.7591), (10, 0.36, 0.7833), (11, 0.4016, 0.8191)]
+(a) #bf00bf orbit, first zero in period 14; distances to S1: [0.085 0.023 0.009 0.046 0.146 0.41  0.408 0.201 0.103 0.128 0.308 0.535
+ 0.198 0.46  0.812]
+    circles 7, off the orbit by at most 0.02673; which states are drawn [2, 3, 8]
+    in the frame, in the order of time: [(0, 0.3793, 0.8524), (1, 0.3512, 0.7974), (2, 0.3348, 0.774), (3, 0.3061, 0.7491), (8, 0.2842, 0.6909), (9, 0.2475, 0.6913)]
+(d) star drawn at [(-0.6312, 0.6846)] caption [-0.6312  0.6809]
+    distance of the star to W^u(S2) 0.00000, to W^s(S1) 0.00002
+    distance of the star to W^u(S1) 0.39057, to W^s(S2) 0.22897
+26 s

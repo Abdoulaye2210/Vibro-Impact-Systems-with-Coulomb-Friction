@@ -1,0 +1,17 @@
+audit integrator: shares [28.62  35.668 35.712] %, farthest from an attractor 2e-14, 167 s
+data of the figure: shares [28.681 35.688 35.63 ] %, farthest from an attractor 6e-14; differs from the audit at 5.09 % of the states
+states moved by 1e-15: 4.61 % of 40,000 change their attractor
+states moved by 1e-12: 9.06 % of 40,000 change their attractor
+states moved by 1e-09: 15.79 % of 40,000 change their attractor
+states moved by 1e-06: 27.66 % of 40,000 change their attractor
+share of the states with a neighbor of another color: 94.9 %
+261 s
+--- Figure 36 (e), (f): F = 50
+state of the figure after 1,000 periods [ 0.89500553 -0.93747538] ; audit integrator from rest at the center: [0.59486782 6.17095887]
+(e) curve: vertices 273, farthest from the recomputed motion 0.00 pt
+    impacts 19 (right 13, left 6), reversals 17, rests -1
+    triangles: 19 drawn, largest distance to an event 0.0000, largest distance of an event to a mark 0.0000
+    dots: 17 drawn, largest distance to an event 0.0005, largest distance of an event to a mark 0.0005
+(f) trajectory: vertices 33, farthest 2.03 pt (99% 1.97)
+    recurrence: smallest distance of a state to one of the next 399, over 6,000 periods: 1.3e-03; the last state repeats within 400 periods: False
+    mean logarithm of the growth of a small horizontal separation over one period: 7.771 (median 7.846)

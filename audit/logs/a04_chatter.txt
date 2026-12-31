@@ -1,0 +1,22 @@
+accumulation 0.961641, force there 0.5722 next release [[ 1.98231317  6.          1.          0.        ]
+ [ 5.68384524  3.         -0.87795031  0.        ]]
+first impact at -0.93775302 speeds ['0.320078', '0.22719', '0.147995', '0.0898182'] ... w_36 = 1.70186e-13  t_36 = 0.961641812563
+ratios from 0.7098 to 0.420835  first ones ['0.7098', '0.6514', '0.6069', '0.5582']  relative difference to the factor at the later impact: ['0.0945', '0.00645', '-0.00771', '-0.0064', '0.000257', '4.59e-8', '6.06e-10', '2.55e-10', '2.51e-13']  largest from the second ratio on 0.00771  last ten 6.06e-10
+(a) curve off by 0.00, 0.17 pt
+    dashed lines at [('red', 0.9616), ('green', 1.9823)] expected 0.9616 1.982313
+labels of the speed axis [('10', 208.3, 22.4), ('0', 215.0, 19.7), ('10', 204.3, 52.8), ('−4', 212.7, 50.1), ('10', 204.3, 83.3), ('−8', 212.7, 80.7), ('10', 201.3, 113.8), ('−12', 211.4, 111.1), ('w', 188.7, 74.7), ('n', 191.1, 68.8)]
+long ticks [ 21.64  52.11  82.58 113.06] short ticks 0
+(b) circles drawn: 36 n from 1.00 to 36.00 frame ends at n = 37.50
+    largest error of log10 w_n: 6.4407674345901e-05  of n: 0.00011311479533304691
+    red line: n from 1.00 to 36.00 log10 at the vertices minus product of the factors (each at the later impact), largest 0.0001  last value of the product -12.8104, of w_36 -12.7691
+(c) area of the set 0.05580  touches the frame: False False False
+    outline: points tested 100 not on the edge of the set within 1.5%: 0
+    dot red      (0.9050, 0.1200) in the set: True, 11.4 pt from the edge; its curve in (d) off by 0.00, 0.12 pt
+    dot green    (0.9250, 0.2000) in the set: True, 14.3 pt from the edge; its curve in (d) off by 0.00, 0.10 pt
+    dot #bf00bf  (0.9500, 0.3000) in the set: True, 4.5 pt from the edge; its curve in (d) off by 0.00, 0.15 pt
+    dot teal     (0.9750, 0.3100) in the set: True, 4.9 pt from the edge; its curve in (d) off by 0.00, 0.18 pt
+    dot olive    (0.9850, 0.0500) in the set: True, 38.4 pt from the edge; its curve in (d) off by 0.00, 0.14 pt
+    dot #8c564b  (0.9400, -0.1400) in the set: True, 4.0 pt from the edge; its curve in (d) off by 0.00, 0.11 pt
+    dot #e377c2  (0.9650, -0.1900) in the set: True, 8.5 pt from the edge; its curve in (d) off by 0.00, 0.16 pt
+    dot blue     (0.9900, -0.2700) in the set: True, 7.3 pt from the edge; its curve in (d) off by 0.00, 0.19 pt
+    states at 2 pi, spread [8.8817842e-16 0.0000000e+00]

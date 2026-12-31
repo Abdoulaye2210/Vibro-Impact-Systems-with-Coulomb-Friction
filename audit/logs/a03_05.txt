@@ -1,0 +1,42 @@
+--- Figure 3
+ticks on the time axis, in units of 2 pi: [0.0, 1.1593, 1.9823, 3.1416, 4.3009, 5.1239, 6.2832] expected [0.     1.1593 1.9823 3.1416 4.3009 5.1239 6.2832]
+ticks on the force axis: [ 1.   0.4  0.  -0.4 -1. ]
+  blue line over phase 0.0000..1.1592, |c| between 0.400 and 1.000, off the cosine by 0.00, 0.03 pt
+  blue line over phase 1.9823..4.3008, |c| between 0.400 and 1.000, off the cosine by 0.00, 0.03 pt
+  blue line over phase 5.1239..6.2832, |c| between 0.400 and 1.000, off the cosine by 0.00, 0.03 pt
+  horizontal line at -0.0 over [0.    6.283]
+  black line over phase 1.1624..1.9792, |c| between 0.000 and 0.397, off the cosine by 0.00, 0.10 pt
+  black line over phase 4.3040..5.1208, |c| between 0.000 and 0.397, off the cosine by 0.00, 0.10 pt
+  dashed lines at [('red', 0.4), ('red', -0.4)]  circles at [(np.float64(1.1593), np.float64(0.4)), (np.float64(1.9823), np.float64(-0.4)), (np.float64(4.3009), np.float64(-0.4)), (np.float64(5.1239), np.float64(0.4))]  dotted verticals at [1.1593, 1.9823, 4.3009, 5.1239]
+--- Figure 5
+ frame 0 time axis ends at 12.0 one unit is 1.0
+  from (0, 1.5) curve off by 0.00, 0.08 pt
+     t=0.6483 right    x=1.0000 v=1.5728
+     t=2.5449 left     x=-1.0000 v=-0.8372
+     t=3.4491 rev      x=-0.6167 v=0.0000
+     t=4.2832 rest     x=-0.6340 v=0.0000
+     t=5.5267 release  x=-0.6340 v=0.0000
+     t=7.8454 rest     x=-0.4387 v=0.0000
+     t=8.6683 release  x=-0.4387 v=0.0000
+     t=10.9870 rest     x=-0.6340 v=0.0000
+     t=11.8099 release  x=-0.6340 v=0.0000
+     t=12.0000 end      x=-0.6336 v=0.0063
+  thick segments: [('green', [(np.float64(4.283), np.float64(5.527), np.float64(-0.634))]), ('green', [(np.float64(7.845), np.float64(8.668), np.float64(-0.439))]), ('green', [(np.float64(10.987), np.float64(11.81), np.float64(-0.634))])]
+  marks: [('red', (np.float64(0.648), np.float64(1.0))), ('red', (np.float64(2.545), np.float64(-1.0))), ('green', (np.float64(3.449), np.float64(-0.617)))]
+ frame 1 time axis ends at 1.0 one unit is 6.2832
+  from (-0.95, 0.95) curve off by 0.00, 0.06 pt
+     t=1.4102 right    x=1.0000 v=1.5705
+     t=2.7322 left     x=-1.0000 v=-1.7486
+     t=3.8832 rev      x=-0.0181 v=0.0000
+     t=4.8345 rest     x=-0.0971 v=0.0000
+     t=5.0522 release  x=-0.0971 v=0.0000
+     t=6.2832 end      x=0.1926 v=0.6390
+  from (-0.95, 1.0) curve off by 0.00, 0.07 pt
+     t=1.3668 right    x=1.0000 v=1.6284
+     t=2.6690 left     x=-1.0000 v=-1.7364
+     t=3.8025 rev      x=-0.0291 v=0.0000
+     t=4.9053 rest     x=-0.1509 v=0.0000
+     t=5.0522 release  x=-0.1509 v=0.0000
+     t=6.2832 end      x=0.1387 v=0.6390
+  thick segments: [('blue', [(np.float64(4.834), np.float64(5.052), np.float64(-0.097))]), ('red', [(np.float64(4.905), np.float64(5.052), np.float64(-0.151))])]
+  marks: []

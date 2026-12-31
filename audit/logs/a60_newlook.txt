@@ -1,0 +1,204 @@
+===== bifurcation
+  (a)  old: 6 curves, 78 vertices, off by at most 0.05 pt; 4 marks, 0.00 pt  new: 6 curves, 79 vertices, off by at most 0.05 pt; 4 marks, 0.00 pt
+  (b)  old: 6 curves, 63 vertices, off by at most 0.05 pt; 3 marks, 0.00 pt  new: 6 curves, 65 vertices, off by at most 0.15 pt; 3 marks, 0.00 pt
+===== branchA
+  (a)  old: 3 curves, 33 vertices, off by at most 0.05 pt; 10 marks, 0.00 pt  new: 2 curves, 69 vertices, off by at most 0.06 pt; 0 marks
+  (b)  old: 7 curves, 37 vertices, off by at most 0.05 pt; 10 marks, 0.00 pt  new: 4 curves, 69 vertices, off by at most 0.14 pt; 0 marks
+===== chatter
+  (a)  old: 3 curves, 115 vertices, off by at most 0.05 pt; 0 marks  new: 3 curves, 114 vertices, off by at most 0.05 pt; 0 marks
+  (b)  old: 1 curves, 36 vertices, off by at most 0.00 pt; 36 marks, 0.00 pt  new: 2 curves, 72 vertices, off by at most 0.00 pt; 0 marks
+  (c)  old: 2 curves, 705 vertices, off by at most 0.00 pt; 8 marks, 0.00 pt  new: 2 curves, 705 vertices, off by at most 0.00 pt; 8 marks, 0.00 pt
+  (d)  old: 9 curves, 739 vertices, off by at most 0.06 pt; 0 marks  new: 10 curves, 772 vertices, off by at most 0.12 pt; 0 marks
+===== coexist
+  (a)  old: 4 curves, 229 vertices, off by at most 0.05 pt; 12 marks, 0.00 pt  new: 4 curves, 236 vertices, off by at most 0.16 pt; 12 marks, 0.71 pt
+  (b)  old: 8 curves, 100 vertices, off by at most 0.08 pt; 1 marks, 0.00 pt  new: 7 curves, 98 vertices, off by at most 0.05 pt; 15 marks, 1.65 pt
+  (c)  old: 4 curves, 219 vertices, off by at most 0.05 pt; 12 marks, 0.00 pt  new: 4 curves, 219 vertices, off by at most 0.05 pt; 12 marks, 0.71 pt
+  (d)  old: 8 curves, 109 vertices, off by at most 0.06 pt; 1 marks, 0.00 pt  new: 7 curves, 109 vertices, off by at most 0.06 pt; 16 marks, 1.65 pt
+===== count
+  (-)  old: 3 curves, 264 vertices, off by at most 0.05 pt; 264 marks, 0.05 pt  new: 0 curves, 0 vertices, off by at most 0.00 pt; 0 marks
+          new curve with 70 vertices, color (140, 140, 140), width 1.4: 27 of 68 vertices off, largest distance 4.97 pt x 0.65 to 5, y 2 to 37
+          new curve with 10 vertices, color (0, 114, 189), width 1.8: 3 of 10 vertices off, largest distance 1.71 pt x 0.65 to 5, y 1.073e-05 to 4
+          new curve with 76 vertices, color (217, 83, 25), width 1.6: 29 of 76 vertices off, largest distance 4.48 pt x 0.65 to 5, y 1.073e-05 to 5
+===== display
+  (a)  old: 4 curves, 8 vertices, off by at most 0.04 pt; 4 marks, 0.00 pt  new: 3 curves, 6 vertices, off by at most 0.00 pt; 4 marks, 0.00 pt
+       map: 4445760 pixels, the color goes with the old color in 99.826%, with that of the pixel or of a neighbor in 100.0000%   (#92c3e5 from #5ba3d9, #ffffff from #ffffff)
+  (b)  old: 3 curves, 157 vertices, off by at most 0.05 pt; 1 marks, 0.00 pt  new: 3 curves, 157 vertices, off by at most 0.05 pt; 1 marks, 0.00 pt
+  (c)  old: 4 curves, 199 vertices, off by at most 0.16 pt; 1 marks, 0.00 pt  new: 3 curves, 196 vertices, off by at most 0.06 pt; 1 marks, 0.00 pt
+===== fate
+  (a)  old: 4 curves, 11 vertices, off by at most 0.05 pt; 6 marks, 0.00 pt  new: 3 curves, 9 vertices, off by at most 0.00 pt; 6 marks, 0.00 pt
+       map: 1997952 pixels, the color goes with the old color in 99.519%, with that of the pixel or of a neighbor in 100.0000%   (#0072bd from #1f77b4, #5fa032 from #1f77b4, #d95319 from #d62728, #f6e3e6 from #ffffff)
+  (b)  old: 0 curves, 0 vertices, off by at most 0.00 pt; 1 marks, 0.00 pt  new: 0 curves, 0 vertices, off by at most 0.00 pt; 1 marks, 0.00 pt
+       points stored as a picture, old: 58546 pixels, 0.000% of them farther than 0.6 pt from the other graph, largest distance 0.21 pt
+       points stored as a picture, new: 65277 pixels, 0.000% of them farther than 0.6 pt from the other graph, largest distance 0.30 pt
+  (c)  old: 0 curves, 0 vertices, off by at most 0.00 pt; 1 marks, 0.00 pt  new: 0 curves, 0 vertices, off by at most 0.00 pt; 1 marks, 0.00 pt
+       points stored as a picture, old: 58910 pixels, 0.000% of them farther than 0.6 pt from the other graph, largest distance 0.21 pt
+       points stored as a picture, new: 66398 pixels, 0.000% of them farther than 0.6 pt from the other graph, largest distance 0.30 pt
+  (d)  old: 8 curves, 229 vertices, off by at most 0.05 pt; 1 marks, 0.00 pt  new: 8 curves, 228 vertices, off by at most 0.05 pt; 1 marks, 0.00 pt
+  (e)  old: 3 curves, 238 vertices, off by at most 0.16 pt; 1 marks, 0.00 pt  new: 3 curves, 238 vertices, off by at most 0.16 pt; 1 marks, 0.00 pt
+  (f)  old: 3 curves, 231 vertices, off by at most 0.05 pt; 1 marks, 0.00 pt  new: 3 curves, 231 vertices, off by at most 0.05 pt; 1 marks, 0.00 pt
+===== firstzero
+  (a)  old: 1 curves, 5 vertices, off by at most 0.00 pt; 0 marks  new: 1 curves, 5 vertices, off by at most 0.00 pt; 0 marks
+       map: 3847168 pixels, the color goes with the old color in 99.583%, with that of the pixel or of a neighbor in 100.0000%   (#0072bd from none, #bc1636 from #d53e4f, #d8432f from #f46d43, #e86c38 from #fdae61, #f0954a from #fee08b, #f6b765 from #e6f598, #f9d287 from #abdda4, #fbe6b4 from #66c2a5, #fbf3dc from #3288bd)
+  (b)  old: 0 curves, 0 vertices, off by at most 0.00 pt; 4 marks, 41.49 pt  new: 0 curves, 0 vertices, off by at most 0.00 pt; 2 marks, 0.00 pt
+       map: 2543200 pixels, the color goes with the old color in 98.941%, with that of the pixel or of a neighbor in 100.0000%   (#0072bd from none, #bc1636 from #d53e4f, #d8432f from #f46d43, #e86c38 from #fdae61, #f0954a from #fee08b, #f6b765 from #e6f598, #f9d287 from #abdda4, #fbe6b4 from #66c2a5, #fbf3dc from #3288bd)
+          old mark with 33 vertices, colors (0, 0, 0) (31, 119, 180): 40.05 pt at (0.1003, 0.5419)
+          old mark with 5 vertices, colors (0, 0, 0) (44, 160, 44): 41.49 pt at (0.5592, 1.067)
+===== forcing
+  (a)  old: 6 curves, 88 vertices, off by at most 0.06 pt; 6 marks, 0.00 pt  new: 6 curves, 89 vertices, off by at most 0.06 pt; 6 marks, 0.00 pt
+  (b)  old: 0 curves, 0 vertices, off by at most 0.00 pt; 3 marks, 0.00 pt  new: 0 curves, 0 vertices, off by at most 0.00 pt; 3 marks, 0.00 pt
+       map: 1905568 pixels, the color goes with the old color in 81.277%, with that of the pixel or of a neighbor in 100.0000%   (#0072bd from #1f77b4, #f4b183 from #e66a5c, #f9de98 from #edb120)
+  (c)  old: 7 curves, 296 vertices, off by at most 0.09 pt; 0 marks  new: 7 curves, 307 vertices, off by at most 0.06 pt; 0 marks
+===== forcing_windows
+  (-)  old: 9 curves, 87 vertices, off by at most 0.03 pt; 4 marks, 0.00 pt  new: 5 curves, 81 vertices, off by at most 0.05 pt; 0 marks
+===== four_motions
+  (-)  old: 8 curves, 280 vertices, off by at most 0.06 pt; 0 marks  new: 6 curves, 276 vertices, off by at most 0.06 pt; 0 marks
+===== gallery1
+  (a)  old: 4 curves, 338 vertices, off by at most 0.12 pt; 16 marks, 0.00 pt  new: 4 curves, 345 vertices, off by at most 0.16 pt; 16 marks, 0.79 pt
+  (b)  old: 4 curves, 406 vertices, off by at most 0.12 pt; 24 marks, 0.00 pt  new: 4 curves, 410 vertices, off by at most 0.06 pt; 24 marks, 0.79 pt
+  (c)  old: 4 curves, 452 vertices, off by at most 0.12 pt; 32 marks, 0.00 pt  new: 4 curves, 456 vertices, off by at most 0.06 pt; 32 marks, 0.79 pt
+===== gallery2
+  (a)  old: 3 curves, 206 vertices, off by at most 0.06 pt; 20 marks, 0.00 pt  new: 3 curves, 207 vertices, off by at most 0.05 pt; 20 marks, 0.49 pt
+  (b)  old: 10 curves, 135 vertices, off by at most 0.05 pt; 1 marks, 0.00 pt  new: 9 curves, 134 vertices, off by at most 0.05 pt; 5 marks, 0.80 pt
+  (c)  old: 3 curves, 159 vertices, off by at most 0.05 pt; 14 marks, 0.00 pt  new: 3 curves, 165 vertices, off by at most 0.16 pt; 14 marks, 0.49 pt
+  (d)  old: 12 curves, 189 vertices, off by at most 0.05 pt; 1 marks, 0.00 pt  new: 11 curves, 189 vertices, off by at most 0.05 pt; 5 marks, 0.55 pt
+  (e)  old: 3 curves, 277 vertices, off by at most 0.05 pt; 36 marks, 0.00 pt  new: 3 curves, 282 vertices, off by at most 0.06 pt; 36 marks, 0.25 pt
+  (f)  old: 22 curves, 365 vertices, off by at most 0.05 pt; 2 marks, 0.62 pt  new: 22 curves, 379 vertices, off by at most 0.05 pt; 1 marks, 0.00 pt
+===== gkr
+  (a)  old: 4 curves, 47 vertices, off by at most 0.06 pt; 25 marks, 0.00 pt  new: 6 curves, 71 vertices, off by at most 0.06 pt; 1 marks, 0.00 pt
+  (b)  old: 1 curves, 36 vertices, off by at most 0.05 pt; 3 marks, 0.00 pt  new: 1 curves, 38 vertices, off by at most 0.06 pt; 3 marks, 0.00 pt
+===== homoclinic
+  (a)  old: 30 curves, 727 vertices, off by at most 0.16 pt; 13 marks, 0.00 pt  new: 30 curves, 726 vertices, off by at most 0.05 pt; 0 marks
+  (b)  old: 2 curves, 38 vertices, off by at most 0.00 pt; 40 marks, 0.00 pt  new: 3 curves, 78 vertices, off by at most 0.00 pt; 0 marks
+===== island
+  (a)  old: 0 curves, 0 vertices, off by at most 0.00 pt; 1 marks, 0.00 pt  new: 0 curves, 0 vertices, off by at most 0.00 pt; 1 marks, 0.00 pt
+       points stored as a picture, old: 390428 pixels, 0.000% of them farther than 0.6 pt from the other graph, largest distance 0.34 pt
+       points stored as a picture, new: 388555 pixels, 0.000% of them farther than 0.6 pt from the other graph, largest distance 0.20 pt
+  (b)  old: 2 curves, 62 vertices, off by at most 0.05 pt; 30 marks, 0.05 pt  new: 401 curves, 832 vertices, off by at most 0.05 pt; 0 marks
+  (c)  old: 7 curves, 179 vertices, off by at most 0.05 pt; 3 marks, 0.00 pt  new: 7 curves, 178 vertices, off by at most 0.05 pt; 3 marks, 0.00 pt
+===== manifolds
+  (a)  old: 0 curves, 0 vertices, off by at most 0.00 pt; 15 marks, 0.00 pt  new: 0 curves, 0 vertices, off by at most 0.00 pt; 15 marks, 0.00 pt
+       points stored as a picture, old: 190052 pixels, 0.000% of them farther than 0.6 pt from the other graph, largest distance 0.19 pt
+       points stored as a picture, new: 217167 pixels, 0.000% of them farther than 0.6 pt from the other graph, largest distance 0.26 pt
+  (b)  old: 2 curves, 7290 vertices, off by at most 0.00 pt; 22 marks, 0.00 pt  new: 2 curves, 7290 vertices, off by at most 0.00 pt; 22 marks, 0.00 pt
+       points stored as a picture, old: 41888 pixels, 0.000% of them farther than 0.6 pt from the other graph, largest distance 0.16 pt
+       points stored as a picture, new: 44984 pixels, 0.000% of them farther than 0.6 pt from the other graph, largest distance 0.25 pt
+  (c)  old: 2 curves, 7290 vertices, off by at most 0.00 pt; 2 marks, 0.00 pt  new: 2 curves, 7290 vertices, off by at most 0.00 pt; 2 marks, 0.00 pt
+       points stored as a picture, old: 156038 pixels, 0.000% of them farther than 0.6 pt from the other graph, largest distance 0.17 pt
+       points stored as a picture, new: 174826 pixels, 0.000% of them farther than 0.6 pt from the other graph, largest distance 0.28 pt
+  (d)  old: 2 curves, 7290 vertices, off by at most 0.00 pt; 3 marks, 0.02 pt  new: 2 curves, 7290 vertices, off by at most 0.00 pt; 3 marks, 0.02 pt
+       points stored as a picture, old: 116531 pixels, 0.000% of them farther than 0.6 pt from the other graph, largest distance 0.17 pt
+       points stored as a picture, new: 138396 pixels, 0.000% of them farther than 0.6 pt from the other graph, largest distance 0.25 pt
+===== multipliers
+  (a)  old: 5 curves, 79 vertices, off by at most 0.06 pt; 2 marks, 0.00 pt  new: 5 curves, 83 vertices, off by at most 0.06 pt; 2 marks, 0.00 pt
+  (b)  old: 5 curves, 86 vertices, off by at most 0.09 pt; 0 marks  new: 5 curves, 89 vertices, off by at most 0.07 pt; 0 marks
+===== nearA
+  (a)  old: 3 curves, 197 vertices, off by at most 0.05 pt; 0 marks  new: 3 curves, 229 vertices, off by at most 0.16 pt; 0 marks
+  (b)  old: 0 curves, 0 vertices, off by at most 0.00 pt; 1 marks, 0.00 pt  new: 0 curves, 0 vertices, off by at most 0.00 pt; 1 marks, 0.00 pt
+  (c)  old: 3 curves, 208 vertices, off by at most 0.06 pt; 0 marks  new: 3 curves, 223 vertices, off by at most 0.16 pt; 0 marks
+  (d)  old: 0 curves, 0 vertices, off by at most 0.00 pt; 1 marks, 0.00 pt  new: 0 curves, 0 vertices, off by at most 0.00 pt; 1 marks, 0.00 pt
+       points stored as a picture, old: 3598 pixels, 0.000% of them farther than 0.6 pt from the other graph, largest distance 0.09 pt
+       points stored as a picture, new: 4335 pixels, 0.000% of them farther than 0.6 pt from the other graph, largest distance 0.21 pt
+  (e)  old: 3 curves, 209 vertices, off by at most 0.10 pt; 0 marks  new: 3 curves, 217 vertices, off by at most 0.16 pt; 0 marks
+  (f)  old: 0 curves, 0 vertices, off by at most 0.00 pt; 1 marks, 0.00 pt  new: 0 curves, 0 vertices, off by at most 0.00 pt; 1 marks, 0.00 pt
+       points stored as a picture, old: 9355 pixels, 0.000% of them farther than 0.6 pt from the other graph, largest distance 0.10 pt
+       points stored as a picture, new: 11612 pixels, 0.000% of them farther than 0.6 pt from the other graph, largest distance 0.25 pt
+  (g)  old: 8 curves, 215 vertices, off by at most 0.08 pt; 0 marks  new: 7 curves, 217 vertices, off by at most 0.14 pt; 0 marks
+  (h)  old: 3 curves, 6 vertices, off by at most 0.05 pt; 101 marks, 0.00 pt  new: 2 curves, 4 vertices, off by at most 0.00 pt; 101 marks, 0.00 pt
+       points stored as a picture, old: 4409 pixels, 0.000% of them farther than 0.6 pt from the other graph, largest distance 0.08 pt
+       points stored as a picture, new: 5607 pixels, 0.000% of them farther than 0.6 pt from the other graph, largest distance 0.22 pt
+===== orbitA
+  (a)  old: 4 curves, 115 vertices, off by at most 0.15 pt; 2 marks, 0.00 pt  new: 4 curves, 116 vertices, off by at most 0.06 pt; 3 marks, 0.89 pt
+  (b)  old: 6 curves, 64 vertices, off by at most 0.08 pt; 5 marks, 0.00 pt  new: 5 curves, 64 vertices, off by at most 0.06 pt; 8 marks, 0.75 pt
+===== overview
+  (a)  old: 4 curves, 8 vertices, off by at most 0.04 pt; 2 marks, 0.00 pt  new: 1 curves, 2 vertices, off by at most 0.00 pt; 2 marks, 0.00 pt
+       points stored as a picture, old: 18596 pixels, 0.000% of them farther than 0.6 pt from the other graph, largest distance 0.09 pt
+       points stored as a picture, new: 21938 pixels, 0.000% of them farther than 0.6 pt from the other graph, largest distance 0.26 pt
+  (b)  old: 3 curves, 194 vertices, off by at most 0.05 pt; 7 marks, 0.04 pt  new: 3 curves, 193 vertices, off by at most 0.07 pt; 0 marks
+  (c)  old: 7 curves, 188 vertices, off by at most 0.13 pt; 7 marks, 0.04 pt  new: 7 curves, 181 vertices, off by at most 0.06 pt; 0 marks
+  (d)  old: 3 curves, 198 vertices, off by at most 0.05 pt; 7 marks, 0.04 pt  new: 3 curves, 197 vertices, off by at most 0.06 pt; 0 marks
+===== phenomenon
+  (a)  old: 3 curves, 94 vertices, off by at most 0.05 pt; 0 marks  new: 3 curves, 97 vertices, off by at most 0.17 pt; 0 marks
+  (c)  old: 2 curves, 73 vertices, off by at most 0.05 pt; 3 marks, 0.00 pt  new: 2 curves, 71 vertices, off by at most 0.05 pt; 3 marks, 0.00 pt
+       points stored as a picture, old: 288854 pixels, 0.000% of them farther than 0.6 pt from the other graph, largest distance 0.18 pt
+       points stored as a picture, new: 281996 pixels, 0.000% of them farther than 0.6 pt from the other graph, largest distance 0.25 pt
+  (b)  old: 3 curves, 144 vertices, off by at most 0.05 pt; 0 marks  new: 3 curves, 148 vertices, off by at most 0.16 pt; 1 marks, 0.03 pt
+===== plane
+  (a)  old: 7 curves, 155 vertices, off by at most 0.05 pt; 1 marks, 0.04 pt  new: 7 curves, 155 vertices, off by at most 0.05 pt; 1 marks, 0.04 pt
+  (b)  old: 4 curves, 61 vertices, off by at most 0.05 pt; 1 marks, 0.00 pt  new: 4 curves, 62 vertices, off by at most 0.05 pt; 1 marks, 0.00 pt
+===== regimemap
+  (a)  old: 0 curves, 0 vertices, off by at most 0.00 pt; 0 marks  new: 0 curves, 0 vertices, off by at most 0.00 pt; 0 marks
+       map: 2083840 pixels, the color goes with the old color in 99.760%, with that of the pixel or of a neighbor in 100.0000%   (#92c3e5 from #5ba3d9, #c41e3a from #000000, #e1edd0 from #ffffff, #f4b183 from #e66a5c)
+  (b)  old: 0 curves, 0 vertices, off by at most 0.00 pt; 0 marks  new: 0 curves, 0 vertices, off by at most 0.00 pt; 0 marks
+       map: 1745920 pixels, the color goes with the old color in 99.688%, with that of the pixel or of a neighbor in 100.0000%   (none from none, #0072bd from #3288bd, #469fcb from #66c2a5, #93cdb0 from #abdda4, #d5e4a8 from #e6f598, #d8432f from #d53e4f, #ec8140 from #f46d43, #f6b765 from #fdae61, #f8dd93 from #fee08b)
+===== regimes
+  (a)  old: 3 curves, 41 vertices, off by at most 0.06 pt; 3 marks, 0.00 pt  new: 3 curves, 42 vertices, off by at most 0.04 pt; 3 marks, 0.85 pt
+  (-)  old: 2 curves, 482 vertices, off by at most 0.00 pt; 0 marks  new: 2 curves, 482 vertices, off by at most 0.00 pt; 0 marks
+  (b)  old: 3 curves, 49 vertices, off by at most 0.08 pt; 4 marks, 0.00 pt  new: 3 curves, 49 vertices, off by at most 0.05 pt; 4 marks, 0.85 pt
+  (-)  old: 2 curves, 482 vertices, off by at most 0.00 pt; 0 marks  new: 2 curves, 482 vertices, off by at most 0.00 pt; 0 marks
+  (c)  old: 4 curves, 41 vertices, off by at most 0.05 pt; 2 marks, 0.00 pt  new: 4 curves, 43 vertices, off by at most 0.14 pt; 2 marks, 0.85 pt
+  (-)  old: 2 curves, 13 vertices, off by at most 0.04 pt; 0 marks  new: 2 curves, 13 vertices, off by at most 0.03 pt; 0 marks
+  (d)  old: 4 curves, 33 vertices, off by at most 0.05 pt; 1 marks, 0.00 pt  new: 4 curves, 33 vertices, off by at most 0.05 pt; 1 marks, 0.85 pt
+  (-)  old: 1 curves, 5 vertices, off by at most 0.00 pt; 1 marks, 0.00 pt  new: 1 curves, 5 vertices, off by at most 0.00 pt; 1 marks, 0.00 pt
+===== sali
+  (-)  old: 0 curves, 0 vertices, off by at most 0.00 pt; 1 marks, 0.00 pt  new: 0 curves, 0 vertices, off by at most 0.00 pt; 1 marks, 0.00 pt
+       map: 2795989 pixels, the color goes with the old color in 98.058%, with that of the pixel or of a neighbor in 100.0000%   (none from none, #0072bd from #3288bd, #469fcb from #66c2a5, #93cdb0 from #abdda4, #d5e4a8 from #e6f598, #d8432f from #d53e4f, #ec8140 from #f46d43, #f6b765 from #fdae61, #f8dd93 from #fee08b)
+===== solutions
+  (a)  old: 6 curves, 59 vertices, off by at most 0.05 pt; 3 marks, 0.00 pt  new: 6 curves, 59 vertices, off by at most 0.06 pt; 3 marks, 0.64 pt
+  (b)  old: 6 curves, 122 vertices, off by at most 0.05 pt; 0 marks  new: 6 curves, 122 vertices, off by at most 0.05 pt; 0 marks
+===== stick
+  (a)  old: 8 curves, 220 vertices, off by at most 0.09 pt; 0 marks  new: 8 curves, 227 vertices, off by at most 0.16 pt; 0 marks
+  (b)  old: 4 curves, 8 vertices, off by at most 0.01 pt; 4 marks, 0.00 pt  new: 3 curves, 6 vertices, off by at most 0.00 pt; 4 marks, 0.00 pt
+       points stored as a picture, old: 12874 pixels, 0.000% of them farther than 0.6 pt from the other graph, largest distance 0.17 pt
+       points stored as a picture, new: 14445 pixels, 0.000% of them farther than 0.6 pt from the other graph, largest distance 0.22 pt
+  (c)  old: 3 curves, 18 vertices, off by at most 0.00 pt; 6 marks, 0.00 pt  new: 3 curves, 18 vertices, off by at most 0.00 pt; 2 marks, 0.51 pt
+  (d)  old: 0 curves, 0 vertices, off by at most 0.00 pt; 0 marks  new: 1 curves, 192 vertices, off by at most 0.00 pt; 0 marks
+===== survival
+  (a)  old: 2 curves, 269 vertices, off by at most 0.08 pt; 4 marks, 0.00 pt  new: 2 curves, 277 vertices, off by at most 0.18 pt; 4 marks, 0.00 pt; 4 lines of reference only here
+  (b)  old: 0 curves, 0 vertices, off by at most 0.00 pt; 2 marks, 0.00 pt  new: 0 curves, 0 vertices, off by at most 0.00 pt; 2 marks, 0.00 pt
+       map: 1060048 pixels, the color goes with the old color in 99.923%, with that of the pixel or of a neighbor in 100.0000%   (#f3c44f from #5ba3d9, #ffffff from #ffffff)
+  (c)  old: 0 curves, 0 vertices, off by at most 0.00 pt; 2 marks, 0.00 pt  new: 0 curves, 0 vertices, off by at most 0.00 pt; 2 marks, 0.00 pt
+       map: 1060048 pixels, the color goes with the old color in 99.069%, with that of the pixel or of a neighbor in 99.9954%   (#7db53f from #5ba3d9, #ffffff from #ffffff)
+  (d)  old: 0 curves, 0 vertices, off by at most 0.00 pt; 4 marks, 27.07 pt  new: 0 curves, 0 vertices, off by at most 0.00 pt; 2 marks, 0.00 pt
+       map: 1060048 pixels, the color goes with the old color in 99.971%, with that of the pixel or of a neighbor in 100.0000%   (#2baf9b from #5ba3d9, #ffffff from #ffffff)
+          old mark with 33 vertices, colors (214, 39, 40) None: 24.40 pt at (0.1003, 0.5419)
+          old mark with 5 vertices, colors (214, 39, 40) None: 27.07 pt at (0.5592, 1.067)
+  (e)  old: 0 curves, 0 vertices, off by at most 0.00 pt; 4 marks, 27.07 pt  new: 0 curves, 0 vertices, off by at most 0.00 pt; 2 marks, 0.00 pt
+       map: 1060048 pixels, the color goes with the old color in 99.983%, with that of the pixel or of a neighbor in 99.9999%   (#0072bd from #5ba3d9, #ffffff from #ffffff)
+          old mark with 33 vertices, colors (214, 39, 40) None: 24.40 pt at (0.1003, 0.5419)
+          old mark with 5 vertices, colors (214, 39, 40) None: 27.07 pt at (0.5592, 1.067)
+===== threshold
+  (a)  old: 3 curves, 129 vertices, off by at most 0.05 pt; 8 marks, 0.00 pt  new: 3 curves, 134 vertices, off by at most 0.15 pt; 8 marks, 0.45 pt
+  (b)  old: 0 curves, 0 vertices, off by at most 0.00 pt; 1 marks, 0.00 pt  new: 0 curves, 0 vertices, off by at most 0.00 pt; 1 marks, 0.00 pt
+       points stored as a picture, old: 43765 pixels, 0.000% of them farther than 0.6 pt from the other graph, largest distance 0.26 pt
+       points stored as a picture, new: 41961 pixels, 0.000% of them farther than 0.6 pt from the other graph, largest distance 0.17 pt
+  (c)  old: 3 curves, 126 vertices, off by at most 0.05 pt; 8 marks, 0.00 pt  new: 3 curves, 126 vertices, off by at most 0.05 pt; 8 marks, 0.45 pt
+  (d)  old: 0 curves, 0 vertices, off by at most 0.00 pt; 1 marks, 0.00 pt  new: 0 curves, 0 vertices, off by at most 0.00 pt; 1 marks, 0.00 pt
+       points stored as a picture, old: 45901 pixels, 0.000% of them farther than 0.6 pt from the other graph, largest distance 0.22 pt
+       points stored as a picture, new: 42780 pixels, 0.000% of them farther than 0.6 pt from the other graph, largest distance 0.20 pt
+  (e)  old: 5 curves, 160 vertices, off by at most 0.07 pt; 3 marks, 0.00 pt  new: 4 curves, 163 vertices, off by at most 0.17 pt; 3 marks, 0.45 pt
+  (f)  old: 8 curves, 379 vertices, off by at most 0.11 pt; 0 marks  new: 5 curves, 366 vertices, off by at most 0.09 pt; 4 marks, 0.85 pt
+===== twist
+  (a)  old: 5 curves, 33 vertices, off by at most 0.05 pt; 0 marks  new: 2 curves, 27 vertices, off by at most 0.05 pt; 0 marks
+  (b)  old: 3 curves, 6 vertices, off by at most 0.04 pt; 1 marks, 0.00 pt  new: 2 curves, 4 vertices, off by at most 0.00 pt; 1 marks, 0.00 pt
+  (c)  old: 6 curves, 286 vertices, off by at most 0.02 pt; 31 marks, 0.00 pt  new: 6 curves, 285 vertices, off by at most 0.00 pt; 0 marks
+===== washboard
+  (a)  old: 3 curves, 120 vertices, off by at most 0.07 pt; 1 marks, 0.00 pt  new: 3 curves, 130 vertices, off by at most 0.16 pt; 1 marks, 0.00 pt
+  (b)  old: 4 curves, 29 vertices, off by at most 0.02 pt; 27 marks, 0.00 pt  new: 4 curves, 28 vertices, off by at most 0.00 pt; 0 marks
+  (c)  old: 2 curves, 87 vertices, off by at most 0.05 pt; 2 marks, 0.00 pt  new: 2 curves, 87 vertices, off by at most 0.05 pt; 2 marks, 0.00 pt
+       points stored as a picture, old: 283558 pixels, 0.000% of them farther than 0.6 pt from the other graph, largest distance 0.25 pt
+       points stored as a picture, new: 279531 pixels, 0.000% of them farther than 0.6 pt from the other graph, largest distance 0.49 pt
+===== weak
+  (a)  old: 0 curves, 0 vertices, off by at most 0.00 pt; 1 marks, 0.00 pt  new: 0 curves, 0 vertices, off by at most 0.00 pt; 1 marks, 0.00 pt
+       points stored as a picture, old: 23983 pixels, 0.000% of them farther than 0.6 pt from the other graph, largest distance 0.19 pt
+       points stored as a picture, new: 26333 pixels, 0.000% of them farther than 0.6 pt from the other graph, largest distance 0.23 pt
+       map: 3476872 pixels, the color goes with the old color in 99.532%, with that of the pixel or of a neighbor in 100.0000%   (#5fa032 from #2ca02c, #92c3e5 from #5ba3d9, #9a3db0 from #9467bd, #c41e3a from #17becf, #ffffff from #ffffff)
+  (b)  old: 0 curves, 0 vertices, off by at most 0.00 pt; 1 marks, 0.00 pt  new: 0 curves, 0 vertices, off by at most 0.00 pt; 1 marks, 0.00 pt
+       points stored as a picture, old: 23983 pixels, 0.000% of them farther than 0.6 pt from the other graph, largest distance 0.19 pt
+       points stored as a picture, new: 26333 pixels, 0.000% of them farther than 0.6 pt from the other graph, largest distance 0.23 pt
+       map: 3476872 pixels, the color goes with the old color in 99.519%, with that of the pixel or of a neighbor in 100.0000%   (#5fa032 from #2ca02c, #92c3e5 from #5ba3d9, #9a3db0 from #9467bd, #d95319 from #d62728, #edb120 from #ff7f0e, #ffffff from #ffffff)
+
+Summary, distances in points on the page (1 pt = 0.35 mm)
+  curves: 409 of the old graphs, off by at most 0.16; 779 of the new graphs, off by at most 0.18
+  marks: 959 of the old graphs, off by at most 0.62, and 6 without a counterpart; 490 of the new graphs, off by at most 1.65, and 0 without a counterpart
+  clouds of points: 3623743 pixels, 0 of them farther than 0.6 from the other graph, largest distance 0.49
+  maps: 32559333 pixels, 98.38% in the region of the same color, 99.9998% in it or next to its edge

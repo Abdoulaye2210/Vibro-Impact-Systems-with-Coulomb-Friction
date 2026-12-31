@@ -1,0 +1,46 @@
+A: impacts [1.09917291 0.99310603 3.51609044 1.28297608] residual 4e-15 state [0.10027989 0.54194331] trace -0.4602868346 rotation 0.286959765
+{'S1': [0.343526, 0.77532], 'S2': [-0.791448, 0.49792], 'A': [0.10028, 0.541943], "A'": [0.559163, 1.06697]}
+traces S1 3.375484 S2 1336.0452 closure under the audit integrator {'S1': '4e-16', 'S2': '1e-13', 'A': '2e-16', "A'": '5e-15'} smallest speeds {'S1': 0.3225, 'S2': 0.1414, 'A': 0.0891, "A'": 0.0891}
+--- Figure 9
+sliding family: velocity at t = 0 0.356563  positions from -0.887485 to -0.443397  swing 1.5559
+   red bar drawn from [-0.8875  0.3566] to [-0.4434  0.3566]
+   marks [('black', (np.float64(0.3435), np.float64(0.7753))), ('red', (np.float64(-0.7914), np.float64(0.4979)))]
+   black dots: farthest pixel from the attractor 5.6 pixels ; farthest attractor point from a black pixel 0.7
+   blue set: area drawn 0.004421, states without zero in 4,000 periods 0.004436, not in both 0.000056
+   green set: area drawn 0.004422, states without zero in 4,000 periods 0.004435, not in both 0.000058
+   (b) curve off by 0.00, 0.15 pt circles at t/T [-0.  1.  2.  3.  4.  5.  6.] error in x 0.0000 events {'right': 6, 'left': 6, 'rev': 0, 'rest': 0, 'wallrest': 0} rests from [] to []
+   (c) starts near [0.2446471  1.17945326] largest error at the circles 0.0000
+   (c) curve off by 0.00, 0.15 pt circles at t/T [-0.  1.  2.  3.  4.  5.  6.] error in x 0.0000 events {'right': 6, 'left': 6, 'rev': 4, 'rest': 4, 'wallrest': 0} rests from [0.754 2.272 3.779 5.252] to [0.815 2.315 3.815 5.315]
+   (d) curve off by 0.00, 0.10 pt circles at t/T [-0.  1.  2.  3.  4.  5.  6.] error in x 0.0000 events {'right': 0, 'left': 0, 'rev': 12, 'rest': 0, 'wallrest': 0} rests from [] to []
+--- Figure 10
+(a) curve off by 0.00, 0.08 pt  force curve amplitude 0.7: off by 0.00, 0.04 pt
+   impacts at [1.0992 3.5161] speeds [ 0.993106 -1.282976] marks at t = [1.0992, 3.5161] smallest speed 0.08913996006625968
+(b) farthest vertex from the trajectory 0.00 pt marks [('red', (np.float64(1.0), np.float64(0.9931))), ('red', (np.float64(1.0), np.float64(-0.9931))), ('red', (np.float64(-1.0), np.float64(-1.283))), ('red', (np.float64(-1.0), np.float64(1.283))), ('blue', (np.float64(0.1003), np.float64(0.5419)))]
+   smallest speed 0.0891 at t = 5.124, between the left impact and the next right one: True
+--- Figure 11
+smallest speed on A at b = .3478: -4.46e-05, at .3479: 1.05e-04
+end of the branch (smallest speed zero) f/F = 0.34783  pitchfork where the trace of S1 is 2: 0.4659036
+   (a) drawn from f/F = 0.3478 to 0.4659, values 0.0582 to 0.2464 largest error of a vertex in the value (inside .348..0.4655) 0.00016423921995309398 circles 10 error 5.945008453023259e-06 verticals [('[ .9 1.485 ] 0', 0.4), ('[ 4.5 2.7 ] 0', 0.465903)]
+   (b) drawn from f/F = 0.3478 to 0.4659, values 0.4027 to 0.0000 largest error of a vertex in the value (inside .348..0.4655) 0.0006154078479389709 circles 10 error 8.667702448297843e-06 verticals [('[ .9 1.485 ] 0', 0.4), ('[ 4.5 2.7 ] 0', 0.465903)]
+   green lines at [0.33333, 0.28571, 0.25, 0.2] 1/5, 1/4, 2/7, 1/3 = 0.2 0.25 0.28571 0.33333
+--- Figure 13
+   S2 red dash [ 7.5 3.75 ] 0: off by 0.00, 0.11 pt impacts 2 events other than impacts 0
+   S1 black dash [ 7.5 3.75 ] 0: off by 0.00, 0.03 pt impacts 2 events other than impacts 0
+   A' green dash [] 0: off by 0.00, 0.06 pt impacts 2 events other than impacts 0
+   A blue dash [] 0: off by 0.00, 0.06 pt impacts 2 events other than impacts 0
+   dotted verticals at [0.25, 0.75]
+--- Figure 14
+   (a) black, dash [ 5.6 2.8 ] 0: f from 0.0000 to 0.4655, phase from 0.000 to 0.820, largest error 0.0000 rad
+   (a) black, dash [] 0: f from 0.4659 to 0.6366, phase from 0.821 to 1.571, largest error 0.0001 rad
+   (a) red, dash [ 5.6 2.8 ] 0: f from 0.0000 to 0.6366, phase from 3.142 to 1.571, largest error 0.0001 rad
+   (a) blue, dash [] 0: f from 0.3478 to 0.4659, phase from 1.139 to 0.821, largest error 0.0003 rad
+   (a) green, dash [] 0: f from 0.3478 to 0.4659, phase from 0.186 to 0.821, largest error 0.0007 rad
+   vertical at 0.4
+   marks (a) [(0.4659, 0.821), (0.6366, 1.5708), (0.3478, 1.1386), (0.3478, 0.1858)]  fold 2/pi = 0.6366, pi/2 = 1.5708 phase of A at the ends 1.1386126380730501 0.18565738144602406 S1 at the pitchfork 0.821017576766913
+   horizontal at -0.0
+   horizontal at 1.0
+   (b) black, dash [ 5.6 2.8 ] 0: f from 0.0000 to 0.4655, residue from -1.153 to -0.002, largest error 0.0000
+   (b) black, dash [] 0: f from 0.4659 to 0.6366, residue from 0.000 to 0.000, largest error 0.0012
+   (b) blue, dash [] 0: f from 0.3478 to 0.4659, residue from 0.909 to -0.000, largest error 0.0000
+   vertical at 0.4
+   marks (b) [(0.4659, -0.0), (0.6366, -0.0), (0.3478, 0.9095)]  residue of S2 at .4: -333.51 of S1 at .4 -0.3439 of A at .4 0.6151 of A at the end 0.9096

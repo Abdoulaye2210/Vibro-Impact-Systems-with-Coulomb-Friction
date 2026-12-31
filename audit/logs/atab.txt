@@ -1,0 +1,79 @@
+--- Tables 3 and 21
+   (0.50, 2) S1, g: angle 2.66101784174338 (table 2.66101784174338), b1 -36.16327306757 (table -36.1632730676); differences 9e-16, 3e-11
+   (0.55, 2) S1, g: angle 2.28208031447704 (table 2.28208031447704), b1 -30.83256570547 (table -30.8325657055); differences 1e-15, 3e-11
+   (0.60, 2) S1, g: angle 1.80934774145662 (table 1.80934774145662), b1 -7.077593984096 (table -7.0775939841); differences 2e-15, 4e-12
+   (0.45, 3.5) S1, g: angle 2.00478579673855 (table 2.00478579673855), b1 2.491169768514 (table 2.49116976851); differences 4e-15, 4e-12
+   (0.20, 8) S1, g: angle 1.5173467762441 (table 1.51734677624410), b1 -0.05874596052505 (table -0.058745960525); differences 4e-16, 5e-14
+   (0.42, 2) A, G: angle 1.49174469525928 (table 1.49174469525928), b1 -89.18569635186 (table -89.1856963519); differences 3e-15, 4e-11
+   (0.44, 2) A, G: angle 1.11292774887072 (table 1.11292774887072), b1 -170.1266929649 (table -170.126692965); differences 4e-15, 6e-11
+   (0.3998, 2) A, G: angle 1.80593596532568 (table 1.80593596532568), b1 1.833573932847 (table 1.83357393285); differences 2e-15, 3e-12
+   (0.40, 2) A, G: angle 1.8030213803585 (table 1.80302138035850), b1 0.2269559540734 (table 0.226955954073); differences 5e-16, 4e-13
+   (0.40003, 2) A, G: angle 1.80258393257852 (table 1.80258393257852), b1 -0.01140230597315 (table -0.0114023059731); differences 1e-15, 5e-14
+   (0.4002, 2) A, G: angle 1.80010377375307 (table 1.80010377375307), b1 -1.349386433474 (table -1.34938643347); differences 9e-16, 4e-12
+   (0.50, 2) S1, G: angle 0.961149623692828 (table 0.96114962369283), b1 72.32654613514 (table 72.3265461351); differences 2e-15, 4e-11
+   last column of Table 3: slope of the rotation angle against the action on orbits of g
+   (0.50, 2.0): slopes [-36.06257 -36.11332 -36.13845 -36.15091], limit -36.163273, table -36.163273
+   (0.55, 2.0): slopes [-30.95272 -30.89318 -30.86311 -30.84794], limit -30.832567, table -30.832584
+   (0.60, 2.0): slopes [-7.13984 -7.10868 -7.09312 -7.08535], limit -7.077594, table -7.077594
+   (0.45, 3.5): slopes [2.49188 2.49152 2.49135 2.49126], limit 2.491170, table 2.491170
+   (0.20, 8.0): slopes [-0.05874 -0.05874 -0.05875 -0.05875], limit -0.058746, table -0.058746
+--- Table 23
+   j= 0 center off by 3.7e-08; u' left -1.5668 [-1.566] right 2.4770 [2.476]; |s'| 0.7952 [0.800]; slope 0.2302 [0.232] consistent
+   j= 1 center off by 4.9e-08; u' left -3.0171 [-3.016] right 3.0169 [3.017]; |s'| 0.7769 [0.800]; slope 0.2665 [0.27] consistent
+   j= 2 center off by 3.6e-08; u' left -3.0410 [-3.040] right 3.0409 [3.041]; |s'| 0.7896 [0.800]; slope 0.5026 [0.506] consistent
+   j= 3 center off by 4.0e-08; u' left -3.0517 [-3.051] right 3.0521 [3.052]; |s'| 0.7874 [0.800]; slope 0.8812 [0.887] consistent
+   j= 4 center off by 3.8e-08; u' left -2.9432 [-2.943] right 2.9480 [2.947]; |s'| 0.7306 [0.801]; slope 0.9737 [0.979] consistent
+   j= 5 center off by 4.1e-08; u' left -1.6754 [-1.674] right 1.6840 [1.684]; |s'| 0.7036 [0.800]; slope 1.3660 [1.367] consistent
+   j= 6 center off by 4.5e-08; u' left -3.7154 [-3.715] right 3.7058 [3.705]; |s'| 0.6935 [0.801]; slope 1.5078 [1.517] consistent
+   j= 7 center off by 2.6e-08; u' left -2.3505 [-2.350] right 2.3406 [2.340]; |s'| 0.7518 [0.801]; slope 1.0297 [1.03] consistent
+   j= 8 center off by 5.9e-08; u' left -2.7798 [-2.779] right 2.7767 [2.776]; |s'| 0.6597 [0.800]; slope 2.0043 [2.021] consistent
+   j= 9 center off by 1.1e-07; u' left -2.9996 [-2.999] right 2.9986 [2.998]; |s'| 0.5876 [0.801]; slope 2.2449 [2.247] consistent
+   j=10 center off by 3.1e-07; u' left -3.0416 [-3.041] right 3.0410 [3.041]; |s'| 0.7728 [0.800]; slope 2.7943 [2.799] consistent
+   j=11 center off by 9.7e-07; u' left -3.0464 [-3.046] right 3.0463 [3.046]; |s'| 0.7722 [0.801]; slope 3.0040 [3.005] consistent
+   j=12 center off by 2.9e-06; u' left 1.7796 [1.779] right -1.8771 [-1.877]; |s'| 0.3414 [0.342]; slope 0.0018 [0.0018] consistent
+--- Table 24
+   (0.36, 2.2): S1 off by 4e-09, multiplier 2.581621 [2.581621]; orbits from N0 on the side -1 after 16 periods: 2597 of the samples are in B, the unstable coordinate changes sign among them: True
+   (0.38, 2.0): S1 off by 2e-09, multiplier 3.438129 [3.438129]; orbits from N0 on the side -1 after 12 periods: 124 of the samples are in B, the unstable coordinate changes sign among them: True
+   (0.38, 2.1): S1 off by 5e-09, multiplier 2.820818 [2.820818]; orbits from N0 on the side +1 after 14 periods: 1527 of the samples are in B, the unstable coordinate changes sign among them: True
+   (0.38, 2.2): S1 off by 2e-09, multiplier 2.227859 [2.227859]; orbits from N0 on the side +1 after 18 periods: 11501 of the samples are in B, the unstable coordinate changes sign among them: True
+   (0.39, 2.0): S1 off by 3e-09, multiplier 3.247753 [3.247753]; orbits from N0 on the side -1 after 13 periods: 422 of the samples are in B, the unstable coordinate changes sign among them: True
+   (0.39, 2.1): S1 off by 1e-09, multiplier 2.631660 [2.631660]; orbits from N0 on the side -1 after 15 periods: 2754 of the samples are in B, the unstable coordinate changes sign among them: True
+   (0.40, 2.0): S1 off by 1e-09, multiplier 3.047328 [3.047328]; orbits from N0 on the side -1 after 13 periods: 938 of the samples are in B, the unstable coordinate changes sign among them: True
+   (0.41, 2.0): S1 off by 5e-09, multiplier 2.835577 [2.835577]; orbits from N0 on the side -1 after 15 periods: 611 of the samples are in B, the unstable coordinate changes sign among them: True
+   (0.42, 2.0): S1 off by 9e-10, multiplier 2.610642 [2.610642]; orbits from N0 on the side +1 after 15 periods: 2991 of the samples are in B, the unstable coordinate changes sign among them: True
+   (0.44, 1.8): S1 off by 5e-09, multiplier 3.449224 [3.449224]; orbits from N0 on the side +1 after 12 periods: 368 of the samples are in B, the unstable coordinate changes sign among them: True
+   (0.44, 2.0): S1 off by 2e-09, multiplier 2.107127 [2.107127]; orbits from N0 on the side -1 after 19 periods: 19230 of the samples are in B, the unstable coordinate changes sign among them: True
+--- Table 25
+   (0.38, 2.0): image of I [-0.8860628, -0.5136365], printed [-0.8860647, -0.5136358], inside: True; one event sequence: True; fixed point -0.800412544544 [-0.800412544544], slope -2.165838 [-2.165838]; period 3 point returns within 5e-13, smaller period: False
+   (0.39, 2.0): image of I [-0.8211516, -0.4882811], printed [-0.8211549, -0.4882806], inside: True; one event sequence: True; fixed point -0.741250290443 [-0.741250290443], slope -2.062065 [-2.062065]; period 3 point returns within 1e-13, smaller period: False
+   (0.40, 2.0): image of I [-0.7639219, -0.4382455], printed [-0.7639250, -0.4382449], inside: True; one event sequence: True; fixed point -0.684323137518 [-0.684323137518], slope -2.014437 [-2.014437]; period 5 point returns within 1e-12, smaller period: False
+   (0.41, 2.0): image of I [-0.7142669, -0.3668658], printed [-0.7142695, -0.3668629], inside: True; one event sequence: True; fixed point -0.629747969286 [-0.629747969286], slope -2.018301 [-2.018301]; period 7 point returns within 5e-13, smaller period: False
+   (0.38, 2.1): image of I [-0.8440876, -0.3644797], printed [-0.8440938, -0.3644785], inside: True; one event sequence: True; fixed point -0.732563990108 [-0.732563990108], slope -2.171505 [-2.171505]; period 3 point returns within 3e-13, smaller period: False
+   (0.39, 2.1): image of I [-0.7857446, -0.3253454], printed [-0.7857489, -0.3253410], inside: True; one event sequence: True; fixed point -0.676031715852 [-0.676031715852], slope -2.111754 [-2.111754]; period 5 point returns within 3e-12, smaller period: False
+--- Table 26
+   (0.38, 2.0): c* -0.71893805 [-0.7189380485]; h 0.540744603 [0.5407446026]; growth 1.717285081 [1.7172850813]; mean log slope over 300,000 points 0.4493 [0.449]; the orbit is periodic of period 3 at the end: False
+   (0.39, 2.0): c* -0.66031273 [-0.6603127260]; h 0.481211825 [0.4812118250]; growth 1.618033989 [1.6180339887]; mean log slope over 300,000 points -0.8692 [-0.869]; the orbit is periodic of period 3 at the end: True
+   (0.40, 2.0): c* -0.60038459 [-0.6003845883]; h 0.442528733 [0.4425287333]; growth 1.556638570 [1.5566385696]; mean log slope over 300,000 points 0.3452 [0.346]; the orbit is periodic of period 3 at the end: False
+   (0.41, 2.0): c* -0.53881092 [-0.5388109248]; h 0.402972877 [0.4029728774]; growth 1.496266308 [1.4962663084]; mean log slope over 300,000 points 0.3623 [0.363]; the orbit is periodic of period 3 at the end: False
+   (0.38, 2.1): c* -0.62561873 [-0.6256187335]; h 0.481211825 [0.4812118250]; growth 1.618033989 [1.6180339887]; mean log slope over 300,000 points -0.6604 [-0.660]; the orbit is periodic of period 3 at the end: True
+   (0.39, 2.1): c* -0.56588108 [-0.5658810839]; h 0.442189454 [0.4421894538]; growth 1.556110524 [1.5561105235]; mean log slope over 300,000 points 0.3156 [0.315]; the orbit is periodic of period 3 at the end: False
+--- Table 28
+   resonance 3:1: R = 0.893300 trace of the half map there -1.0000000000000004
+   2/(3 pi) = 0.212207, k1(2/pi) = 0.661348
+   sliding multipliers [0.66603, 0.42508, 0.24245, 0.10295, 0.01131] beta_s 0.5370
+      f = 0.1, integrator: state returns within 6e-16, eigenvalues [0.66603 1.     ] product of the reversal factors 0.66603
+      f = 0.2, integrator: state returns within 7e-16, eigenvalues [0.42508 1.     ] product of the reversal factors 0.42508
+      f = 0.3, integrator: state returns within 4e-16, eigenvalues [0.24245 1.     ] product of the reversal factors 0.24245
+      f = 0.4, integrator: state returns within 8e-16, eigenvalues [0.10295 1.     ] product of the reversal factors 0.10295
+      f = 0.5, integrator: state returns within 3e-16, eigenvalues [0.01131 1.     ] product of the reversal factors 0.01131
+   three crossings per half period: state [0.2569718  1.17613818] closure 2e-15, trace -1.068838, rotation number 0.3397, impacts per period 6 at phases [0.11593 1.02005 2.30208]
+   saddle at (0.6, 20): [0.31586484+0.j 3.16591113+0.j]
+   closure of S1 and S2 over a set of parameters: 5e-13
+--- Table 32
+     25 periods,   60 x   60: 22.9%, S_b 0.183, S_bb 0.347, both 52.8%   table (22.9, 0.183, 0.347, 52.8)
+   1000 periods,   60 x   60: 16.2%, S_b 0.089, S_bb 0.440, both 20.1%   table (16.2, 0.089, 0.44, 20.1)
+     25 periods,  300 x  300: 23.2%, S_b 0.121, S_bb 0.319, both 37.8%   table (23.3, 0.121, 0.319, 37.8)
+   1000 periods,  300 x  300: 16.1%, S_b 0.021, S_bb 0.436, both 4.7%   table (16.1, 0.021, 0.434, 4.8)
+     25 periods, 1200 x 1200: 23.2%, S_b 0.100, S_bb 0.331, both 30.1%   table (23.2, 0.1, 0.331, 30.1)
+   1000 periods, 1200 x 1200: 16.1%, S_b 0.008, S_bb 0.369, both 2.2%   table (16.1, 0.008, 0.367, 2.3)
+time 1720 s

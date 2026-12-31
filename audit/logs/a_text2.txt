@@ -1,0 +1,5 @@
+ends included: velocity zero in the first 15 periods 257 of 484; index below 10^-2.5: 63, all lose: True, the last after 3929 periods; others 164, of which 138 without velocity zero in 20,000 periods; 3 s
+centers of cells: velocity zero in the first 15 periods 237 of 484; index below 10^-2.5: 70, all lose: True, the last after 388 periods; others 177, of which 155 without velocity zero in 20,000 periods; 6 s
+fate (1100000,) int32 (array([0, 1, 2], dtype=int32), array([1066730,   32104,    1166]))
+   boxes of 5 x 5 on (1000, 1100) : S_b 0.0757, S_bb 0.4039
+   boxes of 5 x 5 on (1100, 1000) : S_b 0.0196, S_bb 0.3626

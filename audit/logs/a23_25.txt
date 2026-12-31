@@ -1,0 +1,34 @@
+--- Figure 28
+S1 [0.34352606 0.7753195 ] multipliers 3.0473275845381136 0.32815638367004496 directions [0.79665101 0.60443955] [0.42150486 0.90682614]
+(a) circles at t/T [10.0, 11.0, 12.0, 13.0, 14.0, 15.0, 16.0, 17.0, 18.0, 19.0, 20.0, 21.0, 22.0]
+   candidates 122
+   homoclinic orbit found: start S1 -2.8250700168e-07 eu; largest error of the circles k = 10 to 21: 0.00000
+      zeta_14 = [0.19650613 0.66950778] distance 0.18114
+      zeta_15 = [-0.04663636  0.50521458] distance 0.47453
+      zeta_16 = [0.23655714 0.57141955] distance 0.23026
+      zeta_17 = [0.30730667 0.69746265] distance 0.08587
+   red curve: drawn from t/T = 9.00 to 23.00, farthest vertex from the motion (before 21.5) 0.00 pt
+   black dashed curve: farthest vertex from S1 0.00 pt
+   impacts per wall over 12 periods 12 12 zeros of the velocity 0 smallest speed 0.0524
+   largest difference in position before 13 T: 0.048, from 13 to 18: 0.574, after 18: 0.030
+(b) long ticks of the distance axis at [166.42 194.69 222.95 251.22]
+   circles: 40, from k = -4 to 35; relative error for k = 2 to 21: 0.001  value at 15: 0.4745
+   blue line: k from -4 to 14, factor per period 3.0473 prediction from the orbit at its end near the crossing: ratio 1.000
+   green line: k from 17 to 35, factor per period 0.3282 prediction from the orbit at its end near the crossing: ratio 1.044
+--- Figure 31
+frames [(33.1, 167.0, 20.9, 154.8), (214.6, 348.5, 20.9, 154.8)]
+residuals {'A': '3e-15', "A'": '3e-15', 'S1': '3e-15', 'S2': '2e-15'} fold: phases of S1 and S2 at e = 0.13865: 2.0137, 2.0255
+S1: modulus crosses 1 at e = [0.6316] ; A meets S1 at e = .6325: phases 1.0334 0.9904 1.0116
+   (a) black S1, dash [] 0: e from 0.1386 to 0.6315, phase off by 0.0000
+   (a) black S1, dash [ 4.8 2.4 ] 0: e from 0.6315 to 1.0000, phase off by 0.0000
+   (a) red S2, dash [ 4.8 2.4 ] 0: e from 0.1386 to 1.0000, phase off by 0.0000
+   (a) blue A, dash [] 0: e from 0.6315 to 1.0000, phase off by 0.0000
+   (a) green A', dash [] 0: e from 0.6315 to 1.0000, phase off by 0.0000
+   marks [('black', 'black', 0.6315, 1.0127), ('black', 'white', 0.1386, 2.0196)]
+   (b) black S1: e from 0.1386 to 1.0000, modulus off by 0.0000
+   (b) black S1: e from 0.1386 to 1.0000, modulus off by 0.0000
+   (b) blue A: e from 0.6315 to 1.0000, modulus off by 0.0000
+   (b) blue A: e from 0.6315 to 1.0000, modulus off by 0.0000
+   (b) horizontal black [ 1 2 ] 0 at 1.000
+   marks []
+A: focus (equal moduli) from e = 1 down to 0.6771 largest modulus for e < 1: 0.9995 S1: focus where [0.1577, 0.3667] S2 smaller than one everywhere? False smallest e with S1 modulus < 1 0.13865

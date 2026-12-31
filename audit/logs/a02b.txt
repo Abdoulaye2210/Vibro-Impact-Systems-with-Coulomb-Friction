@@ -1,0 +1,18 @@
+events of (b):
+  3.3410 T right    x=5.0000 v=1.7028
+  4.0811 T left     x=-5.0000 v=-0.6609
+  4.4222 T rev      x=-3.5620 v=0.0000
+  4.7948 T left     x=-5.0000 v=-0.7282
+  5.5445 T rev      x=0.8659 v=0.0000
+  5.8422 T rev      x=0.3980 v=0.0000
+  6.4500 T rev      x=2.9049 v=0.0000
+  6.9069 T rev      x=1.4695 v=0.0000
+  7.4289 T rev      x=3.4028 v=0.0000
+  7.9184 T rev      x=1.7202 v=0.0000
+  8.4236 T rev      x=3.5247 v=0.0000
+  8.9210 T rev      x=1.7806 v=0.0000
+(255, 0, 0) one state (2.195, 3.386) rotation number 0.412397  extent of every fifth state / extent of all: 1.00, 1.00 speed range 2.95..3.89
+(0, 128, 0) one state (2.832, 3.434) rotation number 0.415573  extent of every fifth state / extent of all: 1.00, 1.00 speed range 3.22..3.62
+(0, 0, 255) one state (2.036, 3.420) rotation number 0.410970  extent of every fifth state / extent of all: 1.00, 1.00 speed range 2.87..3.96
+(0, 191, 191) one state (2.406, 3.372) rotation number 0.413847  extent of every fifth state / extent of all: 1.00, 1.00 speed range 3.04..3.79
+(191, 0, 191) one state (3.783, 3.388) rotation number 0.414793  extent of every fifth state / extent of all: 1.00, 1.00 speed range 3.12..3.71
