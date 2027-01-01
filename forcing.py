@@ -118,7 +118,7 @@ def main():
             % (
                 F,
                 *z,
-                "  ".join("%.6f" % q if abs(q.imag) < 1e-12 else "%.6f%+.6fi" % (q.real, q.imag) for q in m),
+                "  ".join("%.6f" % q.real if abs(q.imag) < 1e-12 else "%.6f%+.6fi" % (q.real, q.imag) for q in m),
                 np.linalg.det(D),
                 n[0],
                 n[1],

@@ -1,7 +1,8 @@
 """Basins in the former island of A for small losses at the walls (Appendix M.3, Figure 30).
 
 The states of a grid of the window 0.005 <= x <= 0.205, 0.497 <= v <= 0.607 are iterated until the velocity vanishes or the orbit has
-settled on a periodic orbit, whose period is then determined.  Run:  python3 weak_basins.py [loss grid periods]
+settled on a periodic orbit, whose period is then determined.  The fate of a few states next to the boundaries of the basins depends on the
+rounding errors, so that the counts can differ by some units from those of the paper.  Run:  python3 weak_basins.py [loss grid periods]
 (without arguments: the grids 330 x 330 at the loss 1e-3 and 240 x 240 at the loss 2e-4)"""
 
 import math
@@ -21,8 +22,8 @@ A1 = (0.5591632550, 1.0669700269)
 def settle(p, xs, vs, n, longest):
     """0: the velocity vanishes; m > 0: the orbit has settled on an orbit of period m; -1: neither within n periods
 
-    The state after n periods is compared with its next images; the distance to the periodic orbit then is below 2e-5.
-    """
+    The state after n periods is compared with its next images.  When one of them comes closer than 1e-6, the state is closer than 2e-5
+    to a periodic orbit, and the first image closer than 1e-4 gives the period."""
     T = 2 * math.pi / p[1]
     out, last = np.empty((len(vs), len(xs)), np.int64), np.empty((len(vs), len(xs), 2))
     for i in prange(len(vs)):
@@ -44,10 +45,14 @@ def settle(p, xs, vs, n, longest):
                     res = 0
                     break
                 y, w = x, v
+                first = 0
                 for m in range(1, longest + 1):
                     y, w, _ = core(p, 0.0, y, w, T, D, c, log)
-                    if math.hypot(y - x, w - v) < 1e-6:
-                        res = m
+                    r = math.hypot(y - x, w - v)
+                    if first == 0 and r < 1e-4:
+                        first = m
+                    if r < 1e-6:
+                        res = first
                         break
                 if res > 0:
                     break

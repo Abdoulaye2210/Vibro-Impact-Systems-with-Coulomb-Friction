@@ -1,6 +1,6 @@
 #!/bin/bash
 # Runs the numerical programs of this folder one after the other and writes what they print to logs/programs.
-# Usage:  bash run_programs.sh [python]        (about an hour and a half on two cores)
+# Usage:  bash run_programs.sh [python]        (about three and a half hours on two cores)
 cd "$(dirname "$0")" || exit 1
 PY=${1:-python3}
 mkdir -p logs/programs data

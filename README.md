@@ -5,7 +5,7 @@ Abdoulaye Thiam, School of Mathematics and Natural Sciences, Allen University, C
 This repository belongs to the paper
 
 > A. Thiam, *Global and Mixed Dynamics of Vibro-Impact Systems with Coulomb Friction Through Conservative Structures, KAM Theory, and
-> Dissipative Mechanisms*, preprint, 2026.
+> Dissipative Mechanisms*, preprint, 2026. The PDF is on [ResearchGate](https://www.researchgate.net/publication/420168179_Global_and_Mixed_Dynamics_of_Vibro-Impact_Systems_with_Coulomb_Friction_Through_Conservative_Structures_KAM_Theory_and_Dissipative_Mechanisms).
 
 It contains the programs and the data of every graph, every table and every computer-assisted proof of the paper, so that a reader can run
 the proofs again. A first, shorter version of the paper is [arXiv:2605.05605](https://arxiv.org/abs/2605.05605).
@@ -87,7 +87,7 @@ Every folder has a file `README.md` that says how its programs are run.
     bash global/run_all.sh                Table 30 (about three hours)
     bash proofs2/run_all.sh               second proofs (about eight minutes)
     bash proofcheck/run_proofcheck.sh     second implementation (about three minutes)
-    bash run_programs.sh                  the numerical programs of the main folder (about two hours on two cores), logs in logs/programs
+    bash run_programs.sh                  the numerical programs of the main folder (about three and a half hours on two cores), logs in logs/programs
     bash figures/run_everything.sh        all graphs and tables (about two and a half hours on two cores)
 
 A single program is run as `python3 checks.py`. The first call compiles the inner loops with Numba and takes some seconds longer.

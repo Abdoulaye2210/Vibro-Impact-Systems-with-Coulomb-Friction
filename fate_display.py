@@ -8,18 +8,26 @@ import time
 
 import numpy as np
 import vio
-from grid import NAMES, centers, classify, shares
+from grid import NAMES, centers, classify, fate, shares
 
 
 def main(nx=880, nv=960):
     t = time.time()
     b, k = 0.3, 10.0
     p = vio.par(b, k)
-    kind, _ = classify(p, centers(-5, 5, nx), centers(-6.6, 6.6, nv), 600, 400)
+    xs, vs = centers(-5, 5, nx), centers(-6.6, 6.6, nv)
+    kind, first = classify(p, xs, vs, 600, 400)
     s = shares(kind)
     print("display point, %d x %d states of |x| <= 5, |v| <= 6.6, 600 periods:" % (nx, nv))
     for name, q in zip(NAMES, s):
         print("   %-34s %.3f percent" % (name, 100 * q))
+    late = np.argwhere(kind == 2)
+    if len(late):
+        longer = [fate(p, xs[j], vs[i], 5_000, 1_000)[0] for i, j in late]
+        print(
+            "the %d states of the third class stop for the first time after period %d; followed longer, %d of them end on the sliding family"
+            % (len(late), first[kind == 2].min(), longer.count(1))
+        )
     print("area of the states without velocity zero: %.2f (%.0f s)" % (s[0] * 132, time.time() - t))
     C = math.sqrt(1 - (math.pi * b / 2) ** 2)
     ph = math.asin(math.pi * b / 2)
