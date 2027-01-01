@@ -205,4 +205,7 @@ The programs and data can be cited as
 
 ## License
 
-MIT License, see the file `LICENSE`.
+Copyright (c) 2026 Abdoulaye Thiam. The programs, data, tables and graphs of this repository are licensed under the
+[Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/), see the file `LICENSE`.
+Everyone may share and adapt them for any purpose, provided that the author is credited, the license is linked and changes are indicated.
+Please cite the paper as shown above. The paper has the same license.
