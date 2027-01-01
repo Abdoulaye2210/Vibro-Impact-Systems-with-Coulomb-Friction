@@ -18,12 +18,24 @@ Friction takes energy from every motion, and one expects attractors only. The pa
 nevertheless form islands of invariant curves, as in a conservative system, and it describes how these islands and the attractors of the motions
 that stop share the state space.
 
+<p align="center"><img src="docs/figure_1.png" width="780" alt="A block between two walls with the driving force and the friction force, and the graph of the friction law"></p>
+
+*Figure 1 of the paper. (a) A unit mass on a rough floor between two rigid walls at x = l and x = r, with the driving force (red) and the dry friction (blue).
+(b) The friction force is -f when the particle moves to the right, f when it moves to the left, and any value between -f and f that keeps it at rest. The drawing is to
+scale for one instant of a periodic motion. The file `figures/fig_model.tex` draws this picture.*
+
 <p align="center"><img src="docs/two_motions.png" width="760" alt="A motion that never stops, a motion that stops, and the islands of invariant curves in the state space"></p>
 
 *Figure 2 of the paper. Two motions with the same parameters F = omega = 1, f = 0.3, R = 10: the velocity of the first one never vanishes (a), the
 second one stops for the first time after 4.42 periods and no longer crosses the gap (b). In (c), the states at the times of whole periods: the first motion
 starts inside the thick red curve. This curve is invariant, which is proved in the paper, and so the motion never stops. The program
 `figures/fig_phenomenon.py` draws this picture.*
+
+<p align="center"><img src="docs/figure_36.png" width="640" alt="Position against time and trajectories in the plane for three amplitudes of the force"></p>
+
+*Figure 36 of the paper. Motions under a larger force, with omega = 1, f = 0.4 and R = 2: position against time on the left, position and velocity on the right.
+At F = 6 and F = 12 (blue) the motions are periodic and attract their neighbors. At F = 50 (red) the computed motion is aperiodic, and the particle bounces many times on the
+wall toward which the force pushes it. The program `figures/fig_gallery2.py` draws this picture.*
 
 ## Abstract of the paper
 
