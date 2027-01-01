@@ -1,0 +1,8 @@
+display point, 880 x 960 states of |x| <= 5, |v| <= 6.6, 600 periods:
+   no velocity zero                   7.522 percent
+   sliding family                     92.467 percent
+   attractor with impacts and rests   0.011 percent
+   other                              0.000 percent
+the 91 states of the third class stop for the first time after period 584; followed longer, 91 of them end on the sliding family
+area of the states without velocity zero: 9.93 (139 s)
+sliding family: stroboscopic points (center -0.8049, 0.3240), centers up to 4.118, swing 1.764, multiplier 0.2424 (closed form 0.2424)

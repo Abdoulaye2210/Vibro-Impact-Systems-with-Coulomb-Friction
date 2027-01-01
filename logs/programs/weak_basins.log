@@ -1,0 +1,11 @@
+loss 1e-03, 330 x 330 states, up to 30000 periods:
+   velocity zero: 81127; focus that continues A: 27019; focus that continues A': 41; undecided: 0
+   sink of period 11: 592
+   sink of period 55: 121
+   464 s
+loss 2e-04, 240 x 240 states, up to 100000 periods:
+   velocity zero: 44678; focus that continues A: 12313; focus that continues A': 3; undecided: 0
+   sink of period 7: 502
+   sink of period 11: 84
+   sink of period 44: 20
+   906 s

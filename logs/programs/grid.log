@@ -1,0 +1,6 @@
+reference point, 1000 x 1100 states of |x| <= 1, |v| <= 2.2:
+   no velocity zero                   0.106 percent
+   sliding family                     2.919 percent
+   attractor with impacts and rests   96.976 percent
+   other                              0.000 percent
+first velocity zero within one period: 87.1 percent; median time 0.41 T; 1059 s
