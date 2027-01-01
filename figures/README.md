@@ -1,8 +1,8 @@
 # Programs that draw the graphs and recompute the tables
 
 All graphs of the paper are drawn by the programs of this folder. They were written from the definitions and the theorems of the paper and
-share no code with the folders `cap`, `kam`, `proofs2` and `audit`. Only Figure 1, the sketch of the system, is drawn in LaTeX inside the
-source of the paper, to scale, from the state of the motion A at the time t = -0.5.
+share no code with the folders `cap`, `kam`, `proofs2` and `audit`. Only Figure 1, the sketch of the system, is drawn in LaTeX with TikZ, to scale,
+from the state of the motion A at the time t = -0.5: `pdflatex -output-directory figs -jobname model fig_model.tex`.
 
 Software: Python 3.13, NumPy, SciPy, Matplotlib, mpmath, gcc with OpenMP; python-flint for `cap_linearization.py`. The C programs `vio.c` and
 `fast.c` are compiled when they are first used (file `build.py`), and so is `../global/gmap.c`.
@@ -52,6 +52,7 @@ Matplotlib takes its own Computer Modern font.
 
 | figure | program | how the data are made |
 |---|---|---|
+| 1 | fig_model.tex | TikZ, drawn to scale |
 | 2 | fig_phenomenon.py | integrator; invariant curve from `make_curves.py` |
 | 3 | fig_forcing_windows.py | closed form |
 | 4 | fig_chatter.py | integrator, 36 impacts of the accumulation |
