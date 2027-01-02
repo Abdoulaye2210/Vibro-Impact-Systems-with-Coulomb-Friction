@@ -2,7 +2,7 @@
 
 The programs of this folder prove statements about the exact system in ball arithmetic with 200 bits (Arb, through python-flint). They
 certify the times and the types of all events of the motions involved, as Appendix N describes. Every printed bound is
-rounded outward. The units are F = omega = 1.
+rounded outward. The units are $`F = \omega = 1`$.
 
     bash run_all_proofs.sh          runs ../validated_twist.py and all proofs of this folder, writes the logs to ../logs
 
