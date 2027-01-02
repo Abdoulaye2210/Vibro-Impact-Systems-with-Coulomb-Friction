@@ -22,7 +22,7 @@ by the balls of the library Arb. A program prints 1 or True behind a statement o
 | upper bound for the measure of the conservative set | measure.cpp | |
 | horseshoe with loops of 1, 7 and 9 flights | horse.cpp | second/horse2.py, for the covering relations and the speeds |
 | stick map: Misiurewicz parameter with its transversality, saddle-node of period three | cap_stick_measure.py | |
-| stick map: invariant interval and all orbits of period three for 0.3895 <= beta <= 0.4 | stick3.cpp | |
+| stick map: invariant interval and all orbits of period three for $`0.3895 \le \beta \le 0.4`$ | stick3.cpp | |
 | locked motions under losses at the walls | lossy.cpp (modes branch and pitchfork) | second/loss2.py |
 | lower bound for the basins under losses | lossy.cpp (mode basin) | |
 | two particles with different masses | cap_pair.py | second/pair2.py |
